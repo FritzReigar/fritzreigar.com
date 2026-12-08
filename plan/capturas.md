@@ -125,7 +125,7 @@ lo dice la nota de las capturas de la ficha.
 
 ## Snugport
 
-El panel 1.0 en producción (`https://app.snugport.app`) con su demo técnica, en español y en tema Nightwatch. Salen de
+El panel 1.0 en producción (`https://app.snugport.app`) con su demo técnica, en español y en tema Nightwatch (una, en Cuaderno). Salen de
 `~/Projects/propios/snugport/kit-evaluaciones/sondas-captura-anuncio.js`, con `PANEL_URL` a producción y `ANUNCIO_OUT` a
 `docs/capturas/snugport/panel-1.0`. La fecha de la pantalla es el 9 de diciembre de 2026: la fija la sonda.
 
@@ -135,6 +135,8 @@ El panel 1.0 en producción (`https://app.snugport.app`) con su demo técnica, e
 | `snugport/panel-1.0/movil-es.png` | 1170×2532 | panel 1.0 | 2026-12-08 | El mismo Inicio en el móvil: el puerto arriba y las tarjetas debajo, en una columna. |
 | `snugport/panel-1.0/cronometro-es.png` | 2400×1350 | panel 1.0 | 2026-12-08 | El cronómetro de Snugport: un ojo de buey que se llena mientras trabajas, lo que llevas este mes sin facturar, facturado y cobrado, y el historial de sesiones. |
 | `snugport/panel-1.0/vencimientos-es.png` | 2400×1350 | panel 1.0 | 2026-12-08 | Los vencimientos de Snugport: el calendario de diciembre con sus avisos y, al lado, la lista de tareas, entregas, dominios y gastos por fecha. |
+| `snugport/panel-1.0/herramientas-es.png` | 2400×1350 | panel 1.0 | 2026-12-08 | Las herramientas de Snugport en una cuadrícula: la calculadora, la tarifa por hora, las comisiones de pasarela, el conversor de divisas, el comprobador de contraste y otras. |
+| `snugport/panel-1.0/tema-cuaderno-es.png` | 2400×1350 | panel 1.0 | 2026-12-08 | El Inicio de Snugport en un tema claro, de color papel: el puerto pintado en tonos rosados y, debajo, el cronómetro, la siguiente tarea y lo que vence. |
 
 ## Galaxian
 

@@ -109,7 +109,7 @@ L'Horta se explica: es la comarca alrededor de Valencia. Sin precios, sin servic
 
 **Snugport** (primero y más grande)
 - Rótulo: My own product · Free, with a paid plan
-- > A panel for freelancers: a timer with your rate, projects, clients, deadlines and finances on one page. It runs in the browser, with no account, and works offline. Built in React and TypeScript, with more than 1,500 unit tests.
+- > A panel for freelancers: a timer with your rate, projects, clients, deadlines and finances on one page. It runs in the browser, with no account, and works offline. Built in React and TypeScript, with more than 1,800 unit tests.
 - Enlace: See the project →
 
 **CPP-Galaxian-Engine** (pequeño, sin ficha)
@@ -490,18 +490,40 @@ las de la 1.1, sin recontar (eso es de la 2.11).
 
 **Acción:** Try the app ↗ (`https://snugport.app/`)
 
+**The idea** (cita)
+
+> A to-do app, a calendar, a timer, the timesheet, the notes and the client list. Here it's one tab, and it all works together.
+
 **What it does**
 
 - **Know what you're owed.** A free-running or Pomodoro timer, with each project's rate. Every session adds to this month's unbilled, billed and paid totals.
-- **Every due date, together.** Dated tasks, deliveries, domains and expenses all show up on one calendar. There are twelve sections and thirteen tools, and you can switch off any section you don't use.
+- **Every due date, together.** Dated tasks, deliveries, domains and expenses all show up on one calendar, and you can export it to yours.
+- **With the tools built in.** Thirteen of them: hourly rate, payment fees, currencies, color contrast, QR codes… They all run in the browser: what you paste or generate never leaves your machine.
+- **Make it yours.** Light and dark themes, with AA contrast measured in every one. Move and resize the Home cards, and switch off any of the twelve sections you don't use. In English and Spanish, with 80 currencies.
 - **Your data, on your device.** Free, with no account and no limits: it's a PWA you can install, and it works offline. The only paid part, a Stripe subscription, is taking the panel from one device to another, and it's end-to-end encrypted: it's already unreadable when it leaves the browser (AES-256-GCM).
-- **Rebuilt, with a safety net.** It started out in JavaScript with no dependencies, and I rebuilt it from scratch in React 19, TypeScript and Tailwind 4, migrating the existing data. More than 1,500 unit tests (Vitest), more than 400 E2E tests (Playwright), nearly all on both mobile and desktop, and more than 2,400 mutants to check that the tests fail when they should.
-- **The server trusts no one.** Backend on Supabase (Postgres, Auth and Edge Functions in TypeScript): the paywall lives in Postgres RLS policies, not in the client.
-- **For everyone.** AA contrast measured in every theme, `prefers-reduced-motion` respected, an interface in English and Spanish, and 80 currencies.
 
-**Con qué:** React · TypeScript · Tailwind · Vite · Supabase · Postgres RLS · Stripe · PWA · Cloudflare Pages
+**Measured**
 
-↳ Reescrita el 2026-12-08, al salir la 1.0 (Fritz: Snugport por encima de Snugtone). Las cifras y sus fuentes, en el
+- **64 ms** to draw Home with 3,000 tasks, on a computer
+- **1,800+** unit tests, plus more than 400 end-to-end tests in a real browser
+- **2,411** bugs planted in the code on purpose, to check that the tests catch them
+- **100** in Lighthouse accessibility and best practices, on mobile and desktop
+- **0** third-party requests when it opens: no trackers and no ads
+
+**How it's built**
+
+> The core is pure TypeScript and never touches the browser, so it's tested without opening a screen. The interface was rebuilt from scratch in React: the first version was JavaScript with no dependencies. The cloud is optional: the panel is already encrypted when it leaves the browser, and the paywall lives in Postgres RLS policies, not in the client.
+
+- **Cloud:** Supabase and Stripe, only on the paid plan. The copy of your panel arrives encrypted
+- **Interface:** React 19 and Tailwind 4. It's a PWA: you can install it, and it works offline
+- **Core:** Pure TypeScript: the data, the sums and the encryption. It never touches the browser
+
+**Built with:** React · TypeScript · Tailwind · Vite · Supabase · Postgres RLS · Stripe · PWA · Cloudflare Pages
+
+**Try it:** It opens in the browser and just works: free, with no account and no card. It comes with filled-in examples to play with before you add your own work. Acción: Try the app ↗
+
+↳ Reescrita el 2026-12-08, al salir la 1.0 (Fritz: Snugport por encima de Snugtone) y
+ampliada el 2026-12-09 con las piezas de la ficha de Snugtone. Las cifras y sus fuentes, en el
 `CLAUDE.md`, «Snugport». Sin usuarios, suscriptores ni ingresos, y sin precios aquí.
 
 ---

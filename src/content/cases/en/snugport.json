@@ -10,7 +10,7 @@
   },
   "card": {
     "label": "My own product · Free, with a paid plan",
-    "summary": "A panel for freelancers: a timer with your rate, projects, clients, deadlines and finances on one page. It runs in the browser, with no account, and works offline. Built in React and TypeScript, with more than 1,500 unit tests.",
+    "summary": "A panel for freelancers: a timer with your rate, projects, clients, deadlines and finances on one page. It runs in the browser, with no account, and works offline. Built in React and TypeScript, with more than 1,800 unit tests.",
     "shots": [
       "snugport-desktop",
       "snugport-tracker",
@@ -23,9 +23,13 @@
   },
   "meta": {
     "title": "Snugport · Project · Fritz Reigar",
-    "description": "A free panel for freelancers, with no account: hours, projects, clients and deadlines. In React and TypeScript, with more than 1,500 unit tests."
+    "description": "A free panel for freelancers, with no account: hours, projects, clients and deadlines. In React and TypeScript, with more than 1,800 unit tests."
   },
   "body": {
+    "pullQuote": {
+      "label": "The idea",
+      "text": "A to-do app, a calendar, a timer, the timesheet, the notes and the client list. Here it's one tab, and it all works together."
+    },
     "featureRows": {
       "title": "What it does",
       "items": [
@@ -36,30 +40,67 @@
         },
         {
           "title": "Every due date, together.",
-          "text": "Dated tasks, deliveries, domains and expenses all show up on one calendar. There are twelve sections and thirteen tools, and you can switch off any section you don't use.",
+          "text": "Dated tasks, deliveries, domains and expenses all show up on one calendar, and you can export it to yours.",
           "shot": "snugport-deadlines"
+        },
+        {
+          "title": "With the tools built in.",
+          "text": "Thirteen of them: hourly rate, payment fees, currencies, color contrast, QR codes… They all run in the browser: what you paste or generate never leaves your machine.",
+          "shot": "snugport-tools"
+        },
+        {
+          "title": "Make it yours.",
+          "text": "Light and dark themes, with AA contrast measured in every one. Move and resize the Home cards, and switch off any of the twelve sections you don't use. In English and Spanish, with 80 currencies.",
+          "shot": "snugport-light"
         },
         {
           "title": "Your data, on your device.",
           "text": "Free, with no account and no limits: it's a PWA you can install, and it works offline. The only paid part, a Stripe subscription, is taking the panel from one device to another, and it's end-to-end encrypted: it's already unreadable when it leaves the browser (AES-256-GCM)."
+        }
+      ]
+    },
+    "figureList": {
+      "title": "Measured",
+      "items": [
+        {
+          "num": "64",
+          "unit": "ms",
+          "text": "to draw Home with 3,000 tasks, on a computer"
         },
         {
-          "title": "Rebuilt, with a safety net.",
-          "text": "It started out in JavaScript with no dependencies, and I rebuilt it from scratch in React 19, TypeScript and Tailwind 4, migrating the existing data. More than 1,500 unit tests (Vitest), more than 400 E2E tests (Playwright), nearly all on both mobile and desktop, and more than 2,400 mutants to check that the tests fail when they should."
+          "num": "1,800+",
+          "text": "unit tests, plus more than 400 end-to-end tests in a real browser"
         },
         {
-          "title": "The server trusts no one.",
-          "text": "Backend on Supabase (Postgres, Auth and Edge Functions in TypeScript): the paywall lives in Postgres RLS policies, not in the client."
+          "num": "2,411",
+          "text": "bugs planted in the code on purpose, to check that the tests catch them"
         },
         {
-          "title": "For everyone.",
-          "text": [
-            "AA contrast measured in every theme, ",
-            {
-              "code": "prefers-reduced-motion"
-            },
-            " respected, an interface in English and Spanish, and 80 currencies."
-          ]
+          "num": "100",
+          "text": "in Lighthouse accessibility and best practices, on mobile and desktop"
+        },
+        {
+          "num": "0",
+          "text": "third-party requests when it opens: no trackers and no ads"
+        }
+      ]
+    },
+    "layerStack": {
+      "title": "How it's built",
+      "lede": "The core is pure TypeScript and never touches the browser, so it's tested without opening a screen. The interface was rebuilt from scratch in React: the first version was JavaScript with no dependencies. The cloud is optional: the panel is already encrypted when it leaves the browser, and the paywall lives in Postgres RLS policies, not in the client.",
+      "layers": [
+        {
+          "name": "Cloud",
+          "text": "Supabase and Stripe, only on the paid plan. The copy of your panel arrives encrypted"
+        },
+        {
+          "name": "Interface",
+          "text": "React 19 and Tailwind 4. It's a PWA: you can install it, and it works offline"
+        },
+        {
+          "name": "Core",
+          "text": "Pure TypeScript: the data, the sums and the encryption. It never touches the browser",
+          "core": true
         }
       ]
     },
@@ -78,6 +119,14 @@
             "PWA",
             "Cloudflare Pages"
           ]
+        },
+        {
+          "title": "Try it",
+          "text": "It opens in the browser and just works: free, with no account and no card. It comes with filled-in examples to play with before you add your own work.",
+          "action": {
+            "text": "Try the app ↗",
+            "href": "https://snugport.app/"
+          }
         }
       ]
     }

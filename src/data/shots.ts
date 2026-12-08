@@ -26,7 +26,9 @@ import missphoneDesktop from '../assets/shots/missphone/desktop.webp';
 import missphoneMobile from '../assets/shots/missphone/mobile.webp';
 import snugportDeadlines from '../assets/shots/snugport/deadlines.webp';
 import snugportDesktop from '../assets/shots/snugport/desktop.webp';
+import snugportLight from '../assets/shots/snugport/light.webp';
 import snugportMobile from '../assets/shots/snugport/mobile.webp';
+import snugportTools from '../assets/shots/snugport/tools.webp';
 import snugportTracker from '../assets/shots/snugport/tracker.webp';
 import snugtoneEqualizer from '../assets/shots/snugtone/equalizer.webp';
 import snugtoneLibrary from '../assets/shots/snugtone/library.webp';
@@ -207,6 +209,20 @@ export const shots = define({
     alt: {
       es: 'Los vencimientos de Snugport: el calendario de diciembre con sus avisos y, al lado, la lista de tareas, entregas, dominios y gastos por fecha.',
       en: "Snugport's deadlines: the December calendar with its labels and, beside it, the list of tasks, deliveries, domains and expenses by date.",
+    },
+  },
+  'snugport-tools': {
+    image: snugportTools,
+    alt: {
+      es: 'Las herramientas de Snugport en una cuadrícula: la calculadora, la tarifa por hora, las comisiones de pasarela, el conversor de divisas, el comprobador de contraste y otras.',
+      en: "Snugport's tools in a grid: the calculator, the hourly rate, payment fees, the currency converter, the contrast checker and more.",
+    },
+  },
+  'snugport-light': {
+    image: snugportLight,
+    alt: {
+      es: 'El Inicio de Snugport en un tema claro, de color papel: el puerto pintado en tonos rosados y, debajo, el cronómetro, la siguiente tarea y lo que vence.',
+      en: "Snugport's Home in a light, paper-colored theme: the harbor painted in pinks and, below it, the timer, the next task and what's due.",
     },
   },
   galaxian: {

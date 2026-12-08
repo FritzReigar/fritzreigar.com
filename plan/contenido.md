@@ -113,7 +113,7 @@ de nuevo en la 1.2 (2026-11-04): `plan/capturas.md` § «Lighthouse».
 
 **Snugport** (primero y más grande)
 - Rótulo: Producto propio · Gratis, con plan de pago
-- > Panel para freelancers: cronómetro con tu tarifa, proyectos, clientes, vencimientos y finanzas en una sola página. Funciona en el navegador, sin cuenta y sin conexión. Hecho en React y TypeScript, con más de 1.500 pruebas unitarias.
+- > Panel para freelancers: cronómetro con tu tarifa, proyectos, clientes, vencimientos y finanzas en una sola página. Funciona en el navegador, sin cuenta y sin conexión. Hecho en React y TypeScript, con más de 1.800 pruebas unitarias.
 - Enlace: Ver el proyecto →
 
 **CPP-Galaxian-Engine** (pequeño, sin ficha)
@@ -565,18 +565,40 @@ lo que usa todo el mundo» para que se entienda sin contexto: **Fritz lo confirm
 
 **Acción:** Probar la app ↗ (`https://snugport.app/`)
 
+**La idea** (cita)
+
+> Una app de tareas, un calendario, un cronómetro, la hoja de las horas, las notas y la lista de clientes. Aquí es una sola pestaña, y todo está conectado.
+
 **Qué hace**
 
 - **Sabes lo que te deben.** Cronómetro libre o Pomodoro, con la tarifa de cada proyecto. Cada sesión se suma a lo que llevas este mes sin facturar, facturado y cobrado.
-- **Lo que vence, junto.** Las tareas con fecha, las entregas, los dominios y los gastos salen en un mismo calendario. Son doce secciones y trece herramientas, y la sección que no usas se apaga.
+- **Lo que vence, junto.** Las tareas con fecha, las entregas, los dominios y los gastos salen en un mismo calendario, y se exporta al tuyo.
+- **Con las herramientas dentro.** Trece: tarifa por hora, comisiones de pasarela, divisas, contraste de colores, códigos QR… Todas funcionan en el navegador: lo que pegas o generas no sale de tu equipo.
+- **Se pone a tu gusto.** Temas claros y oscuros, con el contraste AA medido en todos. Las tarjetas de Inicio se mueven y cambian de tamaño, y de las doce secciones apagas las que no uses. En español y en inglés, con 80 divisas.
 - **Tus datos, en tu dispositivo.** Gratis, sin cuenta y sin límite: es una PWA que se instala y funciona sin conexión. Lo único de pago, por suscripción con Stripe, es llevar el panel entre dispositivos, y va cifrado de extremo a extremo: sale del navegador ya ilegible (AES-256-GCM).
-- **Rehecho y con red.** Nació en JavaScript sin dependencias y lo he rehecho entero en React 19, TypeScript y Tailwind 4, con la migración de los datos de antes. Más de 1.500 pruebas unitarias (Vitest), más de 400 E2E (Playwright), casi todas en móvil y escritorio, y más de 2.400 mutantes para comprobar que las pruebas fallan cuando deben.
-- **El servidor no se fía.** Backend sobre Supabase (Postgres, Auth y Edge Functions en TypeScript): el muro de pago vive en las políticas RLS de Postgres, no en el cliente.
-- **Para cualquiera.** Contraste AA medido en todos los temas, `prefers-reduced-motion` respetado, interfaz en español y en inglés y 80 divisas.
+
+**Medido**
+
+- **64 ms** en pintar Inicio con 3.000 tareas, en el ordenador
+- **+1.800** pruebas unitarias, y más de 400 de punta a punta en un navegador de verdad
+- **2.411** fallos metidos a propósito en el código para comprobar que las pruebas los cazan
+- **100** en accesibilidad y en buenas prácticas de Lighthouse, en el móvil y en el ordenador
+- **0** peticiones a terceros al abrirlo: ni rastreadores ni anuncios
+
+**Cómo está hecho**
+
+> El núcleo es TypeScript puro y no toca el navegador, así que se prueba sin abrir una pantalla. La interfaz está rehecha entera en React: la primera versión era JavaScript sin dependencias. La nube es opcional: el panel sale del navegador ya cifrado, y el muro de pago vive en las políticas RLS de Postgres, no en el cliente.
+
+- **Nube:** Supabase y Stripe, solo en el plan de pago. La copia de tu panel llega cifrada
+- **Interfaz:** React 19 y Tailwind 4. Es una PWA: se instala y funciona sin conexión
+- **Núcleo:** TypeScript puro: los datos, las cuentas y el cifrado. No toca el navegador
 
 **Con qué:** React · TypeScript · Tailwind · Vite · Supabase · Postgres RLS · Stripe · PWA · Cloudflare Pages
 
-↳ Reescrita el 2026-12-08, al salir la 1.0 (Fritz: Snugport por encima de Snugtone). Las cifras y sus fuentes, en el
+**Probarlo:** Se abre en el navegador y ya funciona: gratis, sin cuenta y sin tarjeta. Trae ejemplos ya rellenos para trastear antes de meter lo tuyo. Acción: Probar la app ↗
+
+↳ Reescrita el 2026-12-08, al salir la 1.0 (Fritz: Snugport por encima de Snugtone) y
+ampliada el 2026-12-09 con las piezas de la ficha de Snugtone. Las cifras y sus fuentes, en el
 `CLAUDE.md`, «Snugport». Sin usuarios, suscriptores ni ingresos, y sin precios aquí.
 
 ---

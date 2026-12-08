@@ -7,7 +7,7 @@ con 1600 de tope, y nunca por encima del origen:
 
 - el estudio, a 920 (StudioBand pinta 460);
 - las de escritorio de Missphone y Snugport, a 1600 (la vitrina pinta 987);
-- las otras dos de Snugport, a 1100 (FeatureRows pinta 515);
+- las otras cuatro de Snugport, a 1100 (FeatureRows pinta 515);
 - las del móvil, a 600 (el `srcset` de móvil de § 6.2 acaba en 600);
 - las parejas de Missphone, Snugtone, Galaxian y la de escritorio de Artemisa, a su tamaño.
 
@@ -61,6 +61,8 @@ SHOTS = [
     ("snugport/panel-1.0/movil-es.png", "snugport/mobile.webp", 600),
     ("snugport/panel-1.0/cronometro-es.png", "snugport/tracker.webp", 1100),
     ("snugport/panel-1.0/vencimientos-es.png", "snugport/deadlines.webp", 1100),
+    ("snugport/panel-1.0/herramientas-es.png", "snugport/tools.webp", 1100),
+    ("snugport/panel-1.0/tema-cuaderno-es.png", "snugport/light.webp", 1100),
     ("galaxian/cpp-galaxian-engine.webp", "galaxian/gameplay.webp", None),
 ]
 

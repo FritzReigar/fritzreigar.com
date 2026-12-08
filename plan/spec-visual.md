@@ -331,8 +331,9 @@ Se montan con las piezas de las dibujadas, sin piezas nuevas:
   Con qué, Lo que no se enseña).
 - **Snugport** (`/proyectos/snugport`): `CaseHero` (Proyecto; «Probar la app ↗» y nada más:
   `secondary` es opcional), `CaseShowcase` `pair` con sus capturas de escritorio y móvil,
-  `FeatureRows` sin capturas para los cuatro puntos y `CaseClosing` de uno o dos (Con qué). Sin
-  `FigureList`: no se destaca por encima de Snugtone (decisión de contenido).
+  `PullQuote` («La idea»), `FeatureRows` de cinco filas (cuatro con captura), `FigureList` de
+  cinco cifras («Medido»), `LayerStack` («Cómo está hecho») y `CaseClosing` de dos (Con qué y
+  Probarlo): las mismas piezas que Snugtone (Fritz, 2026-12-09).
 - **Las gemelas en inglés** (`/en/…`): las mismas piezas; el peor caso de longitud está medido en § 5.
 
 ### 2.5 Contacto con la foto opcional
