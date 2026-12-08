@@ -73,7 +73,7 @@ const es: HomeText = {
   meta: {
     title: 'Fritz Reigar · Desarrollador web freelance en Valencia',
     description:
-      'Soy Fritz Reigar, desarrollador web freelance en Valencia. Hago webs para negocios con Estudio Reigar y, en mis ratos, apps propias como Snugtone.',
+      'Soy Fritz Reigar, desarrollador web freelance en Valencia. Hago webs para negocios con Estudio Reigar y, en mis ratos, apps propias como Snugport.',
   },
   // plan/contenido.md § 6.3. Los @id cruzados son los del estudio.
   jsonLd: {
@@ -95,7 +95,7 @@ const es: HomeText = {
         image: 'https://fritzreigar.com/assets/img/fritz-reigar-avatar.png',
         jobTitle: 'Desarrollador web',
         description:
-          'Desarrollador web freelance en Valencia. Hace webs para negocios con Estudio Reigar y apps propias como Snugtone.',
+          'Desarrollador web freelance en Valencia. Hace webs para negocios con Estudio Reigar y apps propias como Snugport y Snugtone.',
         email: `mailto:${EMAIL}`,
         address: { '@type': 'PostalAddress', addressLocality: 'Valencia', addressCountry: 'ES' },
         worksFor: { '@id': 'https://estudioreigar.com/#estudio' },
@@ -150,7 +150,7 @@ const es: HomeText = {
     name: 'Fritz Reigar',
     avatarAlt:
       'Dibujo de Fritz Reigar: retrato de línea, con barba y camiseta azul, sobre fondo celeste.',
-    lede: 'Desarrollador web freelance en Valencia. Me encanta la tecnología y vivo de ella: hago webs para negocios con Estudio Reigar y, en mis ratos, apps propias que publico en abierto.',
+    lede: 'Desarrollador web freelance en Valencia. Me encanta la tecnología y vivo de ella: hago webs para negocios con Estudio Reigar y, en mis ratos, apps propias como Snugport.',
     status: 'Acepto proyectos',
     studio: { text: 'Estudio Reigar ↗', href: 'https://estudioreigar.com/' },
     contact: 'Escríbeme',
@@ -208,7 +208,7 @@ const es: HomeText = {
       {
         title: 'Pruebas y CI que frenan el despliegue.',
         text: [
-          'En la web del estudio, Playwright, axe y Lighthouse pasan antes de publicar; en Snugport, Vitest, Playwright y mutantes; en Snugtone, 656 pruebas y ',
+          'En la web del estudio, Playwright, axe y Lighthouse pasan antes de publicar; en Snugport, Vitest, Playwright y mutantes; en Snugtone, 712 pruebas y ',
           { code: 'cargo clippy' },
           ' sin un aviso.',
         ],
@@ -285,7 +285,7 @@ const en: HomeText = {
   meta: {
     title: 'Fritz Reigar · Freelance web developer in Valencia, Spain',
     description:
-      "I'm Fritz Reigar, a freelance web developer in Valencia, Spain. I build websites for businesses with Estudio Reigar and, in my spare time, my own apps, like Snugtone.",
+      "I'm Fritz Reigar, a freelance web developer in Valencia, Spain. I build websites for businesses with Estudio Reigar and, in my spare time, my own apps, like Snugport.",
   },
   // plan/contenido-en.md § 6.3: cambian la página y los textos; los @id de la persona y del
   // estudio son los mismos en los dos idiomas.
@@ -308,7 +308,7 @@ const en: HomeText = {
         image: 'https://fritzreigar.com/assets/img/fritz-reigar-avatar.png',
         jobTitle: 'Web developer',
         description:
-          'Freelance web developer in Valencia, Spain. He builds websites for businesses with Estudio Reigar and his own apps, like Snugtone.',
+          'Freelance web developer in Valencia, Spain. He builds websites for businesses with Estudio Reigar and his own apps, like Snugport and Snugtone.',
         email: `mailto:${EMAIL}`,
         address: { '@type': 'PostalAddress', addressLocality: 'Valencia', addressCountry: 'ES' },
         worksFor: { '@id': 'https://estudioreigar.com/#estudio' },
@@ -363,7 +363,7 @@ const en: HomeText = {
     name: 'Fritz Reigar',
     avatarAlt:
       'Line drawing of Fritz Reigar, with a beard and a blue T-shirt, on a light blue background.',
-    lede: 'Freelance web developer in Valencia, Spain. I love technology and make a living from it: I build websites for businesses with Estudio Reigar and, in my spare time, my own apps, which I share publicly.',
+    lede: 'Freelance web developer in Valencia, Spain. I love technology and make a living from it: I build websites for businesses with Estudio Reigar and, in my spare time, my own apps, like Snugport.',
     status: 'Taking on projects',
     studio: { text: 'Estudio Reigar ↗', href: 'https://estudioreigar.com/en/' },
     contact: 'Get in touch',
@@ -404,7 +404,7 @@ const en: HomeText = {
       {
         title: 'Tests and CI that gate every deploy.',
         text: [
-          'On the Estudio Reigar website, Playwright, axe and Lighthouse have to pass before anything goes live; in Snugport, Vitest, Playwright and mutation testing; in Snugtone, 656 tests and ',
+          'On the Estudio Reigar website, Playwright, axe and Lighthouse have to pass before anything goes live; in Snugport, Vitest, Playwright and mutation testing; in Snugtone, 712 tests and ',
           { code: 'cargo clippy' },
           ' without a single warning.',
         ],

@@ -24,8 +24,10 @@ import missphoneBeforeHomeLower from '../assets/shots/missphone/before/home-lowe
 import missphoneBeforeHomeMobile from '../assets/shots/missphone/before/home-mobile.webp';
 import missphoneDesktop from '../assets/shots/missphone/desktop.webp';
 import missphoneMobile from '../assets/shots/missphone/mobile.webp';
+import snugportDeadlines from '../assets/shots/snugport/deadlines.webp';
 import snugportDesktop from '../assets/shots/snugport/desktop.webp';
 import snugportMobile from '../assets/shots/snugport/mobile.webp';
+import snugportTracker from '../assets/shots/snugport/tracker.webp';
 import snugtoneEqualizer from '../assets/shots/snugtone/equalizer.webp';
 import snugtoneLibrary from '../assets/shots/snugtone/library.webp';
 import snugtoneMusicbrainz from '../assets/shots/snugtone/musicbrainz.webp';
@@ -182,15 +184,29 @@ export const shots = define({
   'snugport-desktop': {
     image: snugportDesktop,
     alt: {
-      es: 'Landing de Snugport en el ordenador: el titular «Cronómetro, tareas, clientes y vencimientos. Todo tu trabajo freelance en una sola página» y, debajo, el panel con el cronómetro, lo siguiente y las tareas del día.',
-      en: "The Snugport landing page on a computer: the headline «Cronómetro, tareas, clientes y vencimientos. Todo tu trabajo freelance en una sola página» (timer, tasks, clients and deadlines: all your freelance work on one page) and, below it, the panel with the timer, what's next and the day's tasks.",
+      es: 'Inicio de Snugport en el ordenador, en tema oscuro: un puerto pintado al anochecer con un barco por proyecto y, debajo, el cronómetro en marcha, la siguiente tarea y lo que vence pronto.',
+      en: "Snugport's Home on a computer, in the dark theme: a painted harbor at dusk with a boat for each project and, below it, the running timer, the next task and what's due soon.",
     },
   },
   'snugport-mobile': {
     image: snugportMobile,
     alt: {
-      es: 'La misma landing en el móvil: el titular, los botones «Abrir el panel» y «Ver precios» y el panel asomando debajo.',
-      en: 'The same landing page on a phone: the headline, the «Abrir el panel» and «Ver precios» (open the panel, see pricing) buttons and the panel peeking out below.',
+      es: 'El mismo Inicio en el móvil: el puerto arriba y las tarjetas debajo, en una columna.',
+      en: 'The same Home on a phone: the harbor at the top and the cards below it, in one column.',
+    },
+  },
+  'snugport-tracker': {
+    image: snugportTracker,
+    alt: {
+      es: 'El cronómetro de Snugport: un ojo de buey que se llena mientras trabajas, lo que llevas este mes sin facturar, facturado y cobrado, y el historial de sesiones.',
+      en: "Snugport's timer: a porthole that fills up as you work, this month's unbilled, billed and paid totals, and the session history.",
+    },
+  },
+  'snugport-deadlines': {
+    image: snugportDeadlines,
+    alt: {
+      es: 'Los vencimientos de Snugport: el calendario de diciembre con sus avisos y, al lado, la lista de tareas, entregas, dominios y gastos por fecha.',
+      en: "Snugport's deadlines: the December calendar with its labels and, beside it, the list of tasks, deliveries, domains and expenses by date.",
     },
   },
   galaxian: {

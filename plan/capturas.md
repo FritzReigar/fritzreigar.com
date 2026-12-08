@@ -125,13 +125,16 @@ lo dice la nota de las capturas de la ficha.
 
 ## Snugport
 
-`capturar.mjs` del estudio, densidad 2, con `https://snugport.app/es/`: la raíz sirve la landing
-en inglés, y el Chrome headless va en inglés.
+El panel 1.0 en producción (`https://app.snugport.app`) con su demo técnica, en español y en tema Nightwatch. Salen de
+`~/Projects/propios/snugport/kit-evaluaciones/sondas-captura-anuncio.js`, con `PANEL_URL` a producción y `ANUNCIO_OUT` a
+`docs/capturas/snugport/panel-1.0`. La fecha de la pantalla es el 9 de diciembre de 2026: la fija la sonda.
 
 | Archivo | Tamaño | Origen | Fecha | `alt` |
 |---|---|---|---|---|
-| `snugport/snugport-desktop.png` | 2880×1800 (1440×900 a 2×) | `https://snugport.app/es/` | 2026-11-04 | Landing de Snugport en el ordenador: el titular «Cronómetro, tareas, clientes y vencimientos. Todo tu trabajo freelance en una sola página» y, debajo, el panel con el cronómetro, lo siguiente y las tareas del día. |
-| `snugport/snugport-mobile.png` | 780×1688 (390×844 a 2×) | `https://snugport.app/es/` | 2026-11-04 | La misma landing en el móvil: el titular, los botones «Abrir el panel» y «Ver precios» y el panel asomando debajo. |
+| `snugport/panel-1.0/inicio-es.png` | 2400×1350 | panel 1.0 | 2026-12-08 | Inicio de Snugport en el ordenador, en tema oscuro: un puerto pintado al anochecer con un barco por proyecto y, debajo, el cronómetro en marcha, la siguiente tarea y lo que vence pronto. |
+| `snugport/panel-1.0/movil-es.png` | 1170×2532 | panel 1.0 | 2026-12-08 | El mismo Inicio en el móvil: el puerto arriba y las tarjetas debajo, en una columna. |
+| `snugport/panel-1.0/cronometro-es.png` | 2400×1350 | panel 1.0 | 2026-12-08 | El cronómetro de Snugport: un ojo de buey que se llena mientras trabajas, lo que llevas este mes sin facturar, facturado y cobrado, y el historial de sesiones. |
+| `snugport/panel-1.0/vencimientos-es.png` | 2400×1350 | panel 1.0 | 2026-12-08 | Los vencimientos de Snugport: el calendario de diciembre con sus avisos y, al lado, la lista de tareas, entregas, dominios y gastos por fecha. |
 
 ## Galaxian
 

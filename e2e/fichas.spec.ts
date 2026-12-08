@@ -187,7 +187,7 @@ test('Snugtone: cuatro filas (tres con captura), cinco cifras, tres capas y dos 
   expect(withShot).toEqual([true, true, true, false]);
 
   const figures = page.locator('.figure-list > li .figure-list__num');
-  await expect(figures).toHaveText(['0,48 s', '230 MB', '609', '0', '9503']);
+  await expect(figures).toHaveText(['0,48 s', '230 MB', '664', '0', '9503']);
 
   const layers = page.locator('.layer-stack__layers > li');
   await expect(layers).toHaveCount(3);
@@ -202,15 +202,19 @@ test('Snugtone: cuatro filas (tres con captura), cinco cifras, tres capas y dos 
   );
 });
 
-test('Snugport: vitrina con escritorio y móvil, cuatro puntos sin capturas, sin cifras y un cierre', async ({
+test('Snugport: vitrina con escritorio y móvil, seis filas (dos con captura), sin cifras y un cierre', async ({
   page,
 }) => {
   await page.goto('/proyectos/snugport');
   await expect(page.locator('.case-hero h1')).toHaveText('Snugport');
   await expect(page.locator('.case-hero__links .button')).toHaveText('Probar la app ↗');
   await expect(page.locator('.case-showcase img')).toHaveCount(2);
-  await expect(page.locator('.feature-rows > li')).toHaveCount(4);
-  await expect(page.locator('.feature-rows img')).toHaveCount(0);
+  const rows = page.locator('.feature-rows > li');
+  await expect(rows).toHaveCount(6);
+  const withShot = await rows.evaluateAll((items) =>
+    items.map((row) => !!row.querySelector('img')),
+  );
+  expect(withShot).toEqual([true, true, false, false, false, false]);
   await expect(page.locator('.figure-list')).toHaveCount(0);
   await expect(page.locator('.case-closing h2')).toHaveText(['Con qué']);
 });

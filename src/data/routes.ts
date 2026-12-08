@@ -50,11 +50,11 @@ export const routes: readonly Route[] = [
     es: {
       path: '/',
       indexable: true,
-      lastmod: '2026-11-05',
+      lastmod: '2026-12-08',
       changefreq: 'monthly',
       priority: '1.0',
     },
-    en: { path: '/en/', live: true, lastmod: '2026-11-07' },
+    en: { path: '/en/', live: true, lastmod: '2026-12-08' },
     og: {
       es: {
         title: 'Fritz Reigar',
@@ -117,11 +117,11 @@ export const routes: readonly Route[] = [
     es: {
       path: '/proyectos/snugtone',
       indexable: true,
-      lastmod: '2026-11-05',
+      lastmod: '2026-12-08',
       changefreq: 'monthly',
       priority: '0.8',
     },
-    en: { path: '/en/projects/snugtone', live: true, lastmod: '2026-11-07' },
+    en: { path: '/en/projects/snugtone', live: true, lastmod: '2026-12-08' },
     og: {
       es: {
         title: 'Snugtone, un reproductor de música en Rust',
@@ -139,19 +139,20 @@ export const routes: readonly Route[] = [
     es: {
       path: '/proyectos/snugport',
       indexable: true,
-      lastmod: '2026-11-05',
+      lastmod: '2026-12-08',
       changefreq: 'monthly',
       priority: '0.8',
     },
-    en: { path: '/en/projects/snugport', live: true, lastmod: '2026-11-07' },
+    en: { path: '/en/projects/snugport', live: true, lastmod: '2026-12-08' },
     og: {
       es: {
-        title: 'Snugport, el centro de operaciones del freelancer',
-        description: 'Horas, proyectos, clientes y finanzas en un panel: gratis, con plan de pago.',
+        title: 'Snugport, el panel del freelancer',
+        description:
+          'Horas, proyectos, clientes y vencimientos en una página: gratis y sin cuenta.',
       },
       en: {
-        title: "Snugport, the freelancer's control room",
-        description: 'Hours, projects, clients and finances in one panel: free, with a paid plan.',
+        title: "Snugport, the freelancer's panel",
+        description: 'Hours, projects, clients and deadlines on one page: free, with no account.',
       },
     },
   },

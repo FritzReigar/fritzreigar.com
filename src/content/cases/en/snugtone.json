@@ -1,7 +1,7 @@
 {
   "section": "projects",
-  "order": 1,
-  "kicker": "My own app · Open source (MIT) · 1.0.2 for Windows",
+  "order": 2,
+  "kicker": "My own app · Open source (MIT) · 1.1.1 for Windows",
   "title": "Snugtone",
   "lede": "A desktop music player for your own library, written in Rust with Tauri. Free and open source.",
   "primary": {
@@ -10,9 +10,9 @@
   },
   "secondary": { "text": "Code on GitHub ↗", "href": "https://github.com/FritzReigar/snugtone" },
   "card": {
-    "label": "My own app · Open source (MIT) · 1.0.2 for Windows",
+    "label": "My own app · Open source (MIT) · 1.1.1 for Windows",
     "summary": "A desktop music player for your own library, in Rust with Tauri. Gapless between tracks, every album at the same volume, and a 9,503-file library that rescans in 0.48 s.",
-    "shots": ["snugtone-library", "snugtone-search", "snugtone-equalizer"]
+    "shots": ["snugtone-library"]
   },
   "showcase": {
     "desktop": "snugtone-library",
@@ -68,7 +68,7 @@
           "text": "to rescan a real library of 9,503 files and 161 GB"
         },
         { "num": "230", "unit": "MB", "text": "of memory, roughly, with that library" },
-        { "num": "609", "text": "core tests, plus 31 more for the shell" },
+        { "num": "664", "text": "core tests, plus 48 more for the shell" },
         { "num": "0", "text": [{ "code": "cargo clippy" }, " warnings"] },
         { "num": "9,503", "text": "M3U paths out and 9,503 back in, without losing one" }
       ]

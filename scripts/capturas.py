@@ -6,7 +6,8 @@ ancho de cada una es el doble del más grande que pinta su componente (plan/spec
 con 1600 de tope, y nunca por encima del origen:
 
 - el estudio, a 920 (StudioBand pinta 460);
-- las de escritorio de 2880 de Missphone y Snugport, a 1600 (la vitrina pinta 987);
+- las de escritorio de Missphone y Snugport, a 1600 (la vitrina pinta 987);
+- las otras dos de Snugport, a 1100 (FeatureRows pinta 515);
 - las del móvil, a 600 (el `srcset` de móvil de § 6.2 acaba en 600);
 - las parejas de Missphone, Snugtone, Galaxian y la de escritorio de Artemisa, a su tamaño.
 
@@ -56,8 +57,10 @@ SHOTS = [
     ("snugtone/captura-busqueda.png", "snugtone/search.webp", None),
     ("snugtone/captura-ecualizador.png", "snugtone/equalizer.webp", None),
     ("snugtone/captura-musicbrainz.png", "snugtone/musicbrainz.webp", None),
-    ("snugport/snugport-desktop.png", "snugport/desktop.webp", 1600),
-    ("snugport/snugport-mobile.png", "snugport/mobile.webp", 600),
+    ("snugport/panel-1.0/inicio-es.png", "snugport/desktop.webp", 1600),
+    ("snugport/panel-1.0/movil-es.png", "snugport/mobile.webp", 600),
+    ("snugport/panel-1.0/cronometro-es.png", "snugport/tracker.webp", 1100),
+    ("snugport/panel-1.0/vencimientos-es.png", "snugport/deadlines.webp", 1100),
     ("galaxian/cpp-galaxian-engine.webp", "galaxian/gameplay.webp", None),
 ]
 

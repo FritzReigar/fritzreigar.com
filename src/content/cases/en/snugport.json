@@ -1,37 +1,64 @@
 {
   "section": "projects",
-  "order": 2,
+  "order": 1,
   "kicker": "My own product · Free, with a paid plan",
   "title": "Snugport",
-  "lede": "A control room for freelancers: hour tracker with rates, projects, client pipeline, finances, deadlines and checklists.",
-  "primary": { "text": "Try the app ↗", "href": "https://snugport.app/" },
+  "lede": "A panel for freelancers: a timer with your rate, projects, clients, deadlines and finances on one page. Free, in the browser, with no account.",
+  "primary": {
+    "text": "Try the app ↗",
+    "href": "https://snugport.app/"
+  },
   "card": {
     "label": "My own product · Free, with a paid plan",
-    "summary": "A control room for freelancers: time tracking with rates, projects, clients, finances and deadlines. In production as a vanilla JavaScript PWA, with the panel being migrated to React and TypeScript, backed by more than 1,200 unit tests.",
-    "shots": ["snugport-desktop"]
+    "summary": "A panel for freelancers: a timer with your rate, projects, clients, deadlines and finances on one page. It runs in the browser, with no account, and works offline. Built in React and TypeScript, with more than 1,500 unit tests.",
+    "shots": [
+      "snugport-desktop",
+      "snugport-tracker",
+      "snugport-deadlines"
+    ]
   },
-  "showcase": { "desktop": "snugport-desktop", "phone": "snugport-mobile" },
+  "showcase": {
+    "desktop": "snugport-desktop",
+    "phone": "snugport-mobile"
+  },
   "meta": {
     "title": "Snugport · Project · Fritz Reigar",
-    "description": "A control room for freelancers: a vanilla JavaScript PWA in production and a panel migrating to React and TypeScript, with more than 1,200 tests."
+    "description": "A free panel for freelancers, with no account: hours, projects, clients and deadlines. In React and TypeScript, with more than 1,500 unit tests."
   },
   "body": {
     "featureRows": {
+      "title": "What it does",
       "items": [
         {
-          "text": "The production version, in vanilla JavaScript with no dependencies, is an installable PWA that works offline."
+          "title": "Know what you're owed.",
+          "text": "A free-running or Pomodoro timer, with each project's rate. Every session adds to this month's unbilled, billed and paid totals.",
+          "shot": "snugport-tracker"
         },
         {
-          "text": "An ongoing migration of the panel to React 19 + TypeScript + Tailwind 4, alongside production: more than 1,200 unit tests (Vitest), more than 300 E2E tests (Playwright) on mobile and desktop, and mutation testing."
+          "title": "Every due date, together.",
+          "text": "Dated tasks, deliveries, domains and expenses all show up on one calendar. There are twelve sections and thirteen tools, and you can switch off any section you don't use.",
+          "shot": "snugport-deadlines"
         },
         {
-          "text": "Free, with no account and no limits; the paid plan, a Stripe subscription, syncs your data across devices. Backend on Supabase (Postgres, Auth and Edge Functions in TypeScript): the paywall lives in Postgres RLS policies, not in the client."
+          "title": "Your data, on your device.",
+          "text": "Free, with no account and no limits: it's a PWA you can install, and it works offline. The only paid part, a Stripe subscription, is taking the panel from one device to another, and it's end-to-end encrypted: it's already unreadable when it leaves the browser (AES-256-GCM)."
         },
         {
+          "title": "Rebuilt, with a safety net.",
+          "text": "It started out in JavaScript with no dependencies, and I rebuilt it from scratch in React 19, TypeScript and Tailwind 4, migrating the existing data. More than 1,500 unit tests (Vitest), more than 400 E2E tests (Playwright), nearly all on both mobile and desktop, and more than 2,400 mutants to check that the tests fail when they should."
+        },
+        {
+          "title": "The server trusts no one.",
+          "text": "Backend on Supabase (Postgres, Auth and Edge Functions in TypeScript): the paywall lives in Postgres RLS policies, not in the client."
+        },
+        {
+          "title": "For everyone.",
           "text": [
-            "Accessibility audited (AA contrast, focus trap, ",
-            { "code": "prefers-reduced-motion" },
-            "), a choice of themes, a bilingual ES/EN interface and 80 currencies."
+            "AA contrast measured in every theme, ",
+            {
+              "code": "prefers-reduced-motion"
+            },
+            " respected, an interface in English and Spanish, and 80 currencies."
           ]
         }
       ]
@@ -41,10 +68,10 @@
         {
           "title": "Built with",
           "stack": [
-            "vanilla JavaScript",
             "React",
             "TypeScript",
             "Tailwind",
+            "Vite",
             "Supabase",
             "Postgres RLS",
             "Stripe",

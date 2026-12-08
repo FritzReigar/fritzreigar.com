@@ -1,7 +1,7 @@
 {
   "section": "projects",
-  "order": 1,
-  "kicker": "App propia · Código abierto (MIT) · 1.0.2 para Windows",
+  "order": 2,
+  "kicker": "App propia · Código abierto (MIT) · 1.1.1 para Windows",
   "title": "Snugtone",
   "lede": "Reproductor de música de escritorio para tu propia biblioteca, escrito en Rust con Tauri. Gratis y de código abierto.",
   "primary": {
@@ -10,9 +10,9 @@
   },
   "secondary": { "text": "Código en GitHub ↗", "href": "https://github.com/FritzReigar/snugtone" },
   "card": {
-    "label": "App propia · Código abierto (MIT) · 1.0.2 para Windows",
+    "label": "App propia · Código abierto (MIT) · 1.1.1 para Windows",
     "summary": "Reproductor de música de escritorio para tu propia biblioteca, en Rust con Tauri. Sin cortes entre pistas, todos los discos al mismo volumen y una biblioteca de 9503 archivos que se reescanea en 0,48 s.",
-    "shots": ["snugtone-library", "snugtone-search", "snugtone-equalizer"]
+    "shots": ["snugtone-library"]
   },
   "showcase": {
     "desktop": "snugtone-library",
@@ -68,7 +68,7 @@
           "text": "en reescanear una biblioteca real de 9503 archivos y 161 GB"
         },
         { "num": "230", "unit": "MB", "text": "de memoria, aproximadamente, con esa biblioteca" },
-        { "num": "609", "text": "pruebas del núcleo, y 31 más de la cáscara" },
+        { "num": "664", "text": "pruebas del núcleo, y 48 más de la cáscara" },
         { "num": "0", "text": ["avisos de ", { "code": "cargo clippy" }] },
         { "num": "9503", "text": "rutas M3U de ida y 9503 de vuelta, sin perder una" }
       ]

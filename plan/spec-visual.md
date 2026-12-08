@@ -111,7 +111,7 @@ normal en el HTML y en `contenido.md`). Los rótulos pequeños (`.label`) van en
 | `--space-section` | 72 · 136 px | encima de cada sección; encima de la banda del estudio y de las bandas de capturas |
 | `--space-band` | 48 · 96 px | relleno vertical de la banda del estudio |
 | `--space-block` | 32 · 56 px | bajo cada título de sección; entre bloques de una sección; encima de cada pareja |
-| `--space-block-l` | 56 · 96 px | entre Snugtone y la fila de Snugport + Galaxian |
+| `--space-block-l` | 56 · 96 px | entre Snugport y la fila de Snugtone + Galaxian |
 | `--space-end` | 64 · 120 px | al final de la última sección de cada página |
 | `--space-inset` | 20 · 40 px | relleno de los bloques celestes |
 | `--space-hero-top` | 24 · 43 px | encima del nombre y del título de ficha |
@@ -303,7 +303,7 @@ marco de las capturas y el enlace pasan a cobalto.
 | § 1.1 Hero | `HomeHero` (`Avatar`, `StatusBadge` con `Ink` óvalo, dos `Button`) |
 | § 1.2 Estudio Reigar | `StudioBand` |
 | § 1.3 Trabajo | `SectionTitle`, `WorkFeature` (Missphone), `WorkCard` (Artemisa), y después `ShotBands` |
-| § 1.4 Proyectos | `SectionTitle`, `ProjectFeature` (Snugtone), `ProjectCard` (Snugport), `ProjectMini` (Galaxian), `ArrowLink` «Todo el código público» |
+| § 1.4 Proyectos | `SectionTitle`, `ProjectFeature` (Snugport), `ProjectCard` (Snugtone), `ProjectMini` (Galaxian), `ArrowLink` «Todo el código público» |
 | § 1.5 Cómo trabajo | `SectionTitle`, `PrincipleList` |
 | § 1.6 Trayectoria | `SectionTitle`, `CareerTable`, `CareerExtra` |
 | § 1.7 Contacto | `ContactSection`, `ContactForm` |
@@ -398,7 +398,7 @@ entre filetes fuertes, sin fondo.
 - Bajo cada `SectionTitle`, `--space-block`. Entre tarjetas de una sección, `--space-block`;
   entre Snugtone y la fila siguiente, `--space-block-l`.
 - **El orden de la portada**: cabecera → hero → banda del estudio → Trabajo (Missphone, Artemisa) →
-  bandas de capturas → Proyectos (Snugtone; Snugport + Galaxian; «Todo el código público») → Cómo
+  bandas de capturas → Proyectos (Snugport; Snugtone + Galaxian; «Todo el código público») → Cómo
   trabajo → Trayectoria → Contacto → pie.
 - **El orden de una ficha**: cabecera → `CaseHero` → `CaseShowcase` → `PullQuote` → secciones con
   `SectionTitle` → `CaseClosing` → pie.

@@ -113,7 +113,7 @@ const cases = defineCollection({
     lede: z.string(),
     primary: link,
     secondary: link.optional(),
-    // La tarjeta de la portada. Snugtone lleva tres capturas (ProjectFeature); las demás, una.
+    // La tarjeta de la portada. Snugport lleva tres capturas (ProjectFeature); las demás, una.
     card: z.strictObject({
       label: z.string(),
       summary: z.string(),

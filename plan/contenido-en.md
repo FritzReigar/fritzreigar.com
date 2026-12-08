@@ -101,17 +101,15 @@ L'Horta se explica: es la comarca alrededor de Valencia. Sin precios, sin servic
 
 **Título:** Projects
 
-**Snugtone** (primero y más grande)
-- Rótulo: My own app · Open source (MIT) · 1.0.2 for Windows
+**Snugtone** (segundo)
+- Rótulo: My own app · Open source (MIT) · 1.1.1 for Windows
 - > A desktop music player for your own library, in Rust with Tauri. Gapless between tracks, every
   > album at the same volume, and a 9,503-file library that rescans in 0.48 s.
 - Enlace: See the project →
 
-**Snugport**
+**Snugport** (primero y más grande)
 - Rótulo: My own product · Free, with a paid plan
-- > A control room for freelancers: time tracking with rates, projects, clients, finances and
-  > deadlines. In production as a vanilla JavaScript PWA, with the panel being migrated to React and
-  > TypeScript, backed by more than 1,200 unit tests.
+- > A panel for freelancers: a timer with your rate, projects, clients, deadlines and finances on one page. It runs in the browser, with no account, and works offline. Built in React and TypeScript, with more than 1,500 unit tests.
 - Enlace: See the project →
 
 **CPP-Galaxian-Engine** (pequeño, sin ficha)
@@ -134,7 +132,7 @@ el nombre de `docs/cv/cv-en.html`; «panel», el de la landing inglesa de Snugpo
    the website has several pages. Minimal JavaScript, and nothing that goes unused.
 2. **Tests and CI that gate every deploy.** On the Estudio Reigar website, Playwright, axe and
    Lighthouse have to pass before anything goes live; in Snugport, Vitest, Playwright and mutation
-   testing; in Snugtone, 656 tests and `cargo clippy` without a single warning.
+   testing; in Snugtone, 712 tests and `cargo clippy` without a single warning.
 3. **Lighthouse measured, not promised.** Every project I deliver comes with its mobile score,
    measured and shared.
 4. **With AI, and with a safety net.** AI-assisted development (Claude Code), with one rule: watch
@@ -403,7 +401,7 @@ búsqueda se cita en español, que es como la escribe su cliente. El caso del es
 
 ## 4. Ficha de Snugtone — `/en/projects/snugtone`
 
-**Rótulo:** Project · My own app · Open source (MIT) · 1.0.2 for Windows
+**Rótulo:** Project · My own app · Open source (MIT) · 1.1.1 for Windows
 
 **Título:** Snugtone
 
@@ -438,13 +436,13 @@ GitHub ↗ (`https://github.com/FritzReigar/snugtone`)
 ### Measured
 
 - A real library of **9,503 files and 161 GB**: a rescan in **0.48 s**, about **230 MB** of memory
-- **609 tests** for the core and **31** for the shell; `cargo clippy` **without a single warning**
+- **664 tests** for the core and **48** for the shell; `cargo clippy` **without a single warning**
 - M3U import and export: **9,503 paths out and 9,503 back in**, without losing one
 
 Las cinco cifras, como las pintan los datos (`num` + `unit` + `text`):
 - **0.48** s — to rescan a real library of 9,503 files and 161 GB
 - **230** MB — of memory, roughly, with that library
-- **609** — core tests, plus 31 more for the shell
+- **664** — core tests, plus 48 more for the shell
 - **0** — `cargo clippy` warnings
 - **9,503** — M3U paths out and 9,503 back in, without losing one
 
@@ -488,28 +486,23 @@ las de la 1.1, sin recontar (eso es de la 2.11).
 **Título:** Snugport
 
 **Entradilla:**
-> A control room for freelancers: hour tracker with rates, projects, client pipeline, finances,
-> deadlines and checklists.
+> A panel for freelancers: a timer with your rate, projects, clients, deadlines and finances on one page. Free, in the browser, with no account.
 
 **Acción:** Try the app ↗ (`https://snugport.app/`)
 
-- The production version, in vanilla JavaScript with no dependencies, is an installable PWA that
-  works offline.
-- An ongoing migration of the panel to React 19 + TypeScript + Tailwind 4, alongside production:
-  more than 1,200 unit tests (Vitest), more than 300 E2E tests (Playwright) on mobile and desktop,
-  and mutation testing.
-- Free, with no account and no limits; the paid plan, a Stripe subscription, syncs your data across
-  devices. Backend on Supabase (Postgres, Auth and Edge Functions in TypeScript): the paywall lives
-  in Postgres RLS policies, not in the client.
-- Accessibility audited (AA contrast, focus trap, `prefers-reduced-motion`), a choice of themes, a
-  bilingual ES/EN interface and 80 currencies.
+**What it does**
 
-**Built with:** vanilla JavaScript · React · TypeScript · Tailwind · Supabase · Postgres RLS ·
-Stripe · PWA · Cloudflare Pages
+- **Know what you're owed.** A free-running or Pomodoro timer, with each project's rate. Every session adds to this month's unbilled, billed and paid totals.
+- **Every due date, together.** Dated tasks, deliveries, domains and expenses all show up on one calendar. There are twelve sections and thirteen tools, and you can switch off any section you don't use.
+- **Your data, on your device.** Free, with no account and no limits: it's a PWA you can install, and it works offline. The only paid part, a Stripe subscription, is taking the panel from one device to another, and it's end-to-end encrypted: it's already unreadable when it leaves the browser (AES-256-GCM).
+- **Rebuilt, with a safety net.** It started out in JavaScript with no dependencies, and I rebuilt it from scratch in React 19, TypeScript and Tailwind 4, migrating the existing data. More than 1,500 unit tests (Vitest), more than 400 E2E tests (Playwright), nearly all on both mobile and desktop, and more than 2,400 mutants to check that the tests fail when they should.
+- **The server trusts no one.** Backend on Supabase (Postgres, Auth and Edge Functions in TypeScript): the paywall lives in Postgres RLS policies, not in the client.
+- **For everyone.** AA contrast measured in every theme, `prefers-reduced-motion` respected, an interface in English and Spanish, and 80 currencies.
 
-↳ Gemelo de § 5. La entradilla, como el primer bullet de `docs/cv/cv-en.html`; las cifras, las
-mismas (1.264 y 319 recontadas el 2026-11-07, dichas «more than»). Temas sin cifra, y sin usuarios,
-suscriptores ni ingresos. `https://snugport.app/` ya sirve la landing en inglés.
+**Con qué:** React · TypeScript · Tailwind · Vite · Supabase · Postgres RLS · Stripe · PWA · Cloudflare Pages
+
+↳ Reescrita el 2026-12-08, al salir la 1.0 (Fritz: Snugport por encima de Snugtone). Las cifras y sus fuentes, en el
+`CLAUDE.md`, «Snugport». Sin usuarios, suscriptores ni ingresos, y sin precios aquí.
 
 ---
 

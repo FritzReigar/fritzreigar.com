@@ -104,18 +104,16 @@ de nuevo en la 1.2 (2026-11-04): `plan/capturas.md` § «Lighthouse».
 
 **Título:** Proyectos
 
-**Snugtone** (primero y más grande)
-- Rótulo: App propia · Código abierto (MIT) · 1.0.2 para Windows
+**Snugtone** (segundo)
+- Rótulo: App propia · Código abierto (MIT) · 1.1.1 para Windows
 - > Reproductor de música de escritorio para tu propia biblioteca, en Rust con Tauri. Sin cortes
   > entre pistas, todos los discos al mismo volumen y una biblioteca de 9503 archivos que se
   > reescanea en 0,48 s.
 - Enlace: Ver el proyecto →
 
-**Snugport**
+**Snugport** (primero y más grande)
 - Rótulo: Producto propio · Gratis, con plan de pago
-- > Centro de operaciones para freelancers: horas con tarifa, proyectos, clientes, finanzas y
-  > vencimientos. En producción como PWA en JavaScript vanilla, y con el panel migrando a React y
-  > TypeScript con más de 1.200 pruebas unitarias.
+- > Panel para freelancers: cronómetro con tu tarifa, proyectos, clientes, vencimientos y finanzas en una sola página. Funciona en el navegador, sin cuenta y sin conexión. Hecho en React y TypeScript, con más de 1.500 pruebas unitarias.
 - Enlace: Ver el proyecto →
 
 **CPP-Galaxian-Engine** (pequeño, sin ficha)
@@ -137,7 +135,7 @@ ficha y sin presentar a Fritz como programador de videojuegos (decisión 11).
 1. **A mano y sin plantillas.** HTML, CSS y TypeScript escritos para cada caso, y Astro cuando la
    web tiene varias páginas. Poco JavaScript y nada que no se use.
 2. **Pruebas y CI que frenan el despliegue.** En la web del estudio, Playwright, axe y Lighthouse
-   pasan antes de publicar; en Snugport, Vitest, Playwright y mutantes; en Snugtone, 656 pruebas y
+   pasan antes de publicar; en Snugport, Vitest, Playwright y mutantes; en Snugtone, 712 pruebas y
    `cargo clippy` sin un aviso.
 3. **Lighthouse medido, no prometido.** Cada entrega sale con su nota en el móvil, medida y
    enseñada.
@@ -476,7 +474,7 @@ del perfil).
 
 ## 4. Ficha de Snugtone — `/proyectos/snugtone`
 
-**Rótulo:** Proyecto · App propia · Código abierto (MIT) · 1.0.2 para Windows
+**Rótulo:** Proyecto · App propia · Código abierto (MIT) · 1.1.1 para Windows
 
 **Título:** Snugtone
 
@@ -509,7 +507,7 @@ Código en GitHub ↗ (`https://github.com/FritzReigar/snugtone`)
 ### Medido
 
 - Biblioteca real de **9503 archivos y 161 GB**: rescaneo en **0,48 s**, unos **230 MB** de memoria
-- **609 pruebas** del núcleo y **31** de la cáscara; `cargo clippy` **sin un aviso**
+- **664 pruebas** del núcleo y **48** de la cáscara; `cargo clippy` **sin un aviso**
 - Importar y exportar M3U: **9503 rutas de ida y 9503 de vuelta**, sin perder una
 
 ### Cómo está hecho
@@ -563,43 +561,23 @@ lo que usa todo el mundo» para que se entienda sin contexto: **Fritz lo confirm
 **Título:** Snugport
 
 **Entradilla:**
-> Centro de operaciones para freelancers: tracker de horas con tarifa, proyectos, pipeline de
-> clientes, finanzas, vencimientos y checklists.
+> Panel para freelancers: cronómetro con tu tarifa, proyectos, clientes, vencimientos y finanzas en una sola página. Gratis, en el navegador y sin cuenta.
 
 **Acción:** Probar la app ↗ (`https://snugport.app/`)
 
-- La versión en producción, en JavaScript vanilla sin dependencias, es una PWA instalable que
-  funciona offline.
-- Migración en curso del panel a React 19 + TypeScript + Tailwind 4, en paralelo a producción: más
-  de 1.200 pruebas unitarias (Vitest), más de 300 E2E (Playwright) en móvil y escritorio, y
-  mutation testing.
-- Gratis, sin cuenta y sin límite; el plan de pago, por suscripción con Stripe, lleva tus datos
-  entre dispositivos. Backend sobre Supabase (Postgres, Auth y Edge Functions en TypeScript): el
-  muro de pago vive en las políticas RLS de Postgres, no en el cliente.
-- Accesibilidad auditada (contraste AA, trampa de foco, `prefers-reduced-motion`), temas a elegir,
-  interfaz bilingüe ES/EN y 80 divisas.
+**Qué hace**
 
-**Con qué:** JavaScript vanilla · React · TypeScript · Tailwind · Supabase · Postgres RLS · Stripe ·
-PWA · Cloudflare Pages
+- **Sabes lo que te deben.** Cronómetro libre o Pomodoro, con la tarifa de cada proyecto. Cada sesión se suma a lo que llevas este mes sin facturar, facturado y cobrado.
+- **Lo que vence, junto.** Las tareas con fecha, las entregas, los dominios y los gastos salen en un mismo calendario. Son doce secciones y trece herramientas, y la sección que no usas se apaga.
+- **Tus datos, en tu dispositivo.** Gratis, sin cuenta y sin límite: es una PWA que se instala y funciona sin conexión. Lo único de pago, por suscripción con Stripe, es llevar el panel entre dispositivos, y va cifrado de extremo a extremo: sale del navegador ya ilegible (AES-256-GCM).
+- **Rehecho y con red.** Nació en JavaScript sin dependencias y lo he rehecho entero en React 19, TypeScript y Tailwind 4, con la migración de los datos de antes. Más de 1.500 pruebas unitarias (Vitest), más de 400 E2E (Playwright), casi todas en móvil y escritorio, y más de 2.400 mutantes para comprobar que las pruebas fallan cuando deben.
+- **El servidor no se fía.** Backend sobre Supabase (Postgres, Auth y Edge Functions en TypeScript): el muro de pago vive en las políticas RLS de Postgres, no en el cliente.
+- **Para cualquiera.** Contraste AA medido en todos los temas, `prefers-reduced-motion` respetado, interfaz en español y en inglés y 80 divisas.
 
-↳ Los cuatro bullets de hoy (`index.html`, `docs/cv/cv-es.html`) con las cifras **recontadas el
-2026-11-07** (tanda 2.11) en `snugport-app/` (último commit `45e9e67`, panel v0.5.9, con cambios sin
-commit en dos archivos de pruebas): `npx vitest list` en `panel/` = **1.264** pruebas unitarias;
-`npx playwright test --list --grep-invert @estres` = 620 ejecuciones en 31 archivos, que son **319
-pruebas distintas** (301 en móvil y escritorio + 18 del proyecto `artefacto`). El 2026-11-04 eran
-1.246 y 315 (commit `e8a9a62`, panel v0.5.8): «más de 1.200» y «más de 300» siguen valiendo. React `^19.3.0` y Tailwind `^4.3.3` en `panel/package.json`. Mutation
-testing: los mutantes de `panel/tests/red/mutants.ts` (`npm run red`, `panel/CLAUDE.md`). **Temas,
-sin cifra:** la landing dice «uno de los siete temas»
-(`~/Projects/propios/snugport/snugport-web/public/es/index.html`, línea 525), que es la versión en
-producción; el panel en React lleva cinco en `panel/src/styles/themes.css` (nightwatch, daybreak,
-cuaderno, caoba y tinta); y Fritz dice que en React son cuatro (2026-11-04). Las tres cuentas no
-cuadran y cambian con la migración, así que no se da número. **80 divisas:** 80 entradas `{ code: … }` en
-`snugport-app/js/dominio.js` (recontadas el 2026-11-07). Stripe, RLS, Edge Functions, accesibilidad, bilingüe: verificados en
-agosto de 2026 (`CLAUDE.md` § «Proyecto principal: Snugport»). Sin usuarios, suscriptores ni
-ingresos. No se destaca por encima de Snugtone (tanda 1.1). **Gratis, con plan de pago:** lo
-decidió Fritz el 2026-11-04 (Desvíos de la 1.2), porque la landing dice «el panel es gratis. Lo
-que se paga es que viaje entre tus dispositivos» y «Gratis no es una prueba: todas las secciones,
-sin límite ni caducidad» (`https://snugport.app/es/`, leída ese día). Sin precios aquí.
+**Con qué:** React · TypeScript · Tailwind · Vite · Supabase · Postgres RLS · Stripe · PWA · Cloudflare Pages
+
+↳ Reescrita el 2026-12-08, al salir la 1.0 (Fritz: Snugport por encima de Snugtone). Las cifras y sus fuentes, en el
+`CLAUDE.md`, «Snugport». Sin usuarios, suscriptores ni ingresos, y sin precios aquí.
 
 ---
 
