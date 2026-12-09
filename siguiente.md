@@ -1,52 +1,46 @@
 # Cierre — portfolio
-Fecha: 2026-11-16
+Fecha: 2026-12-09
 Proyecto: portfolio
 
 ## 1. De qué va la siguiente
-La limpieza del corte: la semana de vuelta atrás ya ha pasado sin incidencias, así que se borran la web vieja (`portfolio-v1`) y las ramas que sobran (ahora también `analitica`), y se quita del `CLAUDE.md` el punto de la vuelta atrás.
-Es corta y no toca la web. La analítica está hecha y publicada (v1.0.1); las fases siguen cerradas.
+**Las tres cosas que faltan: la frase de Limpiezas Artemisa, la de Missphone y el perfil de GitHub.**
+El portfolio renovado ya está publicado y comprobado (`18cc836` y `c96a425`, con la CI en verde). GitHub se puede hacer aunque las frases no hayan llegado.
 
 ## 2. El prompt
 ```
-Portfolio: la limpieza del corte (v1.0.0, 2026-11-09).
+Portfolio: las frases de los clientes y mi perfil de GitHub.
 
-Lee plan/README.md, el «Pasada la semana sin incidencias» de la tanda 2.13
-en plan/fase-2.md y «Desarrollo y deploy» del CLAUDE.md. Trabaja en main.
-Primero comprueba con curl que el dominio sigue bien (portada 200, sin
-X-Robots-Tag, cf-cache-status DYNAMIC, www con 301 a la raíz, y el beacon
-de Web Analytics en la portada); si algo falla, paras y me lo dices. Lo del
-panel de Cloudflare lo hago yo: me dices qué tocar, un paso cada vez, y lo
-compruebas con curl o por la API (solo lectura) antes de seguir (borrar el
-proyecto portfolio-v1, con su despliegue 1483e40d; la deshabilitada «Cache
-Everything», si decido borrarla). Borra las ramas remotas astro,
-cloudflare/workers-autoconfig y analitica con mi OK, y las locales astro y
-analitica. Si tengo Search Console de fritzreigar.com, me guías para mandar
-el sitemap. Apunta la fecha en «Desvíos» de plan/fase-2.md y quita del
-CLAUDE.md el punto de la vuelta atrás. Cada push a main solo con mi OK en
-esta sesión.
+Lee el CLAUDE.md, plan/README.md y docs/siguiente-portfolio-2026-12.md
+entero. Pregúntame primero si ya han contestado los clientes. Con cada
+frase que haya llegado: en la ficha, en grande, justo debajo de la vitrina
+(en Missphone, en el sitio de «Lo mejor»), y en la portada, una línea con
+el nombre en su tarjeta, en español y en inglés. Si falta alguna, no te
+inventes nada y sigue.
+
+Después, GitHub: propónme los textos del perfil (nombre, bio, web, foto,
+README de perfil), qué repos fijar y las descripciones que hay que
+corregir. Los cambios de la cuenta, con mi OK. Enséñame la web antes de
+publicar: cada push a main, solo con mi OK en esa sesión.
 ```
 
 ## 3. Modelo y esfuerzo
-Opus 5.5 en **medio**: son pasos conocidos y lo delicado (borrar) lo confirmas tú.
+Opus 5.5 en **medio**: es ejecución, con el sitio de cada frase ya propuesto.
 
 ## 4. Cómo abrirla
-Sesión nueva en `~/Projects/propios/portfolio`, sin modo plan, en la rama `main`. Ya se puede: la semana acabó hoy.
+Sesión nueva en `~/Projects/propios/portfolio`, sin modo plan, en la rama `main`.
 
 ## 5. Qué traer
-- El panel de Cloudflare abierto, con la sesión iniciada.
-- Saber si tienes Search Console de fritzreigar.com.
+- Las frases de los dos clientes, si han contestado. Los mensajes para pedirlas están en `docs/siguiente-portfolio-2026-12.md`.
+- Chrome abierto, con la sesión de GitHub iniciada.
 
 ## 6. Qué te llevas
-- `portfolio-v1` borrado y la web vieja fuera de Cloudflare.
-- Solo la rama `main`, en GitHub y en local.
-- El sitemap nuevo mandado a Search Console, si la tienes.
-- El `CLAUDE.md` sin el punto de la vuelta atrás y la fecha apuntada en «Desvíos».
+- Las dos fichas de Trabajo y la portada, con lo que dicen los clientes.
+- Un perfil de GitHub con nombre, bio, web y foto, con Snugtone y el portfolio delante.
 
 ## 7. Decisiones que tomar
-- **La receta de Web Analytics** está escrita en `estudio-reigar/recetas/web-analytics-en-pages.md` y sin commit, porque ese repo tenía cambios de otra sesión a medias. Recomendada: commitearla aparte la próxima vez que abras el estudio, con una línea en su `CLAUDE.md` que la señale.
-- **La primera lectura de la analítica**, a partir del 23 de noviembre: visitas, fichas leídas y referentes (`t.co`). Recomendada: pedírmela en cualquier sesión del portfolio; es una consulta por la API, sin tocar nada.
-- **La QA en un teléfono de verdad y en Safari** sigue sin hacerse. Recomendada: cinco minutos en tu Nothing, y lo mismo en un iPhone si hay uno a mano.
-- **Las capturas con Navidad** de Missphone. Recomendada: rehacerlas antes del 6 de enero de 2027 (`plan/capturas.md`).
-- **`missphone/CLAUDE.md`** sigue diciendo que se factura por privado. Recomendada: corregirlo la próxima vez que abras Missphone.
-- **El Lighthouse de Artemisa** es del 2026-11-04. Recomendada: dejarlo hasta que caduque de verdad.
-- **«Al resto de España»**: la web lo dice así y el estudio en inglés dice «in Spain or abroad». Recomendada: dejarlo, salvo que quieras ofrecer trabajo fuera.
+- **Dónde van las frases.** Recomendada: en la ficha, en grande, y en la portada, en una línea.
+- **LinkedIn** espera al anuncio de Snugport: Fritz avisa, y entonces van la publicación con el enlace y los textos del perfil (`docs/linkedin-cambios-2026-12.md`).
+- **La limpieza del corte** sigue pendiente: borrar `portfolio-v1` (aún responde) y las ramas que sobran (`astro`, `analitica`, `cloudflare/workers-autoconfig`, `snugport-primero` y `fichas-ampliadas`, esta solo en local), y quitar del `CLAUDE.md` la vuelta atrás. Recomendada: en una sesión corta aparte.
+- **Las capturas con Navidad** de Missphone. Recomendada: rehacerlas cuando la tienda quite la Navidad, pasado el 6 de enero de 2027 (`plan/capturas.md`).
+- **La QA en un teléfono de verdad y en Safari** sigue sin hacerse. Recomendada: cinco minutos en el Nothing, y ahora además ampliando una captura.
+- **La primera lectura de la analítica.** Recomendada: pedirla en cualquier sesión del portfolio.
