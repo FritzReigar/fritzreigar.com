@@ -79,7 +79,8 @@ const { note, items } = Astro.props;
 
   @media (max-width: 35rem) {
     .figure-list__num {
-      font-size: var(--text-step);
+      /* Por debajo de 390 encoge con la ventana: «+1.800» no cabe en media columna a 360. */
+      font-size: min(var(--text-step), 18.4vw);
     }
   }
 </style>
