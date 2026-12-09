@@ -73,25 +73,19 @@ for (const path of ['/trabajo/missphone', '/trabajo/limpiezas-artemisa']) {
   });
 }
 
-test('Missphone: cinco parejas, con la flecha alternando su forma salvo en la del móvil', async ({
+test('Missphone: tres parejas, con la flecha alternando su forma salvo en la del móvil', async ({
   page,
 }, info) => {
   await page.goto('/trabajo/missphone');
   const pairs = page.locator('.pair');
-  await expect(pairs).toHaveCount(5);
+  await expect(pairs).toHaveCount(3);
   const shapes = await pairs.evaluateAll((items) =>
     items.map((pair) => {
       const ink = pair.querySelector('.ink');
       return ink ? ([...ink.classList].find((name) => name.startsWith('ink--arrow')) ?? '?') : '-';
     }),
   );
-  expect(shapes).toEqual([
-    'ink--arrow-up',
-    '-',
-    'ink--arrow-down',
-    'ink--arrow-up',
-    'ink--arrow-down',
-  ]);
+  expect(shapes).toEqual(['ink--arrow-up', '-', 'ink--arrow-down']);
 
   // «Antes» en tinta y «Después» en cobalto.
   const first = pairs.first();
@@ -105,14 +99,15 @@ test('Missphone: cinco parejas, con la flecha alternando su forma salvo en la de
   expect(visible).toBe(info.project.name !== 'movil');
 });
 
-test('Limpiezas Artemisa: «Qué se hizo» en siete filas sin capturas y cuatro cifras', async ({
+test('Limpiezas Artemisa: «Qué se hizo» en siete filas (cinco con captura), cinco cifras y tres capas', async ({
   page,
 }) => {
   await page.goto('/trabajo/limpiezas-artemisa');
   await expect(page.locator('.feature-rows > li')).toHaveCount(7);
-  await expect(page.locator('.feature-rows img')).toHaveCount(0);
-  await expect(page.locator('.figure-list > li')).toHaveCount(4);
-  await expect(page.locator('.case-closing h2')).toHaveCount(3);
+  await expect(page.locator('.feature-rows img')).toHaveCount(5);
+  await expect(page.locator('.figure-list > li')).toHaveCount(5);
+  await expect(page.locator('.layer-stack__layers > li')).toHaveCount(3);
+  await expect(page.locator('.case-closing h2')).toHaveCount(2);
 });
 
 // Las fichas de Proyectos (tanda 2.6). La primera pantalla de Snugtone, de spec § 7: a 390, la
@@ -175,16 +170,16 @@ for (const path of ['/proyectos/snugtone', '/proyectos/snugport']) {
   });
 }
 
-test('Snugtone: cuatro filas (tres con captura), cinco cifras, tres capas y dos columnas de cierre', async ({
+test('Snugtone: cinco filas (cuatro con captura), cinco cifras, tres capas y dos columnas de cierre', async ({
   page,
 }) => {
   await page.goto('/proyectos/snugtone');
   const rows = page.locator('.feature-rows > li');
-  await expect(rows).toHaveCount(4);
+  await expect(rows).toHaveCount(5);
   const withShot = await rows.evaluateAll((items) =>
     items.map((row) => !!row.querySelector('img')),
   );
-  expect(withShot).toEqual([true, true, true, false]);
+  expect(withShot).toEqual([true, true, true, true, false]);
 
   const figures = page.locator('.figure-list > li .figure-list__num');
   await expect(figures).toHaveText(['0,48 s', '230 MB', '664', '0', '9503']);
@@ -219,4 +214,47 @@ test('Snugport: vitrina, cita, cinco filas (cuatro con captura), cinco cifras, c
   await expect(page.locator('.figure-list > li')).toHaveCount(5);
   await expect(page.locator('.layer-stack__layers > li')).toHaveCount(3);
   await expect(page.locator('.case-closing h2')).toHaveText(['Con qué', 'Probarlo']);
+});
+
+test('Missphone: «Lo que tiene ahora», tres filas con captura', async ({ page }) => {
+  await page.goto('/trabajo/missphone');
+  await expect(page.locator('.feature-rows > li')).toHaveCount(3);
+  await expect(page.locator('.feature-rows img')).toHaveCount(3);
+});
+
+// Las capturas que se amplían (Shot con `zoom`, Lightbox.astro y main.ts).
+test('una captura se amplía al pulsarla y, al cerrar, el foco vuelve a ella', async ({ page }) => {
+  await page.goto('/proyectos/snugport');
+  const dialog = page.getByRole('dialog', { name: 'Captura ampliada' });
+  const links = page.locator('.feature-rows a[data-zoom]');
+  await expect(dialog).toBeHidden();
+
+  await links.first().click();
+  await expect(dialog).toBeVisible();
+  const image = dialog.locator('img');
+  await expect(image).toHaveAttribute('alt', /.+/);
+  await expect
+    .poll(() => image.evaluate((img) => (img as HTMLImageElement).naturalWidth))
+    .toBeGreaterThanOrEqual(1000);
+  await page.keyboard.press('Escape');
+  await expect(dialog).toBeHidden();
+  await expect(links.first()).toBeFocused();
+
+  await links.nth(1).click();
+  await expect(dialog.locator('img')).toHaveCount(1);
+  await dialog.getByRole('button', { name: 'Cerrar' }).click();
+  await expect(dialog).toBeHidden();
+});
+
+test('en inglés, las capturas de Snugport son las de la interfaz en inglés', async ({ page }) => {
+  const hrefs = async (path: string) => {
+    await page.goto(path);
+    return page
+      .locator('a[data-zoom]')
+      .evaluateAll((links) => links.map((link) => link.getAttribute('href')));
+  };
+  const es = await hrefs('/proyectos/snugport');
+  const en = await hrefs('/en/projects/snugport');
+  expect(en).toHaveLength(es.length);
+  expect(en.filter((href) => es.includes(href))).toEqual([]);
 });

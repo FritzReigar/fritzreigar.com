@@ -1,11 +1,11 @@
 ---
 // La trayectoria (plan/spec-visual.md § 2.2, «Portada»): una tabla de tres columnas (fechas en
-// Archivo 75 % negrita a --text-l, puesto en negrita, dónde), con las filas separadas por un
+// Archivo 75 % negrita a --text-l, puesto en negrita con una línea de qué hace, dónde), con las filas separadas por un
 // filete fino. A 45rem o menos, cada fila es una ficha de tres líneas y la cabecera queda solo
 // para lectores de pantalla.
 interface Props {
   headers: { dates: string; role: string; place: string };
-  rows: readonly { dates: string; role: string; place: string }[];
+  rows: readonly { dates: string; role: string; text: string; place: string }[];
 }
 
 const { headers, rows } = Astro.props;
@@ -22,8 +22,8 @@ const { headers, rows } = Astro.props;
     {rows.map((row) => (
       <tr>
         <td class="career-table__dates">{row.dates}</td>
-        <td class="career-table__role">{row.role}</td>
-        <td>{row.place}</td>
+        <td><strong>{row.role}</strong><p>{row.text}</p></td>
+        <td class="career-table__place">{row.place}</td>
       </tr>
     ))}
   </tbody>
@@ -58,8 +58,18 @@ const { headers, rows } = Astro.props;
     white-space: nowrap;
   }
 
-  .career-table__role {
+  strong {
     font-weight: var(--weight-bold);
+  }
+
+  p {
+    max-width: 52ch;
+    margin: 0;
+    color: var(--color-text-muted);
+  }
+
+  .career-table__place {
+    width: 19rem;
   }
 
   @media (max-width: 45rem) {
@@ -80,7 +90,8 @@ const { headers, rows } = Astro.props;
     }
 
     td,
-    .career-table__dates {
+    .career-table__dates,
+    .career-table__place {
       display: block;
       width: auto;
       padding: 0;

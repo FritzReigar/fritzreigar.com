@@ -75,6 +75,9 @@ web se publica pasado Reyes, se rehacen con el mismo `trabajos.json`, guardado e
 | `missphone/vitrina/missphone-mobile-2026-11-04.png` | 780×1688 (390×844 a 2×) | `https://missphone.es/` | 2026-11-04 | La misma portada en el móvil: la foto de las fundas arriba, el titular y los dos botones debajo. |
 | `missphone/vitrina/missphone-desktop-2026-10-08-estudio.webp` | 1440×900 | copia de `estudio/web/src/assets/cases/missphone-desktop.webp` | 2026-10-08 | (de reserva; mismo `alt` que la de hoy) |
 | `missphone/vitrina/missphone-mobile-2026-10-08-estudio.webp` | 780×1688 | copia de `estudio/web/src/assets/cases/missphone-mobile.webp` | 2026-10-08 | (de reserva; mismo `alt` que la de hoy) |
+| `missphone/hoy/disenalo.png` | 1225×676 | `missphone/docs/fase-4/ (recorte)` | 2026-11-11 | La tienda online de Missphone, con el bloque «Diséñalo tú»: funda, taza, camiseta, cojín, marco y dos alfombrillas, cada una con su precio y su botón. |
+| `missphone/hoy/reparacion-iphone.png` | 1225×676 | `missphone/docs/fase-4/ (recorte)` | 2026-11-11 | La página de reparación de iPhone en Benetússer: el titular, el botón de presupuesto, la foto de un taller y, debajo, las ocho averías. |
+| `missphone/hoy/navidad.png` | 1288×690 | `missphone.es/regalos-de-navidad/` | 2026-12-09 | La página de regalos de Navidad: cabecera verde con copos, el titular, dos botones y la foto de unos regalos envueltos. |
 
 Las del estudio **ya no cuadran** con la portada de hoy: llevan arriba la franja del aviso de
 envío, «Inicio» en el menú y las cuatro entradas bajo el hero, donde hoy van «Navidad» y el bloque
@@ -87,8 +90,13 @@ lienzo prefiere la portada sin temporada.
 
 | Archivo | Tamaño | Origen | Fecha | `alt` |
 |---|---|---|---|---|
-| `limpiezas-artemisa/limpiezas-artemisa-desktop.webp` | 1440×900 | copia de `estudio/web/src/assets/cases/` | 2026-10-08 | Portada de limpiezasartemisa.com en el ordenador: fondo azul noche, el titular «La limpieza bien hecha se nota al entrar», los botones de presupuesto y de WhatsApp y la foto de un salón limpio. |
-| `limpiezas-artemisa/limpiezas-artemisa-mobile.webp` | 780×1688 (390×844 a 2×) | copia de `estudio/web/src/assets/cases/` | 2026-10-08 | La misma portada en el móvil: el titular, los dos botones y la foto debajo. |
+| `limpiezas-artemisa/2026-12-09/portada-escritorio.png` | 2880×1800 | `https://www.limpiezasartemisa.com` | 2026-12-09 | Portada de limpiezasartemisa.com en el ordenador: fondo azul noche, el titular «La limpieza bien hecha se nota al entrar», los botones de presupuesto y de WhatsApp y la foto de un salón limpio. |
+| `limpiezas-artemisa/2026-12-09/portada-movil.png` | 780×1688 (390×844 a 2×) | `https://www.limpiezasartemisa.com` | 2026-12-09 | La misma portada en el móvil: el titular, los dos botones y la foto debajo. |
+| `limpiezas-artemisa/2026-12-09/servicios.png` | 2560×1440 | `https://www.limpiezasartemisa.com` | 2026-12-09 | La lista de servicios de limpiezasartemisa.com, numerada: hogares, oficinas y locales, comunidades y cristales, cada uno con su frase y su flecha. |
+| `limpiezas-artemisa/2026-12-09/comunidades.png` | 2560×1440 | `https://www.limpiezasartemisa.com` | 2026-12-09 | La página de limpieza de comunidades en Valencia: el titular sobre fondo azul noche, dos líneas y los botones de presupuesto y de WhatsApp. |
+| `limpiezas-artemisa/2026-12-09/formulario.png` | 2560×1440 | `https://www.limpiezasartemisa.com` | 2026-12-09 | El formulario «Pide tu presupuesto», con el teléfono, el correo, la zona y el horario al lado. |
+| `limpiezas-artemisa/2026-12-09/galeria.png` | 2560×1440 | `https://www.limpiezasartemisa.com` | 2026-12-09 | La galería de la portada: el equipo de Artemisa limpiando un salón, la escalera de una comunidad y un garaje. |
+| `limpiezas-artemisa/2026-12-09/blog.png` | 2560×1440 | `https://www.limpiezasartemisa.com` | 2026-12-09 | El blog, con tres guías de limpieza: la de hogares, la de comunidades y la de oficinas. |
 
 La portada de las dos enseña la nota y el número de reseñas que la propia web publica; el texto
 de la ficha no cita la cifra (es de su perfil de Google).
@@ -110,6 +118,9 @@ LCP 2,36–2,45 s, CLS ≤ 0,015, TBT 0–144 ms. Cambia respecto a lo que decí
 («de 94 a 98»), así que allí pasa a **rendimiento 95-96 y 100 en accesibilidad, buenas prácticas
 y SEO**, dicho de esas tres páginas.
 
+**Repetido el 2026-12-09**, con la web ya en Astro y las mismas tres páginas (3 pasadas en cada una): 97 en la portada,
+98 en comunidades y 97-98 en hogares, y 100 en lo demás; la portada descarga 127 KB. La ficha dice **97-98**.
+
 ## Snugtone
 
 Copias de `~/Projects/propios/snugtone/assets/`, las del README. Todo lo que sale es libre (música
@@ -122,6 +133,7 @@ lo dice la nota de las capturas de la ficha.
 | `snugtone/captura-busqueda.png` | 1280×860 | `snugtone/assets/` | 2026-10-16 | Snugtone en tema claro: la búsqueda «format:mp3 duration:>2:30» acota la biblioteca a 11 pistas. |
 | `snugtone/captura-ecualizador.png` | 1280×860 | `snugtone/assets/` | 2026-10-16 | El ecualizador de diez bandas de Snugtone, con el preamplificador y el aviso de que subir bandas puede saturar. |
 | `snugtone/captura-musicbrainz.png` | 1280×860 | `snugtone/assets/` | 2026-10-16 | La búsqueda de etiquetas en MusicBrainz: varias ediciones de las Variaciones Goldberg, ordenadas por cuántas pistas coinciden. |
+| `snugtone/mini-player.png` | 760×240 | `snugtone/web/public/media/` | 2026-11 | El mini-reproductor de Snugtone: una ventana pequeña con la portada, el título, los controles y el corazón. |
 
 ## Snugport
 
@@ -136,10 +148,6 @@ El panel 1.0 en producción (`https://app.snugport.app`) con su demo técnica, e
 | `snugport/panel-1.0/cronometro-es.png` | 2400×1350 | panel 1.0 | 2026-12-08 | El cronómetro de Snugport: un ojo de buey que se llena mientras trabajas, lo que llevas este mes sin facturar, facturado y cobrado, y el historial de sesiones. |
 | `snugport/panel-1.0/vencimientos-es.png` | 2400×1350 | panel 1.0 | 2026-12-08 | Los vencimientos de Snugport: el calendario de diciembre con sus avisos y, al lado, la lista de tareas, entregas, dominios y gastos por fecha. |
 | `snugport/panel-1.0/herramientas-es.png` | 2400×1350 | panel 1.0 | 2026-12-08 | Las herramientas de Snugport en una cuadrícula: la calculadora, la tarifa por hora, las comisiones de pasarela, el conversor de divisas, el comprobador de contraste y otras. |
+| `snugport/panel-1.0/*-en.png` (las seis) | como las `-es` | panel 1.0 | 2026-12-08 | Las mismas, con la interfaz en inglés: salen en `/en/`. |
 | `snugport/panel-1.0/tema-cuaderno-es.png` | 2400×1350 | panel 1.0 | 2026-12-08 | El Inicio de Snugport en un tema claro, de color papel: el puerto pintado en tonos rosados y, debajo, el cronómetro, la siguiente tarea y lo que vence. |
 
-## Galaxian
-
-| Archivo | Tamaño | Origen | Fecha | `alt` |
-|---|---|---|---|---|
-| `galaxian/cpp-galaxian-engine.webp` | 1200×675 | copia de `assets/img/proyectos/cpp-galaxian-engine.webp` (un fotograma del `gameplay_preview.gif` de su repo) | 2026-08-21 | CPP-Galaxian-Engine en marcha: la formación de naves enemigas arriba, la nave del jugador abajo y los marcadores sobre fondo negro. |

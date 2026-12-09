@@ -4,10 +4,7 @@
   "kicker": "App propia · Código abierto (MIT) · 1.1.1 para Windows",
   "title": "Snugtone",
   "lede": "Reproductor de música de escritorio para tu propia biblioteca, escrito en Rust con Tauri. Gratis y de código abierto.",
-  "primary": {
-    "text": "Descargar para Windows ↗",
-    "href": "https://github.com/FritzReigar/snugtone/releases"
-  },
+  "primary": { "text": "Descargar en snugtone.app ↗", "href": "https://snugtone.app/es/" },
   "secondary": { "text": "Código en GitHub ↗", "href": "https://github.com/FritzReigar/snugtone" },
   "card": {
     "label": "App propia · Código abierto (MIT) · 1.1.1 para Windows",
@@ -38,7 +35,7 @@
         {
           "title": "Va rápido con una biblioteca grande.",
           "text": [
-            "Rescaneo en 0,48 s, la lista en menos de un segundo, carpetas vigiladas y un buscador que acota (",
+            "Rescaneo en 0,48 s, la lista en torno a un segundo, carpetas vigiladas y un buscador que acota (",
             { "code": "formato:flac" },
             ", ",
             { "code": "duracion:>3:30" },
@@ -52,6 +49,11 @@
           "title": "Arregla sin tocar tus archivos.",
           "text": "Comprueba FLAC y ALAC muestra a muestra con su MD5, corrige etiquetas en la biblioteca y no en el archivo, y trae etiquetas de MusicBrainz enseñando la comparación campo a campo antes de cambiar nada.",
           "shot": "snugtone-musicbrainz"
+        },
+        {
+          "title": "Se queda encima.",
+          "text": "Con Ctrl+M pasa a un mini-reproductor que no se tapa con otras ventanas: la portada, los controles y el corazón. Una búsqueda se guarda como lista inteligente, que se pone al día sola, y el aleatorio puede ir por discos enteros.",
+          "shot": "snugtone-mini-player"
         },
         {
           "title": "Se configura.",
@@ -97,7 +99,7 @@
         },
         {
           "title": "Descargar",
-          "text": "El instalador para Windows está en GitHub. No está firmado: Windows avisará con «Windows protegió su PC»; se pulsa «Más información» y «Ejecutar de todas formas». El código está pensado también para Linux, que va después; macOS y móvil, más adelante. Licencia MIT.",
+          "text": "El instalador para Windows está en GitHub. No está firmado: Windows avisará con «Windows protegió su PC»; se pulsa «Más información» y «Ejecutar de todas formas». Después van macOS y Linux. Licencia MIT.",
           "action": {
             "text": "Descargar para Windows ↗",
             "href": "https://github.com/FritzReigar/snugtone/releases"

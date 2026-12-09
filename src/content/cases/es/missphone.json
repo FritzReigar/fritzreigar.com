@@ -4,7 +4,10 @@
   "kicker": "Cliente · Tienda online heredada · En mantenimiento",
   "title": "Missphone",
   "lede": "Tienda de móviles de Benetússer (Valencia): fundas personalizadas, accesorios, reparaciones y regalos con foto, en la tienda de la calle y en su tienda online. La tienda online no la hice yo: la heredé funcionando, y esto es lo que he hecho con ella.",
-  "primary": { "text": "Ver la tienda ↗", "href": "https://missphone.es/" },
+  "primary": {
+    "text": "Ver la tienda ↗",
+    "href": "https://missphone.es/"
+  },
   "secondary": {
     "text": "El caso contado para negocios, en estudioreigar.com ↗",
     "href": "https://estudioreigar.com/casos/missphone"
@@ -12,9 +15,14 @@
   "card": {
     "label": "Cliente · Tienda online heredada · En mantenimiento",
     "summary": "Tienda de móviles de Benetússer con fundas personalizadas, accesorios, reparaciones y regalos con foto. Heredé su tienda WooCommerce: recuperé el control, la puse página a página al nivel de la portada, le añadí los regalos que se diseñan en la web y la lancé.",
-    "shots": ["missphone-desktop"]
+    "shots": [
+      "missphone-desktop"
+    ]
   },
-  "showcase": { "desktop": "missphone-desktop", "phone": "missphone-mobile" },
+  "showcase": {
+    "desktop": "missphone-desktop",
+    "phone": "missphone-mobile"
+  },
   "meta": {
     "title": "Missphone · Trabajo · Fritz Reigar",
     "description": "Una tienda WooCommerce heredada: recuperar el control, regalos que se diseñan en la web, 39 páginas al nivel de la portada, la entrega y el lanzamiento."
@@ -34,7 +42,7 @@
         "El catálogo repetía la misma ficha por cada modelo de móvil.",
         "La administración estaba repartida entre varias manos."
       ],
-      "outro": "Es lo que le pasa a una web que lleva años abierta sin nadie que la cuide. De quien la montó no hablo: no sé con qué presupuesto trabajó ni qué le pidieron."
+      "outro": "Es lo que le pasa a una web que lleva años abierta sin nadie que la cuide."
     },
     "beforeAfter": {
       "title": "Antes y después",
@@ -64,17 +72,6 @@
           "tall": true
         },
         {
-          "title": "Las categorías de la portada",
-          "before": {
-            "text": "El nombre de cada categoría montado sobre su foto, a veces encima del propio producto.",
-            "shot": "missphone-before-categories"
-          },
-          "after": {
-            "text": "Tarjetas con la foto a un lado y, al otro, el nombre y el precio desde el que empieza.",
-            "shot": "missphone-after-categories"
-          }
-        },
-        {
           "title": "Una categoría, la de fundas",
           "before": {
             "text": "Cuatro párrafos en gris sobre una foto de fundas, que no se leían.",
@@ -84,32 +81,49 @@
             "text": "La cabecera de color, con un titular que se lee, un botón para hacerla con tu foto y la foto enmarcada; la misma cabecera en todas las páginas.",
             "shot": "missphone-after-cases-page"
           }
+        }
+      ]
+    },
+    "featureRows": {
+      "title": "Lo que tiene ahora",
+      "items": [
+        {
+          "title": "Regalos que diseña quien compra.",
+          "text": "Funda, taza, camiseta, cojín, marco o alfombrilla, con tu foto o tu texto. Se ve cómo queda antes de pagar.",
+          "shot": "missphone-design-your-own"
         },
         {
-          "title": "Más abajo, en la portada",
-          "before": {
-            "text": "Un bloque de accesorios con el texto en gris sobre una foto oscura, casi invisible.",
-            "shot": "missphone-before-home-lower"
-          },
-          "after": {
-            "text": "En ese sitio, la tienda de la calle con su propio bloque, «La tienda, en Benetússer»: la dirección, la foto del local y botones para llamar y para llegar.",
-            "shot": "missphone-after-home-lower"
-          }
+          "title": "Una página para reparar el iPhone.",
+          "text": "Con sus ocho averías, de la pantalla rota al móvil mojado, y un botón para pedir presupuesto.",
+          "shot": "missphone-iphone-repair"
+        },
+        {
+          "title": "La temporada, desde el menú.",
+          "text": "Navidad, San Valentín o el Día de la Madre se encienden y se apagan sin tocar código. Esta es la de Navidad.",
+          "shot": "missphone-christmas"
         }
       ]
     },
     "figureList": {
       "title": "Las cifras",
       "items": [
-        { "num": "39", "text": "páginas puestas al nivel de la portada: 37 rehechas y 2 nuevas" },
-        { "num": "8", "text": "productos que se diseñan y se compran en la web" },
+        {
+          "num": "39",
+          "text": "páginas puestas al nivel de la portada: 37 rehechas y 2 nuevas"
+        },
+        {
+          "num": "8",
+          "text": "productos que se diseñan y se compran en la web"
+        },
         {
           "num": "268",
           "unit": "→ 8",
           "text": "fichas repetidas por modelo, fundidas en 8 productos con desplegable (252 modelos)"
         },
-        { "num": "15", "text": "extensiones propias en PHP (mu-plugins)" },
-        { "num": "14", "text": "parejas de antes y después, con el mismo lienzo" }
+        {
+          "num": "15",
+          "text": "extensiones propias en PHP (mu-plugins)"
+        }
       ]
     },
     "phaseList": {
@@ -117,27 +131,27 @@
       "items": [
         {
           "title": "El rescate",
-          "text": "Primero, recuperar el control: la administración y los avisos, a nombre de la casa; una copia de seguridad comprobada antes de tocar nada; los pagos con tarjeta y Bizum y los gastos de envío, revisados con pedidos de prueba. Y el catálogo: 268 fichas que repetían el mismo producto por cada modelo de móvil, fundidas en 8 productos con un desplegable de modelo, con cada dirección vieja redirigida (301) a su producto con el modelo ya elegido."
+          "text": "La administración, a nombre de la tienda; una copia de seguridad comprobada, y los pagos y los envíos revisados con pedidos de prueba. Y el catálogo: 268 fichas repetidas por modelo de móvil pasaron a ser 8, y cada dirección vieja lleva a la nueva."
         },
         {
           "title": "Los regalos que se diseñan en la web",
-          "text": "Taza, camiseta, cojín y marco, y después alfombrillas y puzles: 8 productos con el diseñador en la propia ficha, y una extensión que impide comprarlos sin su diseño. Las 8 páginas de regalo, con foto, texto y un botón que lleva a diseñar o a comprar."
+          "text": "Taza, camiseta, cojín, marco, alfombrillas y puzles se diseñan en su propia ficha, y nadie puede comprarlos sin su diseño."
         },
         {
           "title": "Las páginas, al nivel de la portada",
-          "text": "37 páginas rehechas —regalo, ocasión, accesorios y las 14 marcas— y 2 nuevas, con las piezas de la portada: cabecera de color con la foto enmarcada, bandas, tarjetas y fotos. El CSS compartido, escrito una vez en bloques con nombre y no página a página. Y la portada, con una cabecera propia."
+          "text": "37 páginas rehechas con las piezas de la portada, y 2 nuevas. El CSS se escribió una vez, en bloques con nombre, y vale para todas."
         },
         {
           "title": "Los flecos",
-          "text": "Un solo H1 y texto alternativo en cada página, los textos que prometían lo que la tienda no tenía, la tienda y las fichas maquetadas, la imagen al compartir la portada y una limpieza a fondo antes de la copia final."
+          "text": "Un solo H1 y texto alternativo en cada página, los textos corregidos y una limpieza a fondo antes de la copia final."
         },
         {
           "title": "La entrega",
-          "text": "La web recorrida entera, de la portada al carrito, en escritorio y en móvil; una copia final verificada archivo a archivo; y la entrega en persona, en la tienda, con un documento de todo lo que decidí en su nombre para que lo revisen."
+          "text": "La web recorrida entera, de la portada al carrito, en el ordenador y en el móvil; una copia final verificada archivo a archivo, y la entrega en persona, en la tienda."
         },
         {
           "title": "El lanzamiento",
-          "text": "La entrada de estreno en el blog y la ficha de Google al día; una página de reparación de iPhone con sus ocho averías y sus datos estructurados; la tienda convertida en escaparate, con las categorías y los productos que se diseñan; y la temporada (Navidad, San Valentín, el Día de la Madre…) que se enciende y se apaga desde el menú, sin tocar código."
+          "text": "La entrada de estreno en el blog, la ficha de Google al día y la tienda online convertida en escaparate."
         }
       ],
       "today": "Hoy sigue en mantenimiento."
@@ -160,10 +174,6 @@
         {
           "title": "Cómo se trabajó",
           "text": "Nada se da por hecho sin medirlo en la web servida, y antes de cada cambio va su copia y su «antes» capturado. Es una tienda con pedidos y datos de clientes: no se improvisa."
-        },
-        {
-          "title": "Lo que no se enseña",
-          "text": "Cuánto vende, lo que invierte en anuncios y lo que rinden, los datos de sus clientes y el panel de la tienda. Tampoco cómo está protegida. Son suyos, y no se publican ni con permiso."
         }
       ]
     }

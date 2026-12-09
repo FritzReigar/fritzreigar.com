@@ -87,7 +87,7 @@ Una sola familia, **Archivo variable** (ejes `wdth` 62–125 y `wght` 400–900;
 | `--text-l` | 18,4 px | texto de la banda del estudio, fechas de la trayectoria |
 | `--text-lede` | 18,4 · 21,6 px | entradillas (hero, ficha, contacto, capas) |
 | `--text-h4` | 19,2 px | título de cada fase |
-| `--text-h3` | 24 px | títulos de pareja, del cierre, de las capas y de Galaxian; «Antes/Después» |
+| `--text-h3` | 24 px | títulos de pareja, del cierre, y de las capas; «Antes/Después» |
 | `--text-principle` | 24 · 32 px | principios de «Cómo trabajo» y títulos de «Qué hace» |
 | `--text-quote` | 25,6 · 48 px | `PullQuote` (Lo mejor, Por qué) |
 | `--text-card` | 41,6 · 72 px | títulos de tarjeta (Missphone, Artemisa, Snugtone, Snugport) |
@@ -95,8 +95,9 @@ Una sola familia, **Archivo variable** (ejes `wdth` 62–125 y `wght` 400–900;
 | `--text-step` | 70,4 px | números de las fases; cifras de `FigureList` a 35rem o menos |
 | `--text-figure` | — · 158,4 px | cifras de `FigureList` (a 390 manda `--text-step`) |
 | `--text-poster` | 58,5 · 216 px | títulos de sección |
-| `--text-case` | 87,4 · 322,6 px | título de ficha |
+| `--text-case` | 84,6 · 308,8 px | título de ficha: MISSPHONE, la palabra más larga, cabe en la caja |
 | `--text-hero` | 112 · 388,8 px | el nombre y el «404» |
+| `--text-two-lines` | según el alto | tope de los carteles de dos líneas (el nombre y Limpiezas Artemisa) en las ventanas bajas: lo de debajo de la regla se ve sin bajar |
 | `--leading-body` · `-lede` · `-tight` · `-card` · `-poster` · `-hero` | 1.6 · 1.5 · 1.1 · 0.9 · 0.8 · 0.78 | cuerpo · entradillas y campos · subtítulos · tarjetas y números · carteles · nombre y 404 |
 | `--tracking-poster` · `--tracking-hero` | -0.02em · -0.025em | carteles · nombre y 404 |
 
@@ -111,7 +112,7 @@ normal en el HTML y en `contenido.md`). Los rótulos pequeños (`.label`) van en
 | `--space-section` | 72 · 136 px | encima de cada sección; encima de la banda del estudio y de las bandas de capturas |
 | `--space-band` | 48 · 96 px | relleno vertical de la banda del estudio |
 | `--space-block` | 32 · 56 px | bajo cada título de sección; entre bloques de una sección; encima de cada pareja |
-| `--space-block-l` | 56 · 96 px | entre Snugport y la fila de Snugtone + Galaxian |
+| `--space-block-l` | 56 · 96 px | entre Snugport y Snugtone |
 | `--space-end` | 64 · 120 px | al final de la última sección de cada página |
 | `--space-inset` | 20 · 40 px | relleno de los bloques celestes |
 | `--space-hero-top` | 24 · 43 px | encima del nombre y del título de ficha |
@@ -246,7 +247,7 @@ Foco: 2 px de `--color-focus` a 3 px de distancia, en todo; dentro de la banda d
 | `Label` | rótulo pequeño en caja normal, gris | — | sobre celeste, `--color-on-sky-muted` |
 | `StatusBadge` | cuadrado cobalto + «Acepto proyectos», rodeado por `InkOval` | `text` | — |
 | `Ink` | trazo a mano en SVG, `aria-hidden`, con `pathLength="1"` para trazarse | `shape ('oval'\|'arrow'\|'arrow-down')`, `trigger ('load'\|'scroll')` | óvalo (estado) · flecha recta (404) · flecha que baja y sube (parejas, alternas) |
-| `Shot` | una captura con su marco de 1 px y fondo `--color-surface` | `src, alt, width, height, sizes, loading?` | `phone`: se oculta a 35rem o menos |
+| `Shot` | una captura con su marco de 1 px y fondo `--color-surface` | `src, alt, width, height, sizes, loading?` | `phone`: se oculta a 35rem o menos · `zoom` (todas las de las fichas): se amplía al pulsarla, en el `<dialog>` de `Lightbox`; sin JS, abre la imagen |
 | `StackList` | etiquetas de tecnología con filete fino | `items` | — |
 | `SectionTitle` | el cartel: `h2` en Archivo 62 % a `--text-poster`, con la regla cobalto de 6 px y el 22 % de ancho debajo | `id, text, tone ('plain'\|'accent')` | sobre cobalto, texto y regla en `--color-on-accent`; entra con el scroll (§ 4) |
 | `Avatar` | el dibujo vectorizado, en línea | `alt` | se dibuja al cargar (§ 4) |
@@ -268,16 +269,15 @@ Foco: 2 px de `--color-focus` a 3 px de distancia, en todo; dentro de la banda d
 | `WorkCard` | la tarjeta normal: captura (1-6) y texto (8-12) sobre el fondo | `entry` | — (Artemisa) |
 | `ShotBands` | dos bandas de seis capturas (cada serie dos veces seguida, con las mismas URL: no se descarga nada más, y la banda cubre de borde a borde hasta 2560 px y más), entre filetes fuertes, que se desplazan en sentidos contrarios con el scroll; `aria-hidden`, `alt=""` | `rows[2][6]` | quietas sin soporte o con movimiento reducido |
 | `ProjectFeature` | el proyecto grande: texto (1-4) y tres capturas (5-12: una entera arriba y dos debajo) | `entry` | a 35rem o menos, las tres en columna (Snugtone) |
-| `ProjectCard` | captura y texto en 5fr 3fr, en las columnas 1-8 | `entry` | a 35rem o menos, apilado (Snugport) |
-| `ProjectMini` | captura, rótulo, título a `--text-h3`, dos líneas y enlace al repositorio, en 9-12 con filete a la izquierda | `title, label, text, href, shot` | por debajo de 60rem, filete arriba (Galaxian) |
+| `ProjectCard` | captura y texto en 2fr 1fr, a todo el ancho | `entry` | a 35rem o menos, apilado (Snugtone) |
 | `PrincipleList` | cuatro principios en 2 columnas, cada uno con filete fuerte de 2 px arriba y título en caja alta a `--text-principle` | `items[{title, text}]` | 1 columna por debajo de 60rem |
-| `CareerTable` | tabla de tres columnas (fechas en Archivo 75 % negrita a `--text-l`, puesto en negrita, dónde), filas separadas por filete fino | `rows` | a 45rem o menos cada fila es una ficha de tres líneas (la cabecera queda solo para lectores de pantalla) |
+| `CareerTable` | tabla de tres columnas (fechas en Archivo 75 % negrita a `--text-l`, puesto en negrita con una línea de qué hace, dónde), filas separadas por filete fino | `rows` | a 45rem o menos cada fila es una ficha de tres líneas (la cabecera queda solo para lectores de pantalla) |
 | `CareerExtra` | formación e idiomas en dos columnas con subtítulo en caja alta, y el CV discreto (`ArrowLink`) | `education[], languages, cvHref` | 1 columna por debajo de 60rem |
-| `ContactSection` | `SectionTitle`, la entradilla (con «estudioreigar.com» enlazado), el correo y el CV en gris (1-6) y `ContactForm` (8-12) | `photo?` | sin foto (por defecto) · con foto (§ 2.5) |
+| `ContactSection` | `SectionTitle`, la entradilla (con «estudioreigar.com» enlazado), el correo (1-6) y `ContactForm` (8-12) | `photo?` | sin foto (por defecto) · con foto (§ 2.5) |
 | `ContactForm` | nombre, email, mensaje y «Enviar», etiqueta encima de cada campo, campos de 48 px con borde fuerte; asunto oculto | `action, lang` | reposo · enviando («Enviando…» en el botón, que pasa a `--color-accent-hover` con `aria-disabled`) · enviado (una línea bajo el botón con el cuadrado cobalto, `role="status"`) · error (la misma línea en `--color-error`, con el correo enlazado, `role="alert"`); los textos, en `contenido.md` § 1.7; la validación es la del navegador (`required`, `type="email"`); sin JS, POST normal a Formspree. Dibujados en `#estados-formulario` |
 
-**Las tarjetas se pulsan enteras** (`WorkFeature`, `WorkCard`, `ProjectFeature`, `ProjectCard` y
-`ProjectMini`): su `ArrowLink` lleva un `::after` que cubre la tarjeta. Sigue habiendo un solo enlace
+**Las tarjetas se pulsan enteras** (`WorkFeature`, `WorkCard`, `ProjectFeature` y
+`ProjectCard`): su `ArrowLink` lleva un `::after` que cubre la tarjeta. Sigue habiendo un solo enlace
 por tarjeta, con su texto de siempre y sin perder el `alt` de las capturas; con el ratón encima, el
 marco de las capturas y el enlace pasan a cobalto.
 
@@ -290,10 +290,10 @@ marco de las capturas y el enlace pasan a cobalto.
 | `Prose` | texto corrido en las columnas 5-12, con lista si la hay | `slot` | «Cómo me la encontré» |
 | `BeforeAfter` | la nota de las parejas y una `Pair` por pareja: título en caja alta (1-3) y las dos capturas (4-12) con su pie («Antes» en tinta, «Después» en cobalto) y la `Ink` flecha entre ellas | `note, pairs[{title, before, after, tall?}]` | `tall` (la del móvil: dos columnas de 260 px y sin flecha); sin flecha a 35rem o menos; las flechas alternan su forma |
 | `FigureList` | cifras grandes en Archivo 62 % a `--text-figure`, cada una con la regla cobalto de 6 px encima y su frase debajo; cinco cifras en 3 + 2 | `items[{num, unit?, text}]` | a 60rem o menos, 2 columnas y la última entera; a 35rem o menos, cifras a `--text-step` |
-| `PhaseList` | `<ol>` en 3 columnas; cada fase con su número cobalto a `--text-step`, título y texto en gris | `items[{title, text}], today?` | 2 columnas por debajo de 60rem, 1 a 35rem o menos; «Hoy sigue en mantenimiento.» debajo |
+| `PhaseList` | `<ol>` en 3 columnas; cada fase con su número cobalto a `--text-step`, título y texto | `items[{title, text}], today?` | 2 columnas por debajo de 60rem, 1 a 35rem o menos; «Hoy sigue en mantenimiento.» debajo |
 | `FeatureRows` | una fila por función: título en caja alta a `--text-principle` (1-3), texto (4-7) y su captura (8-12), con filete fuerte arriba | `items[{title, text, shot?}]` | fila sin captura (la última de Snugtone); apiladas por debajo de 60rem |
 | `LayerStack` | la entradilla (1-5) y tres capas apiladas dentro de un marco fuerte (7-12): nombre en cartel y una línea; el núcleo, en celeste con regla cobalto | `lede, layers[{name, text, core?}]` | por debajo de 60rem, una debajo de otra; a 35rem o menos, nombre encima de su línea |
-| `CaseClosing` | columnas con título en caja alta bajo la regla cobalto | `columns[]` | tres (Missphone: Con qué, Cómo se trabajó, Lo que no se enseña) · dos (Snugtone: Con qué, Descargar, con el `Button` de descarga); 1 columna por debajo de 60rem |
+| `CaseClosing` | columnas con título en caja alta bajo la regla cobalto | `columns[]` | dos (Missphone: Con qué y Cómo se trabajó; Snugtone: Con qué y Descargar, con el `Button` de descarga); 1 columna por debajo de 60rem |
 
 ### 2.3 Cada bloque de `contenido.md`, con su componente
 
@@ -303,11 +303,11 @@ marco de las capturas y el enlace pasan a cobalto.
 | § 1.1 Hero | `HomeHero` (`Avatar`, `StatusBadge` con `Ink` óvalo, dos `Button`) |
 | § 1.2 Estudio Reigar | `StudioBand` |
 | § 1.3 Trabajo | `SectionTitle`, `WorkFeature` (Missphone), `WorkCard` (Artemisa), y después `ShotBands` |
-| § 1.4 Proyectos | `SectionTitle`, `ProjectFeature` (Snugport), `ProjectCard` (Snugtone), `ProjectMini` (Galaxian), `ArrowLink` «Todo el código público» |
+| § 1.4 Proyectos | `SectionTitle`, `ProjectFeature` (Snugport), `ProjectCard` (Snugtone), `ArrowLink` «Todo el código público» |
 | § 1.5 Cómo trabajo | `SectionTitle`, `PrincipleList` |
 | § 1.6 Trayectoria | `SectionTitle`, `CareerTable`, `CareerExtra` |
 | § 1.7 Contacto | `ContactSection`, `ContactForm` |
-| § 2 Missphone | `CaseHero`, `CaseShowcase` (`pair`), `PullQuote` (Lo mejor), `Prose` (Cómo me la encontré), `BeforeAfter`, `FigureList` (Las cifras), `PhaseList`, `CaseClosing` (tres) |
+| § 2 Missphone | `CaseHero`, `CaseShowcase` (`pair`), `PullQuote` (Lo mejor), `Prose` (Cómo me la encontré), `BeforeAfter`, `FigureList` (Las cifras), `PhaseList`, `CaseClosing` |
 | § 3 Limpiezas Artemisa | sin dibujar: § 2.4 |
 | § 4 Snugtone | `CaseHero`, `CaseShowcase` (`single`, con la nota de las capturas de pie), `PullQuote` (Por qué), `FeatureRows` (Qué hace), `FigureList` (Medido), `LayerStack` (Cómo está hecho; el «Con qué» va al cierre), `CaseClosing` (dos: Con qué y Descargar) |
 | § 5 Snugport | sin dibujar: § 2.4 |
@@ -325,10 +325,11 @@ Se montan con las piezas de las dibujadas, sin piezas nuevas:
 
 - **Limpiezas Artemisa** (`/trabajo/limpiezas-artemisa`): `CaseHero` (Trabajo; «Ver la web ↗» y el
   caso del estudio), `CaseShowcase` `pair` con sus capturas de escritorio y móvil, `Prose` para «De
-  dónde se partía», `FeatureRows` sin capturas para «Qué se hizo» (una fila por punto, el título es
-  la parte en negrita), `FigureList` para «Medido» (95-96 de rendimiento y 100 en accesibilidad,
-  buenas prácticas y SEO: cuatro cifras, en 2 + 2) y `CaseClosing` de tres (De quién es cada cosa,
-  Con qué, Lo que no se enseña).
+  dónde se partía», `FeatureRows` para «Qué se hizo» (siete filas, las cinco primeras con captura),
+  `FigureList` para «Medido» (cinco cifras), `LayerStack` para «Cómo está hecha» y `CaseClosing` de
+  dos (De quién es cada cosa y Con qué). Ampliada el 2026-12-09, como Snugport;
+  ese día Missphone ganó tres filas con captura («Lo que tiene ahora») y Snugtone, la del
+  mini-reproductor.
 - **Snugport** (`/proyectos/snugport`): `CaseHero` (Proyecto; «Probar la app ↗» y nada más:
   `secondary` es opcional), `CaseShowcase` `pair` con sus capturas de escritorio y móvil,
   `PullQuote` («La idea»), `FeatureRows` de cinco filas (cuatro con captura), `FigureList` de
@@ -360,7 +361,7 @@ opcional, y con o sin ella se ve bien:
 - **Rejilla de 12 columnas** con `--gap-col` (16 → 32 px). Los repartos, en columnas: hero 1-6
   (entradilla) + 7-9 (estado) + 10-12 (botones), avatar 9-12; ficha 1-7 + 9-12; 404 1-5 + 6-12 y
   1-6 + 10-12; estudio 6 + 6; Missphone en portada 4 + 8; Artemisa 6 + 5 (de la 8); Snugtone en
-  portada 4 + 8; Snugport 8 + Galaxian 4; Contacto 6 + 5 (de la 8); cita 2 + 10; prosa 5-12; pareja
+  portada 4 + 8; Contacto 6 + 5 (de la 8); cita 2 + 10; prosa 5-12; pareja
   3 + 9; funciones 3 + 4 + 5; capas 5 + 6 (de la 7); vitrina `single` 9 + 3.
 - Rejillas de texto aparte: principios, formación e idiomas en 2 con `--gap-wide`; fases y cierre en 3;
   cifras en 6 (tres de 2 y dos de 3).
@@ -399,7 +400,7 @@ entre filetes fuertes, sin fondo.
 - Bajo cada `SectionTitle`, `--space-block`. Entre tarjetas de una sección, `--space-block`;
   entre Snugtone y la fila siguiente, `--space-block-l`.
 - **El orden de la portada**: cabecera → hero → banda del estudio → Trabajo (Missphone, Artemisa) →
-  bandas de capturas → Proyectos (Snugport; Snugtone + Galaxian; «Todo el código público») → Cómo
+  bandas de capturas → Proyectos (Snugport; Snugtone; «Todo el código público») → Cómo
   trabajo → Trayectoria → Contacto → pie.
 - **El orden de una ficha**: cabecera → `CaseHero` → `CaseShowcase` → `PullQuote` → secciones con
   `SectionTitle` → `CaseClosing` → pie.
@@ -485,8 +486,7 @@ Ancho pintado en el lienzo, en px CSS (en las bandas, el alto):
 | `ShotBands` (alto) | 120 | 131 | 174 | 245 | por alto: `width` = alto × proporción; `srcset` de 1× y 2× del alto de 245 | varias |
 | `ProjectFeature`, grande | 358 | 707 | 611 | 843 | `(max-width: 60rem) 92vw, 843px` | 1280 × 860 |
 | `ProjectFeature`, pequeñas | 358 | 345 | 297 | 413 | `(max-width: 35rem) 92vw, (max-width: 60rem) 45vw, 413px` | 1280 × 860 |
-| `ProjectCard` | 358 | 427 | 367 | 512 | `(max-width: 35rem) 92vw, (max-width: 60rem) 56vw, 512px` | 2880 × 1800 |
-| `ProjectMini` | 358 | 707 | 271 | 373 | `(max-width: 60rem) 92vw, 373px` | 1200 × 675 |
+| `ProjectCard` | 358 | 461 | 611 | 843 | `(max-width: 35rem) 92vw, (max-width: 60rem) 61vw, 843px` | 2880 × 1800 |
 | `CaseShowcase` `pair`, escritorio | 326 * | 537 | 708 | 987 | `(max-width: 35rem) 84vw, 987px` | 2880 × 1800 |
 | `CaseShowcase` `pair`, móvil | — | 107 | 142 | 197 | `197px` (oculta a 35rem o menos) | 780 × 1688 |
 | `CaseShowcase` `single` | 326 | 660 | 644 | 892 | `(max-width: 60rem) 86vw, 892px` | 1280 × 860 |
@@ -504,10 +504,10 @@ origen); 200, 400 y 600 para las de móvil.
 ### 6.3 Las capturas que enseña cada página
 
 Las que lleva el lienzo y su orden son las de esta spec: el estudio (escritorio y móvil), Missphone
-(vitrina de escritorio en la portada; escritorio y móvil en su ficha; las cinco parejas), Artemisa
+(vitrina de escritorio en la portada; escritorio y móvil en su ficha; las tres parejas), Artemisa
 (escritorio), Snugtone (las cuatro: la principal en la vitrina, las otras tres en `FeatureRows`; en
-la portada, principal, búsqueda y ecualizador), Snugport (escritorio) y Galaxian. Las bandas repiten
-doce de ellas (después de Missphone, Snugport, Artemisa, Snugtone, el estudio y Galaxian). Las
+la portada, la principal) y Snugport (seis, y en `/en/` con la interfaz en inglés). Las bandas llevan
+otras doce, que la portada no enseña en sus tarjetas. Las
 fechas, los `alt` y lo de rehacerlas pasado Reyes, en `plan/capturas.md`.
 
 ### 6.4 El avatar, aligerado

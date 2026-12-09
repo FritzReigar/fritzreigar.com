@@ -11,9 +11,9 @@ const FIRST_SCREEN: Record<
   'movil' | 'escritorio',
   { name: Edges; lede: Edges; status: Edges; actions: Edges }
 > = {
-  // 390 × 844: el nombre con el avatar (89-261), la entradilla (315-454), «Acepto proyectos»
-  // con su óvalo (478-521) y los dos botones (545-653).
-  movil: { name: [89, 261], lede: [315, 454], status: [478, 521], actions: [545, 653] },
+  // 390 × 844: el nombre con el avatar (89-261), la entradilla (315-426), «Acepto proyectos»
+  // con su óvalo (450-493) y los dos botones (517-625).
+  movil: { name: [89, 261], lede: [315, 426], status: [450, 493], actions: [517, 625] },
   // 1440 × 900: el nombre con el avatar (108-707) y, bajo la regla, la fila entera (761-869):
   // cada pieza arranca arriba de la fila y ninguna baja de su borde inferior.
   escritorio: { name: [108, 707], lede: [761, 869], status: [761, 869], actions: [761, 869] },
@@ -54,6 +54,30 @@ test('la primera pantalla enseña el nombre, la entradilla, el estado y los boto
     expect(bottom, `${piece} cabe en la primera pantalla`).toBeLessThanOrEqual(viewport);
   }
 });
+
+// En las ventanas bajas de los portátiles el nombre se encoge (--text-two-lines, tokens.css): qué
+// hace Fritz y los botones se ven sin bajar.
+for (const [width, height] of [
+  [1280, 600],
+  [1366, 650],
+  [1536, 730],
+  [1440, 780],
+  [1920, 950],
+] as const) {
+  test(`a ${width} × ${height}, la entradilla y los botones caben sin bajar`, async ({
+    page,
+  }, info) => {
+    test.skip(info.project.name === 'movil', 'ventanas de escritorio');
+    await page.setViewportSize({ width, height });
+    await page.emulateMedia({ reducedMotion: 'reduce' });
+    await page.goto('/');
+    await page.evaluate(() => document.fonts.ready);
+    for (const selector of ['.home-hero .lede', '.home-hero__actions']) {
+      const [, bottom] = await edgesOf(page, selector);
+      expect(bottom, `${selector}: abajo en ${bottom}`).toBeLessThanOrEqual(height);
+    }
+  });
+}
 
 test('el avatar va al lado de «Fritz», pisado solo por el nombre', async ({ page }) => {
   await page.goto('/');
@@ -119,8 +143,8 @@ for (const path of ['/', '/en/']) {
 test('las tarjetas se pulsan enteras, con un solo enlace cada una', async ({ page }) => {
   await page.goto('/');
   const cards = page.locator('.tap-card');
-  // Missphone, Artemisa, Snugtone, Snugport y Galaxian.
-  await expect(cards).toHaveCount(5);
+  // Missphone, Artemisa, Snugport y Snugtone.
+  await expect(cards).toHaveCount(4);
   for (const card of await cards.all()) {
     await expect(card.locator('a')).toHaveCount(1);
     // Un punto de la tarjeta lejos del enlace (el borde izquierdo, a media altura y lejos de la

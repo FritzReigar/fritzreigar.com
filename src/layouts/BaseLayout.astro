@@ -40,7 +40,8 @@ const hreflang = twins && [
 
 const og = !noindex && current ? current.route.og?.[lang] : undefined;
 const ogImagePath = current && ogImagePathOf(current.route, lang);
-const ogImage = og && ogImagePath ? new URL(ogImagePath, Astro.site).href : undefined;
+const ogVersion = og?.version ? `?v=${og.version}` : '';
+const ogImage = og && ogImagePath ? new URL(ogImagePath + ogVersion, Astro.site).href : undefined;
 ---
 <!DOCTYPE html>
 <html lang={lang}>

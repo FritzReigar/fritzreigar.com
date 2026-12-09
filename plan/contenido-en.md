@@ -48,13 +48,12 @@ etiquetas medidas en spec § 5 (668 px, holgura a 56rem): no se vuelve a medir. 
 background.»
 
 **Quién es:**
-> Freelance web developer in Valencia, Spain. I love technology and make a living from it: I build
-> websites for businesses with Estudio Reigar and, in my spare time, my own apps, which I share
-> publicly.
+> I'm a freelance web developer in Valencia, Spain. I build websites and online stores for businesses
+> with [Estudio Reigar](https://estudioreigar.com/en/), and my own apps, like Snugport and Snugtone.
 
 **Estado:** Taking on projects
 
-**Acciones:** Estudio Reigar ↗ (`https://estudioreigar.com/en/`) · Get in touch (a `#contact`)
+**Acciones:** See my work (a `#work`) · Get in touch (a `#contact`)
 
 ↳ Gemelo de § 1.1. «Valencia, Spain» la primera vez, como el estudio en inglés. «Taking on
 projects» y no «Open to work» ni «Available for hire», que suenan a buscar empleo (decisión 4). El
@@ -64,11 +63,7 @@ enlace del estudio va a su portada inglesa, `/en/`, que existe (`estudio/en/inde
 
 **Título:** Estudio Reigar
 
-> Estudio Reigar is my workshop: websites, online stores and Google Business Profiles for small
-> businesses. There's no team behind it: I answer the messages and I write the websites, by hand,
-> with no templates and tailored to each business. I deliver them with their speed score measured
-> and everything in the client's name. In person in Valencia and the towns around it (l'Horta);
-> anywhere else in Spain, remotely.
+> It's my workshop: websites, online stores and Google Business Profiles for small businesses. There's no team behind it: I answer your messages and I build your website. You get it tailored to your business, with its speed measured and everything in your name. In person in Valencia and the towns around it (l'Horta); anywhere else in Spain, remotely.
 
 **Enlace:** Visit estudioreigar.com ↗ (`https://estudioreigar.com/en/`)
 
@@ -90,7 +85,7 @@ L'Horta se explica: es la comarca alrededor de Valencia. Sin precios, sin servic
 **Limpiezas Artemisa**
 - Rótulo: Client · New website · Delivered in September 2026 · Ongoing maintenance
 - > A custom website for a cleaning company in Valencia: static, without a single cookie and with
-  > one page per service for local search. Mobile Lighthouse: 95–96 for performance and 100 for
+  > one page per service for local search. Mobile Lighthouse: 97–98 for performance and 100 for
   > everything else. Plus its Google Business Profile, kept up to date every month.
 - Enlace: See the case study →
 
@@ -112,12 +107,6 @@ L'Horta se explica: es la comarca alrededor de Valencia. Sin precios, sin servic
 - > A panel for freelancers: a timer with your rate, projects, clients, deadlines and finances on one page. It runs in the browser, with no account, and works offline. Built in React and TypeScript, with more than 1,800 unit tests.
 - Enlace: See the project →
 
-**CPP-Galaxian-Engine** (pequeño, sin ficha)
-- Rótulo: C++ · 2023
-- > An arcade game in C++ with no commercial engine: its own game loop, entities in static arrays, a
-  > state machine for the enemy AI and hand-written AABB collisions.
-- Enlace: See the repository ↗ (`https://github.com/FritzReigar/CPP-Galaxian-Engine`)
-
 **Pie de la sección:** All my public code, on GitHub ↗
 
 ↳ Gemelo de § 1.4. «Gapless», «every album at the same volume» y «rescan in 0.48 s» son las
@@ -128,30 +117,22 @@ el nombre de `docs/cv/cv-en.html`; «panel», el de la landing inglesa de Snugpo
 
 **Título:** How I work
 
-1. **By hand, with no templates.** HTML, CSS and TypeScript written for each project, and Astro when
-   the website has several pages. Minimal JavaScript, and nothing that goes unused.
-2. **Tests and CI that gate every deploy.** On the Estudio Reigar website, Playwright, axe and
-   Lighthouse have to pass before anything goes live; in Snugport, Vitest, Playwright and mutation
-   testing; in Snugtone, 712 tests and `cargo clippy` without a single warning.
-3. **Lighthouse measured, not promised.** Every project I deliver comes with its mobile score,
-   measured and shared.
-4. **With AI, and with a safety net.** AI-assisted development (Claude Code), with one rule: watch
-   every new test fail before trusting a pass.
+1. **Made to measure.** I build every new website for that one business, with no templates. And if you already have one, I fix it rather than throw it away: that was the case with Missphone.
+2. **Tested before it goes live.** My apps and the Estudio Reigar website go through automated tests with every change. If one fails, nothing ships until it is fixed.
+3. **Fast, and measured.** I measure websites on mobile with Lighthouse, Google's own tool. Limpiezas Artemisa's scores 97 out of 100 for speed.
+4. **With AI, but I check it.** I code with help from AI (Claude Code). I review and test whatever comes out before calling it done.
 
-↳ Gemelo de § 1.5. En los datos los títulos llevan el punto, como en español. «Mutantes» pasa a
-«mutation testing», que es como se dice en inglés.
+↳ Gemelo de § 1.5.
 
 ### 1.6 Trayectoria
 
 **Título:** Career
 
-| Dates | Role | Where |
-|---|---|---|
-| Apr 2026 — Present | Freelance web developer | Estudio Reigar · Self-employed, Valencia |
-| Jan 2026 — Present | AI Red-Teaming & Prompt Engineer | DataAnnotation Tech · Self-employed, remote |
-| Jul 2025 — Present | AI QA Analyst / Project Tester | Lionbridge Technologies · Self-employed, remote |
-| Dec 2024 — Oct 2025 | Energy Consultant & Account Manager | Selectra Sur SL · Valencia |
-| 2019 | IT Support Technician · Internship | Valencia City Council — Local Police |
+| Dates | Role | What it is | Where |
+|---|---|---|---|
+| Apr 2026 — Present | Freelance web developer | Websites and online stores for businesses, start to finish: design, development, launch and maintenance. | Estudio Reigar · Self-employed, Valencia |
+| Jan 2026 — Present | AI Red-Teaming & Prompt Engineer | I write test cases that try to make language models fail, and the criteria used to score their answers. | DataAnnotation Tech · Self-employed, remote |
+| Jul 2025 — Present | AI QA Analyst / Project Tester | I check what the models answer, with over 1,000 answers evaluated, and test video games on several platforms. | Lionbridge Technologies · Self-employed, remote |
 
 **Education:** Multiplatform Application Development (DAM), Spain's two-year higher vocational
 program in software — IES El Grao, Valencia · Specialization in Video Game Design and Development —
@@ -159,7 +140,7 @@ ESAT, Valencia
 
 **Languages:** Spanish (native) · Valencian (C1) · English (C1) · German (A2)
 
-**Enlace:** CV (PDF) ↓
+**Enlace:** Full CV (PDF) ↓
 
 ↳ Gemelo de § 1.6. La cabecera de la tabla (`headers`) es «Dates · Role · Where»; los títulos de
 los bloques (`education.title`, `languages.title`), «Education» y «Languages». Puestos, fechas y
@@ -187,8 +168,6 @@ EOI y sin las clases particulares, como en español.
 - Mientras envía: «Sending…»
 - Enviado: «Message sent. I'll get back to you soon.»
 - Error: «Your message couldn't be sent. Try again or email me at contact@fritzreigar.com.»
-
-**Enlace discreto:** CV (PDF) ↓
 
 ↳ Gemelo de § 1.7. En los datos, la entradilla es `Rich`: «estudioreigar.com» es el enlace, a
 `https://estudioreigar.com/en/`; `direct` es «Or email me directly at ». El asunto lleva «(English)»
@@ -227,8 +206,7 @@ estudioreigar.com ↗ (`https://estudioreigar.com/en/case-studies/missphone`)
 > - The catalog repeated the same product page for every phone model.
 > - Admin access was scattered among several people.
 >
-> That's what happens to a website that runs for years with no one looking after it. I won't comment
-> on whoever built it: I don't know what budget they had or what they were asked for.
+> That's what happens to a website that runs for years with no one looking after it.
 
 ### Before and after
 
@@ -243,17 +221,16 @@ estudioreigar.com ↗ (`https://estudioreigar.com/en/case-studies/missphone`)
    - Before: The same image, shrunk to 380 px and too small to read.
    - After: The photo on top and, below it, the headline, the two buttons and the rating, sized for
      a phone.
-3. **The categories on the home page**
-   - Before: Each category's name set over its photo, sometimes right on top of the product.
-   - After: Cards with the photo on one side and, on the other, the name and the starting price.
-4. **One category: phone cases**
+3. **One category: phone cases**
    - Before: Four paragraphs in gray over a photo of cases, impossible to read.
    - After: The colored header, with a headline you can read, a button to make one with your photo
      and the framed photo; the same header on every page.
-5. **Further down the home page**
-   - Before: An accessories block with gray text over a dark photo, almost invisible.
-   - After: In that spot, the physical shop gets its own block, «La tienda, en Benetússer» (the
-     shop, in Benetússer): the address, a photo of the shop and buttons to call and get directions.
+
+### What it has now
+
+- **Gifts the customer designs.** A phone case, mug, T-shirt, cushion, frame or mouse pad, with your own photo or text. You see how it looks before you pay.
+- **A page for iPhone repairs.** With its eight common faults, from a broken screen to a wet phone, and a button to ask for a quote.
+- **The season, from the menu.** Christmas, Valentine's Day or Mother's Day can be switched on and off without touching any code. This is the Christmas one.
 
 **In numbers** (en los datos, `num` + `unit` + `text`):
 - **39** — pages brought up to the home page's standard: 37 redone and 2 new
@@ -261,38 +238,20 @@ estudioreigar.com ↗ (`https://estudioreigar.com/en/case-studies/missphone`)
 - **268** → 8 — duplicate product pages, one per phone model, merged into 8 products with a dropdown
   (252 models)
 - **15** — custom PHP extensions (mu-plugins)
-- **14** — before-and-after pairs, framed identically
 
 ### What I did, phase by phase
 
-**1. The rescue.** First, taking back control: admin access and notifications, put in the business's
-own name; a verified backup before touching anything; payments by card and by Bizum (Spain's mobile
-payment app) and shipping costs, checked with test orders. And the catalog: 268 product pages that
-repeated the same product for every phone model, merged into 8 products with a model dropdown, with
-every old address redirected (301) to its product with the model already selected.
+**1. The rescue.** Admin access in the business's own name, a verified backup, and payments and shipping checked with test orders. And the catalog: 268 product pages, repeated for every phone model, became 8, and every old address leads to the new one.
 
-**2. Gifts customers design on the site.** Mug, T-shirt, cushion and frame, and later mouse pads and
-puzzles: 8 products with the designer on the product page itself, and an extension that won't let
-anyone buy them without a design. The 8 gift pages, with a photo, text and a button that leads to
-designing or buying.
+**2. Gifts customers design on the site.** Mugs, T-shirts, cushions, frames, mouse pads and puzzles are designed on their own product page, and no one can buy them without a design.
 
-**3. Every page up to the home page's standard.** 37 pages redone (gifts, occasions, accessories and
-the 14 brands) and 2 new ones, built from the home page's components: a colored header with the
-framed photo, full-width bands, cards and photos. The shared CSS, written once in named blocks
-rather than page by page. And a new header for the home page itself.
+**3. Every page up to the home page's standard.** 37 pages redone with the home page's components, and 2 new ones. The CSS was written once, in named blocks, and works for all of them.
 
-**4. The loose ends.** A single H1 and alt text on every page, the copy that promised things the
-shop didn't offer, the store page and product pages restyled, the social sharing image for the home
-page, and a thorough clean-up before the final backup.
+**4. The loose ends.** A single H1 and alt text on every page, the copy corrected, and a thorough clean-up before the final backup.
 
-**5. The handover.** A full walkthrough of the website, from the home page to the cart, on desktop
-and on mobile; a final backup verified file by file; and the handover in person, at the shop, with
-a document of every decision I made on their behalf, for them to review.
+**5. The handover.** A full walkthrough, from the home page to the cart, on desktop and on mobile; a final backup verified file by file, and the handover in person, at the shop.
 
-**6. The launch.** The launch post on the blog and the Google Business Profile up to date; an iPhone
-repair page covering eight types of fault, with structured data; the online store turned into a
-showcase, with the categories and the products customers design; and seasonal sections (Christmas,
-Valentine's Day, Mother's Day…) switched on and off from the menu, without touching code.
+**6. The launch.** The launch post on the blog, the Google Business Profile up to date, and the online store turned into a showcase.
 
 **Today** I still maintain it.
 
@@ -310,12 +269,6 @@ touching the store
 > Nothing is taken for granted without measuring it on the live site, and every change is preceded
 > by a backup and a screenshot of the «before». It's a store with orders and customer data: there's
 > no room for improvising.
-
-### What isn't shown
-
-> How much it sells, what it spends on advertising and what that brings in, its customers' data and
-> the store's admin panel. Nor how it's protected. It's theirs, and I don't publish it, not even
-> with permission.
 
 ↳ Gemelo de § 2. Heredada, sin culpar a quien la montó y sin decir que se facturó como Estudio
 Reigar, igual que en español. «Shop» es la tienda de la calle y «store», la online, para no
@@ -347,35 +300,31 @@ owners, on estudioreigar.com ↗ (`https://estudioreigar.com/en/case-studies/lim
 
 ### What was done
 
-- **A static website, with no framework and no dependencies.** On Cloudflare Pages and deployed from
-  GitHub on every push: home page, one page per service (six), a blog and the legal pages, plus a
-  custom error page.
-- **Local SEO.** One page per service, so Google shows the right one to someone searching for
-  «limpieza de comunidades» (apartment-building cleaning) instead of the home page; structured data
-  (LocalBusiness, Service, BreadcrumbList, BlogPosting); a sitemap and the site registered in Search
-  Console.
-- **The form, with no third parties in the browser.** A Pages Function that sends through Resend and
-  only reports success once the server confirms it, with validation and spam filters on the server
-  and no captcha. Next to it, WhatsApp and a sticky call-and-message bar on mobile.
-- **Strict CSP and not a single cookie.** Security headers (CSP, HSTS, `X-Frame-Options`) and
-  cookie-free analytics, so no banner either: asking permission for something that doesn't happen
-  would be wrong as well as annoying.
-- **The domains, sorted out.** One main domain and the rest redirecting to it, each with its
-  certificate, without moving the domain or the email away from their provider.
-- **Google Business Profile.** An initial audit, a rewritten description, a complete service
-  catalog, wider service areas and posts that link to the website.
-- **After delivery.** Monthly upkeep of the profile, one blog article a month, updates and backups.
-
-↳ En los datos, el título de cada punto va aparte y sin el punto final (Desvío de la 2.2): «A
-static website, with no framework and no dependencies», «Local SEO»…
+- **A custom static website** A home page, one page for each of the six services, a blog, the legal pages and a custom error page. It's built with Astro, served from Cloudflare Pages, and every change deploys itself from GitHub.
+- **Local SEO** One page per service, so Google shows the right one to someone searching for «limpieza de comunidades» (apartment-building cleaning) instead of the home page; structured data (LocalBusiness, Service, BreadcrumbList, BlogPosting); a sitemap and the site registered in Search Console.
+- **The form, with no third parties in the browser** A Pages Function that sends through Resend and only reports success once the server confirms it, with validation and spam filters on the server and no captcha. Next to it, WhatsApp and a sticky call-and-message bar on mobile.
+- **With their own photos** Every one shows their team at work, in real homes, apartment buildings and garages. There isn't a single stock photo left on the site.
+- **And afterward, kept up to date** Monthly maintenance: one blog article a month, the Google Business Profile, updates and backups.
+- **Google Business Profile** An initial audit, a rewritten description, a complete service catalog, wider service areas and posts that link to the website.
+- **The domains, sorted out** One main domain that the variants lead to, without moving the domain or the email away from their provider.
 
 ### Measured
 
-> Lighthouse on mobile, on the home page and two service pages: **performance 95–96, and 100 for
-> accessibility, best practices and SEO**.
+> On December 9, 2026. The scores are from Lighthouse on mobile, on the home page and two service pages.
 
-Las cifras (`figureList.items`): **95–96** performance · **100** accessibility · **100** best
-practices · **100** SEO
+- **97–98** for performance
+- **100** for accessibility, best practices and SEO
+- **127 KB** downloaded by a phone when it opens the home page
+- **6** service pages, one for each thing people search for
+- **0** cookies, so no banner either
+
+### How it's built
+
+> The pages are served ready-made, and only the form goes through a server. The security headers are strict and the analytics use no cookies, so there's no banner: asking permission for something that doesn't happen would be wrong as well as annoying.
+
+- **Pages:** Static HTML generated by Astro, on Cloudflare Pages
+- **Security:** Strict CSP and HSTS: the browser only loads what belongs to the site, plus the analytics
+- **Form:** A Pages Function that validates the data, filters spam and sends the email through Resend
 
 ### Who owns what
 
@@ -384,13 +333,8 @@ practices · **100** SEO
 
 ### Built with
 
-HTML · CSS · JavaScript · Cloudflare Pages · Pages Functions · Resend · JSON-LD · Cloudflare Web
+Astro · HTML/CSS/JS · Cloudflare Pages · Pages Functions · Resend · JSON-LD · Cloudflare Web
 Analytics · Search Console · Google Business Profile
-
-### What isn't shown
-
-> What it cost, and the numbers from its Google Business Profile: views, calls and searches are its
-> business data. What's measured here is the website.
 
 ↳ Gemelo de § 3. Sin precio, sin las métricas de su ficha y sin la cifra de páginas, como en
 español. «Comunidades» son los edificios de viviendas (como dice el estudio en inglés) y la
@@ -429,6 +373,7 @@ GitHub ↗ (`https://github.com/FritzReigar/snugtone`)
 - **It fixes things without touching your files.** It checks FLAC and ALAC sample by sample against
   their MD5, corrects tags in the library rather than in the file, and brings tags from MusicBrainz,
   showing the comparison field by field before anything changes.
+- **It stays on top.** Ctrl+M switches to a mini player that other windows don't cover: the cover art, the controls and the heart. A search can be saved as a smart playlist that keeps itself up to date, and shuffle can play whole albums.
 - **It's yours to set up.** Theme, density, columns, audio output and every shortcut, all from
   within the app, with changes applied instantly; underneath, three plain TOML files. In English and
   Spanish.
@@ -462,8 +407,8 @@ Las cinco cifras, como las pintan los datos (`num` + `unit` + `text`):
 ### Download
 
 > The Windows installer is on GitHub. It isn't signed, so Windows will warn you with «Windows
-> protected your PC»: click «More info» and then «Run anyway». The code is meant for Linux too,
-> which comes next; macOS and mobile, later. MIT license.
+> protected your PC»: click «More info» and then «Run anyway». macOS and Linux come next.
+> MIT license.
 
 **Nota de las capturas:**
 > Everything in the screenshots is free to use: the music is CC0 and public domain; the covers, CC0
@@ -547,7 +492,7 @@ texto de reserva de hoy en `src/pages/en/404.astro`.
 |---|---|---|---|---|
 | Portada | Fritz Reigar · Freelance web developer in Valencia, Spain | I'm Fritz Reigar, a freelance web developer in Valencia, Spain. I build websites for businesses with Estudio Reigar and, in my spare time, my own apps, like Snugtone. | Fritz Reigar | Freelance web developer in Valencia, Spain: websites for businesses with Estudio Reigar and my own apps, shared publicly. |
 | Missphone | Missphone · Work · Fritz Reigar | An inherited WooCommerce store: taking back control, gifts customers design on the site, 39 pages brought up to the home page's standard, the handover and the launch. | Missphone: an inherited store, brought up to date | Rescuing and relaunching an online store near Valencia, phase by phase, with its before and after. |
-| Limpiezas Artemisa | Limpiezas Artemisa · Work · Fritz Reigar | A custom static website for a cleaning company in Valencia: local SEO, no cookies, strict CSP and a mobile Lighthouse score of 95–96 for performance and 100 for the rest. | Limpiezas Artemisa: a new website and its Google profile | One page per service, not a single cookie, and a measured Lighthouse score. |
+| Limpiezas Artemisa | Limpiezas Artemisa · Work · Fritz Reigar | A custom static website for a cleaning company in Valencia: local SEO, no cookies, strict CSP and a mobile Lighthouse score of 97–98 for performance and 100 for the rest. | Limpiezas Artemisa: a new website and its Google profile | One page per service, not a single cookie, and a measured Lighthouse score. |
 | Snugtone | Snugtone · Project · Fritz Reigar | A desktop music player in Rust and Tauri, free and open source: gapless, every album at the same volume and a rescan in 0.48 s. | Snugtone, a music player in Rust | For your own library: fast, MIT-licensed, and it never touches your files. |
 | Snugport | Snugport · Project · Fritz Reigar | A control room for freelancers: a vanilla JavaScript PWA in production and a panel migrating to React and TypeScript, with more than 1,200 tests. | Snugport, the freelancer's control room | Hours, projects, clients and finances in one panel: free, with a paid plan. |
 | 404 | Page not found · Fritz Reigar | — (con `noindex`) | — | — |
@@ -636,12 +581,9 @@ con `alt=""` igual que en español; las de reserva de `capturas.md` no se usan y
 | `missphone-after-home-desktop` | After: the header with the headline «Fundas personalizadas y accesorios para móvil en Benetússer», the «Diseña tu funda» and «Ver los accesorios» (design your case, see the accessories) buttons and the Google rating. |
 | `missphone-before-home-mobile` | Before, on a phone: the same header image shrunk, with the text and the button too small to read. |
 | `missphone-after-home-mobile` | After, on a phone: the photo of the cases at the top and, below it, the headline, the two buttons and the Google rating, sized for a phone. |
-| `missphone-before-categories` | Before: the categories on the home page, with each name set over its photo and sometimes on top of the product. |
 | `missphone-after-categories` | After: category cards with the photo on the left and, beside it, the name and the starting price; the phone cases card is twice as wide. |
 | `missphone-before-cases-page` | Before: the phone cases page, with four paragraphs of gray text over a photo of cases, impossible to read. |
 | `missphone-after-cases-page` | After: the phone cases page opens with a colored header, the headline, two lines of text, the «Hazla con tu foto» (make it with your photo) button and the framed photo. |
-| `missphone-before-home-lower` | Before: further down the home page, an accessories block with gray text over a dark photo, almost invisible. |
-| `missphone-after-home-lower` | After: in that spot, the «La tienda, en Benetússer» (the shop, in Benetússer) block, with the address, a photo of the shop and buttons to call and get directions. |
 | `limpiezas-artemisa-desktop` | The limpiezasartemisa.com home page on a computer: a midnight-blue background, the headline «La limpieza bien hecha se nota al entrar» (good cleaning shows the moment you walk in), the quote and WhatsApp buttons and a photo of a clean living room. |
 | `limpiezas-artemisa-mobile` | The same home page on a phone: the headline, the two buttons and the photo below. |
 | `snugtone-library` | Snugtone in the dark theme: the album view with its covers, the queue on the right and the player at the bottom. |
@@ -650,7 +592,6 @@ con `alt=""` igual que en español; las de reserva de `capturas.md` no se usan y
 | `snugtone-musicbrainz` | The MusicBrainz tag search: several releases of the Goldberg Variations, sorted by how many tracks match. |
 | `snugport-desktop` | The Snugport landing page on a computer: the headline «Cronómetro, tareas, clientes y vencimientos. Todo tu trabajo freelance en una sola página» (timer, tasks, clients and deadlines: all your freelance work on one page) and, below it, the panel with the timer, what's next and the day's tasks. |
 | `snugport-mobile` | The same landing page on a phone: the headline, the «Abrir el panel» and «Ver precios» (open the panel, see pricing) buttons and the panel peeking out below. |
-| `galaxian` | CPP-Galaxian-Engine running: the enemy formation at the top, the player's ship at the bottom and the scores on a black background. |
 
 ↳ Las capturas enseñan las webs en español (la de Snugport es `snugport.app/es/`), así que el
 texto que se lee en ellas se cita tal cual y se traduce entre paréntesis. El avatar va en § 1.1.

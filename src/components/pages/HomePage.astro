@@ -10,7 +10,6 @@ import ContactSection from '../home/ContactSection.astro';
 import PrincipleList from '../home/PrincipleList.astro';
 import ProjectCard from '../home/ProjectCard.astro';
 import ProjectFeature from '../home/ProjectFeature.astro';
-import ProjectMini from '../home/ProjectMini.astro';
 import ShotBands from '../home/ShotBands.astro';
 import StudioBand from '../home/StudioBand.astro';
 import WorkCard from '../home/WorkCard.astro';
@@ -31,7 +30,6 @@ const text = home[lang];
 const ids = ui[lang].sectionIds;
 const [workFeature, ...workCards] = await getCases(lang, 'work');
 const [projectFeature, ...projectCards] = await getCases(lang, 'projects');
-const { mini } = text.projects;
 ---
 <BaseLayout
   title={text.meta.title}
@@ -44,7 +42,7 @@ const { mini } = text.projects;
     lede={text.hero.lede}
     status={text.hero.status}
     actions={[
-      { href: text.hero.studio.href, label: text.hero.studio.text, external: true },
+      { href: `#${ids.work}`, label: text.hero.work },
       { href: `#${ids.contact}`, label: text.hero.contact },
     ]}
   />
@@ -71,12 +69,9 @@ const { mini } = text.projects;
     <div class="wrap">
       <SectionTitle id={`${ids.projects}-titulo`} text={text.projects.title} />
       {projectFeature && <ProjectFeature entry={projectFeature} lang={lang} linkText={text.projects.cardLink} />}
-      <div class="grid home-projects__row">
-        {projectCards.map((entry) => (
-          <ProjectCard entry={entry} lang={lang} linkText={text.projects.cardLink} class="home-projects__card" />
-        ))}
-        <ProjectMini title={mini.title} label={mini.label} text={mini.text} link={mini.link} shot={mini.shot} lang={lang} class="home-projects__mini" />
-      </div>
+      {projectCards.map((entry) => (
+        <ProjectCard entry={entry} lang={lang} linkText={text.projects.cardLink} class="home-projects__card" />
+      ))}
       <p class="home-projects__more"><ArrowLink href={text.projects.more.href} external>{text.projects.more.text}</ArrowLink></p>
     </div>
   </section>
@@ -105,7 +100,6 @@ const { mini } = text.projects;
     title={text.contact.title}
     lede={text.contact.lede}
     direct={text.contact.direct}
-    cv={{ text: text.contact.cv, href: ui[lang].cvHref }}
     lang={lang}
   />
 </BaseLayout>
@@ -120,28 +114,11 @@ const { mini } = text.projects;
     margin-bottom: 0;
   }
 
-  .home-projects__row {
-    row-gap: var(--space-4);
-    align-items: start;
+  .wrap > :global(.home-projects__card) {
     margin-top: var(--space-block-l);
-  }
-
-  .home-projects__row > :global(.home-projects__card) {
-    grid-column: 1 / span 8;
-  }
-
-  .home-projects__row > :global(.home-projects__mini) {
-    grid-column: 9 / span 4;
   }
 
   .home-projects__more {
     margin-top: var(--space-5);
-  }
-
-  @media (max-width: 60rem) {
-    .home-projects__row > :global(.home-projects__card),
-    .home-projects__row > :global(.home-projects__mini) {
-      grid-column: 1 / -1;
-    }
   }
 </style>

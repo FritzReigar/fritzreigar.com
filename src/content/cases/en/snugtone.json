@@ -4,10 +4,7 @@
   "kicker": "My own app · Open source (MIT) · 1.1.1 for Windows",
   "title": "Snugtone",
   "lede": "A desktop music player for your own library, written in Rust with Tauri. Free and open source.",
-  "primary": {
-    "text": "Download for Windows ↗",
-    "href": "https://github.com/FritzReigar/snugtone/releases"
-  },
+  "primary": { "text": "Download at snugtone.app ↗", "href": "https://snugtone.app/" },
   "secondary": { "text": "Code on GitHub ↗", "href": "https://github.com/FritzReigar/snugtone" },
   "card": {
     "label": "My own app · Open source (MIT) · 1.1.1 for Windows",
@@ -54,6 +51,11 @@
           "shot": "snugtone-musicbrainz"
         },
         {
+          "title": "It stays on top.",
+          "text": "Ctrl+M switches to a mini player that other windows don't cover: the cover art, the controls and the heart. A search can be saved as a smart playlist that keeps itself up to date, and shuffle can play whole albums.",
+          "shot": "snugtone-mini-player"
+        },
+        {
           "title": "It's yours to set up.",
           "text": "Theme, density, columns, audio output and every shortcut, all from within the app, with changes applied instantly; underneath, three plain TOML files. In English and Spanish."
         }
@@ -97,7 +99,7 @@
         },
         {
           "title": "Download",
-          "text": "The Windows installer is on GitHub. It isn't signed, so Windows will warn you with «Windows protected your PC»: click «More info» and then «Run anyway». The code is meant for Linux too, which comes next; macOS and mobile, later. MIT license.",
+          "text": "The Windows installer is on GitHub. It isn't signed, so Windows will warn you with «Windows protected your PC»: click «More info» and then «Run anyway». macOS and Linux come next. MIT license.",
           "action": {
             "text": "Download for Windows ↗",
             "href": "https://github.com/FritzReigar/snugtone/releases"

@@ -9,6 +9,7 @@ import { sectionHref } from '../../data/routes';
 import { type Lang, ui } from '../../data/ui';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import CaseBody from '../case/CaseBody.astro';
+import Lightbox from '../case/Lightbox.astro';
 import CaseShowcase from '../case/CaseShowcase.astro';
 import CaseHero from '../heroes/CaseHero.astro';
 
@@ -43,4 +44,5 @@ const { data } = await getCase(page, lang);
     />
     <CaseBody body={data.body} lang={lang} />
   </article>
+  <Lightbox lang={lang} />
 </BaseLayout>

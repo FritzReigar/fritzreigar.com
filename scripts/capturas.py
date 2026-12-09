@@ -6,10 +6,10 @@ ancho de cada una es el doble del más grande que pinta su componente (plan/spec
 con 1600 de tope, y nunca por encima del origen:
 
 - el estudio, a 920 (StudioBand pinta 460);
-- las de escritorio de Missphone y Snugport, a 1600 (la vitrina pinta 987);
-- las otras cuatro de Snugport, a 1100 (FeatureRows pinta 515);
+- las de escritorio de Missphone, Artemisa y Snugport, a 1600 (la vitrina pinta 987);
+- las de FeatureRows de Snugport, Artemisa y Missphone, a 1100 (pinta 515);
 - las del móvil, a 600 (el `srcset` de móvil de § 6.2 acaba en 600);
-- las parejas de Missphone, Snugtone, Galaxian y la de escritorio de Artemisa, a su tamaño.
+- las parejas de Missphone, Snugtone y Galaxian, a su tamaño.
 
 Una WebP de origen que no cambia de tamaño se copia tal cual, sin volver a comprimirla. La
 vitrina de Missphone es la del 2026-11-04 (la de Navidad): si la web sale pasado Reyes, la 2.11
@@ -45,14 +45,11 @@ SHOTS = [
     ("missphone/despues/2026-11-04-home-1440-01-hero.jpg", "missphone/after/home-desktop.webp", None),
     ("missphone/antes/2026-08-31-home-390-01-hero-ilegible.jpg", "missphone/before/home-mobile.webp", None),
     ("missphone/despues/2026-11-04-home-390-01-hero.jpg", "missphone/after/home-mobile.webp", None),
-    ("missphone/antes/2026-08-31-home-1440-03-categorias-ilegibles.jpg", "missphone/before/categories.webp", None),
     ("missphone/despues/2026-11-04-home-1440-03-categorias.jpg", "missphone/after/categories.webp", None),
     ("missphone/antes/2026-08-31-fundas-1440-testimonios-y-texto-sobre-foto.jpg", "missphone/before/cases-page.webp", None),
     ("missphone/despues/2026-11-04-fundas-1440-cabecera.jpg", "missphone/after/cases-page.webp", None),
-    ("missphone/antes/2026-08-31-home-1440-05-texto-invisible-sobre-foto.jpg", "missphone/before/home-lower.webp", None),
-    ("missphone/despues/2026-11-04-home-1440-05-la-tienda.jpg", "missphone/after/home-lower.webp", None),
-    ("limpiezas-artemisa/limpiezas-artemisa-desktop.webp", "limpiezas-artemisa/desktop.webp", 1600),
-    ("limpiezas-artemisa/limpiezas-artemisa-mobile.webp", "limpiezas-artemisa/mobile.webp", 600),
+    ("limpiezas-artemisa/2026-12-09/portada-escritorio.png", "limpiezas-artemisa/desktop.webp", 1600),
+    ("limpiezas-artemisa/2026-12-09/portada-movil.png", "limpiezas-artemisa/mobile.webp", 600),
     ("snugtone/captura.png", "snugtone/library.webp", None),
     ("snugtone/captura-busqueda.png", "snugtone/search.webp", None),
     ("snugtone/captura-ecualizador.png", "snugtone/equalizer.webp", None),
@@ -63,7 +60,21 @@ SHOTS = [
     ("snugport/panel-1.0/vencimientos-es.png", "snugport/deadlines.webp", 1100),
     ("snugport/panel-1.0/herramientas-es.png", "snugport/tools.webp", 1100),
     ("snugport/panel-1.0/tema-cuaderno-es.png", "snugport/light.webp", 1100),
-    ("galaxian/cpp-galaxian-engine.webp", "galaxian/gameplay.webp", None),
+    ("snugport/panel-1.0/inicio-en.png", "snugport/en/desktop.webp", 1600),
+    ("snugport/panel-1.0/movil-en.png", "snugport/en/mobile.webp", 600),
+    ("snugport/panel-1.0/cronometro-en.png", "snugport/en/tracker.webp", 1100),
+    ("snugport/panel-1.0/vencimientos-en.png", "snugport/en/deadlines.webp", 1100),
+    ("snugport/panel-1.0/herramientas-en.png", "snugport/en/tools.webp", 1100),
+    ("snugport/panel-1.0/tema-cuaderno-en.png", "snugport/en/light.webp", 1100),
+    ("limpiezas-artemisa/2026-12-09/servicios.png", "limpiezas-artemisa/services.webp", 1100),
+    ("limpiezas-artemisa/2026-12-09/comunidades.png", "limpiezas-artemisa/service-page.webp", 1100),
+    ("limpiezas-artemisa/2026-12-09/formulario.png", "limpiezas-artemisa/form.webp", 1100),
+    ("limpiezas-artemisa/2026-12-09/galeria.png", "limpiezas-artemisa/gallery.webp", 1100),
+    ("limpiezas-artemisa/2026-12-09/blog.png", "limpiezas-artemisa/blog.webp", 1100),
+    ("missphone/hoy/disenalo.png", "missphone/design-your-own.webp", 1100),
+    ("missphone/hoy/reparacion-iphone.png", "missphone/iphone-repair.webp", 1100),
+    ("missphone/hoy/navidad.png", "missphone/christmas.webp", 1100),
+    ("snugtone/mini-player.png", "snugtone/mini-player.webp", None),
 ]
 
 

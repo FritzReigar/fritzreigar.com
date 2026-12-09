@@ -24,12 +24,12 @@ const { desktop, phone, caption, lang } = Astro.props;
 <div class="wrap">
   {phone ? (
     <div class="case-showcase case-showcase--pair">
-      <Shot shot={desktop} lang={lang} sizes="(max-width: 35rem) 84vw, 987px" eager class="case-showcase__desktop" />
-      <Shot shot={phone} lang={lang} sizes="197px" phone />
+      <Shot shot={desktop} lang={lang} sizes="(max-width: 35rem) 84vw, 987px" eager class="case-showcase__desktop" zoom />
+      <Shot shot={phone} lang={lang} sizes="197px" phone zoom />
     </div>
   ) : (
     <figure class="case-showcase case-showcase--single">
-      <Shot shot={desktop} lang={lang} sizes="(max-width: 60rem) 86vw, 892px" eager class="case-showcase__desktop" />
+      <Shot shot={desktop} lang={lang} sizes="(max-width: 60rem) 86vw, 892px" eager class="case-showcase__desktop" zoom />
       {caption && <figcaption>{caption}</figcaption>}
     </figure>
   )}
@@ -55,7 +55,7 @@ const { desktop, phone, caption, lang } = Astro.props;
     column-gap: var(--gap-col);
   }
 
-  .case-showcase--single > :global(picture) {
+  .case-showcase--single > :global(.shot-zoom) {
     grid-column: 1 / span 9;
   }
 
@@ -66,7 +66,7 @@ const { desktop, phone, caption, lang } = Astro.props;
   }
 
   @media (max-width: 60rem) {
-    .case-showcase--single > :global(picture),
+    .case-showcase--single > :global(.shot-zoom),
     figcaption {
       grid-column: 1 / -1;
     }
@@ -81,8 +81,8 @@ const { desktop, phone, caption, lang } = Astro.props;
       grid-template-columns: minmax(0, 1fr);
     }
 
-    /* Sin el <picture> de la del móvil, que si no ocuparía una fila vacía con su hueco. */
-    .case-showcase--pair > :global(picture:has(.shot--phone)) {
+    /* Sin el enlace de la del móvil, que si no ocuparía una fila vacía con su hueco. */
+    .case-showcase--pair > :global(.shot-zoom:has(.shot--phone)) {
       display: none;
     }
   }

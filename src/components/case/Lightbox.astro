@@ -1,0 +1,81 @@
+---
+// La ventana donde se amplía una captura de una ficha (Shot con `zoom`). Es un <dialog> vacío que
+// llena y abre main.ts; sin JS no se abre nunca y el enlace de la captura lleva a su imagen. En el
+// móvil, la captura de escritorio se enseña a casi todo el alto y se arrastra de lado: encogida al
+// ancho no se leería mejor que en la página.
+import { type Lang, ui } from '../../data/ui';
+
+interface Props {
+  lang: Lang;
+}
+
+const labels = ui[Astro.props.lang].zoom;
+---
+<dialog class="lightbox" aria-label={labels.dialog} data-lightbox>
+  <button class="lightbox__close" type="button">{labels.close}</button>
+  <div class="lightbox__frame" data-lightbox-frame></div>
+</dialog>
+
+<style>
+  .lightbox {
+    width: 100vw;
+    max-width: none;
+    height: 100dvh;
+    max-height: none;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: var(--color-bg);
+    color: var(--color-text);
+  }
+
+  .lightbox[open] {
+    display: grid;
+    grid-template-rows: auto minmax(0, 1fr);
+  }
+
+  :global(html:has(.lightbox[open])) {
+    overflow: hidden;
+  }
+
+  .lightbox__close {
+    justify-self: end;
+    min-height: var(--size-touch);
+    margin: var(--space-1) var(--gutter);
+    padding: 0 var(--space-3);
+    border: var(--rule) solid var(--color-line-strong);
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    font-weight: var(--weight-semibold);
+    cursor: pointer;
+  }
+
+  .lightbox__close:hover {
+    background: var(--color-text);
+    color: var(--color-bg);
+  }
+
+  .lightbox__frame {
+    display: grid;
+    min-width: 0;
+    padding: 0 var(--gutter) var(--space-4);
+    overflow: auto;
+    place-items: safe center;
+  }
+
+  .lightbox__frame :global(img) {
+    max-width: 100%;
+    max-height: calc(100dvh - 100px);
+    width: auto;
+    height: auto;
+    border: var(--rule) solid var(--color-line);
+  }
+
+  @media (max-width: 45rem) {
+    .lightbox__frame :global(img[data-wide]) {
+      max-width: none;
+      height: 60dvh;
+    }
+  }
+</style>

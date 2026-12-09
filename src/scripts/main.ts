@@ -1,6 +1,6 @@
 // El único script de la web (decisión 9 de plan/README.md), externo y con su tope en
-// lighthouse.budgets.json. Cierra el menú del móvil y mejora el formulario de Contacto
-// (plan/spec-visual.md § 2.1 y § 2.2, MobileMenu y ContactForm).
+// lighthouse.budgets.json. Cierra el menú del móvil, amplía las capturas de las fichas
+// y mejora el formulario de Contacto (plan/spec-visual.md § 2.1 y § 2.2, MobileMenu y ContactForm).
 
 // Marca que ha cargado: las pruebas comprueban así que la CSP lo deja correr.
 document.documentElement.dataset.script = 'main';
@@ -31,6 +31,34 @@ document.addEventListener('keydown', (event) => {
     menu.querySelector('summary')?.focus();
   }
 });
+
+// Las capturas de las fichas (Shot con `zoom`): al pulsar una se abre entera en el <dialog> de
+// Lightbox.astro. Escape, el foco y lo de detrás los lleva el propio <dialog>; además se cierra con
+// su botón y al pulsar fuera de la imagen. Con Ctrl, Mayús o el botón central, el enlace de siempre.
+const lightbox = document.querySelector<HTMLDialogElement>('dialog[data-lightbox]');
+
+if (lightbox) {
+  const frame = lightbox.querySelector<HTMLElement>('[data-lightbox-frame]');
+
+  document.addEventListener('click', (event) => {
+    if (!(event.target instanceof Element)) return;
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    const link = event.target.closest<HTMLAnchorElement>('a[data-zoom]');
+    const thumbnail = link?.querySelector('img');
+    if (!link || !thumbnail || !frame) return;
+    event.preventDefault();
+    const image = new Image();
+    image.src = link.href;
+    image.alt = thumbnail.alt;
+    image.toggleAttribute('data-wide', thumbnail.width > thumbnail.height);
+    frame.replaceChildren(image);
+    lightbox.showModal();
+  });
+
+  lightbox.addEventListener('click', (event) => {
+    if (!(event.target instanceof HTMLImageElement)) lightbox.close();
+  });
+}
 
 // El formulario de Contacto (ContactForm.astro; decisión 10 de plan/README.md). Sin JS es un POST
 // normal a Formspree. Con JS se manda por fetch al mismo action pidiendo JSON, y se pintan sus

@@ -4,20 +4,28 @@
   "kicker": "Cliente · Web nueva · Entregada en septiembre de 2026 · En mantenimiento",
   "title": "Limpiezas Artemisa",
   "lede": "Empresa de limpieza de Valencia —hogares, oficinas, comunidades, cristales, garajes y fin de obra— con buenas reseñas en Google y sin web propia. Web nueva, a medida, y su ficha de Google puesta a punto.",
-  "primary": { "text": "Ver la web ↗", "href": "https://www.limpiezasartemisa.com/" },
+  "primary": {
+    "text": "Ver la web ↗",
+    "href": "https://www.limpiezasartemisa.com/"
+  },
   "secondary": {
     "text": "El caso contado para negocios, en estudioreigar.com ↗",
     "href": "https://estudioreigar.com/casos/limpiezas-artemisa"
   },
   "card": {
     "label": "Cliente · Web nueva · Entregada en septiembre de 2026 · En mantenimiento",
-    "summary": "Web a medida para una empresa de limpieza de Valencia: estática, sin una cookie y con una página por servicio para la búsqueda local. Lighthouse en el móvil: 95-96 en rendimiento y 100 en lo demás. Y su ficha de Google, al día cada mes.",
-    "shots": ["limpiezas-artemisa-desktop"]
+    "summary": "Web a medida para una empresa de limpieza de Valencia: estática, sin una cookie y con una página por servicio para la búsqueda local. Lighthouse en el móvil: 97-98 en rendimiento y 100 en lo demás. Y su ficha de Google, al día cada mes.",
+    "shots": [
+      "limpiezas-artemisa-desktop"
+    ]
   },
-  "showcase": { "desktop": "limpiezas-artemisa-desktop", "phone": "limpiezas-artemisa-mobile" },
+  "showcase": {
+    "desktop": "limpiezas-artemisa-desktop",
+    "phone": "limpiezas-artemisa-mobile"
+  },
   "meta": {
     "title": "Limpiezas Artemisa · Trabajo · Fritz Reigar",
-    "description": "Web estática a medida para una empresa de limpieza de Valencia: SEO local, sin cookies, CSP estricta y Lighthouse móvil de 95-96 en rendimiento y 100 en lo demás."
+    "description": "Web estática a medida para una empresa de limpieza de Valencia: SEO local, sin cookies, CSP estricta y Lighthouse móvil de 97-98 en rendimiento y 100 en lo demás."
   },
   "body": {
     "prose": {
@@ -28,51 +36,84 @@
       "title": "Qué se hizo",
       "items": [
         {
-          "title": "Una web estática, sin framework ni dependencias",
-          "text": "En Cloudflare Pages y desplegada desde GitHub en cada push: portada, una página por servicio (seis), blog y las páginas legales, más una página de error propia."
+          "title": "Una web estática, a medida",
+          "text": "Portada, una página para cada uno de los seis servicios, blog, páginas legales y una de error propia. Está hecha en Astro, se sirve desde Cloudflare Pages y cada cambio se despliega solo desde GitHub.",
+          "shot": "limpiezas-artemisa-services"
         },
         {
           "title": "SEO local",
-          "text": "Una página por servicio para que Google enseñe la que toca a quien busca «limpieza de comunidades» y no la portada; datos estructurados (LocalBusiness, Service, BreadcrumbList, BlogPosting); sitemap y alta en Search Console."
+          "text": "Una página por servicio para que Google enseñe la que toca a quien busca «limpieza de comunidades» y no la portada; datos estructurados (LocalBusiness, Service, BreadcrumbList, BlogPosting); sitemap y alta en Search Console.",
+          "shot": "limpiezas-artemisa-service-page"
         },
         {
           "title": "El formulario, sin terceros en el navegador",
-          "text": "Una Pages Function que envía con Resend y que solo confirma el envío si responde el servidor, con validación y filtros contra el spam en el servidor y sin captcha. Al lado, WhatsApp y una barra fija de llamar y escribir en el móvil."
+          "text": "Una Pages Function que envía con Resend y que solo confirma el envío si responde el servidor, con validación y filtros contra el spam en el servidor y sin captcha. Al lado, WhatsApp y una barra fija de llamar y escribir en el móvil.",
+          "shot": "limpiezas-artemisa-form"
         },
         {
-          "title": "CSP estricta y ni una cookie",
-          "text": [
-            "Cabeceras de seguridad (CSP, HSTS, ",
-            { "code": "X-Frame-Options" },
-            ") y analítica sin cookies, así que tampoco banner: pedir permiso para algo que no ocurre sería incorrecto además de molesto."
-          ]
+          "title": "Con sus propias fotos",
+          "text": "Todas son de su equipo trabajando, en casas, comunidades y garajes de verdad. En la web no queda ninguna foto de archivo.",
+          "shot": "limpiezas-artemisa-gallery"
         },
         {
-          "title": "Los dominios, ordenados",
-          "text": "Uno principal y el resto llevando a él con su certificado, sin mover el dominio ni el correo de su proveedor."
+          "title": "Y después, al día",
+          "text": "Mantenimiento mensual: un artículo al mes en el blog, la ficha de Google, actualizaciones y copias.",
+          "shot": "limpiezas-artemisa-blog"
         },
         {
           "title": "Google Business Profile",
           "text": "Auditoría inicial, descripción reescrita, catálogo de servicios completo, zonas de servicio ampliadas y publicaciones que enlazan a la web."
         },
         {
-          "title": "Después",
-          "text": "Mantenimiento mensual de la ficha, un artículo al mes en el blog, actualizaciones y copias."
+          "title": "Los dominios, ordenados",
+          "text": "Uno principal al que llevan las variantes, sin mover el dominio ni el correo de su proveedor."
         }
       ]
     },
     "figureList": {
       "title": "Medido",
-      "note": [
-        "Lighthouse en el móvil, en la portada y en dos páginas de servicio: ",
-        { "strong": "rendimiento 95-96, y 100 en accesibilidad, buenas prácticas y SEO" },
-        "."
-      ],
+      "note": "El 9 de diciembre de 2026. Las notas son de Lighthouse en el móvil, en la portada y en dos páginas de servicio.",
       "items": [
-        { "num": "95-96", "text": "rendimiento" },
-        { "num": "100", "text": "accesibilidad" },
-        { "num": "100", "text": "buenas prácticas" },
-        { "num": "100", "text": "SEO" }
+        {
+          "num": "97-98",
+          "text": "en rendimiento"
+        },
+        {
+          "num": "100",
+          "text": "en accesibilidad, buenas prácticas y SEO"
+        },
+        {
+          "num": "127",
+          "unit": "KB",
+          "text": "descarga el móvil al abrir la portada"
+        },
+        {
+          "num": "6",
+          "text": "páginas de servicio, una para cada cosa que la gente busca"
+        },
+        {
+          "num": "0",
+          "text": "cookies, así que tampoco hay banner"
+        }
+      ]
+    },
+    "layerStack": {
+      "title": "Cómo está hecha",
+      "lede": "Las páginas se sirven ya hechas y solo el formulario pasa por un servidor. Las cabeceras de seguridad son estrictas y la analítica va sin cookies, así que no hay banner: pedir permiso para algo que no ocurre sería incorrecto además de molesto.",
+      "layers": [
+        {
+          "name": "Páginas",
+          "text": "HTML estático que genera Astro, en Cloudflare Pages"
+        },
+        {
+          "name": "Seguridad",
+          "text": "CSP estricta y HSTS: el navegador solo carga lo de la propia web y la analítica"
+        },
+        {
+          "name": "Formulario",
+          "text": "Una Pages Function que valida los datos, filtra el spam y envía el correo con Resend",
+          "core": true
+        }
       ]
     },
     "caseClosing": {
@@ -84,9 +125,8 @@
         {
           "title": "Con qué",
           "stack": [
-            "HTML",
-            "CSS",
-            "JavaScript",
+            "Astro",
+            "HTML/CSS/JS",
             "Cloudflare Pages",
             "Pages Functions",
             "Resend",
@@ -95,10 +135,6 @@
             "Search Console",
             "Google Business Profile"
           ]
-        },
-        {
-          "title": "Lo que no se enseña",
-          "text": "Lo que costó, y los números de su ficha de Google: vistas, llamadas y búsquedas son datos de su negocio. Lo que se mide aquí es la web."
         }
       ]
     }

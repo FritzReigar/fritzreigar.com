@@ -54,8 +54,7 @@ Recomendadas en la planificación (valen mientras Fritz no diga otra cosa):
    línea, que la CSP estricta no deja.
 10. **El formulario sigue en Formspree**: funciona sin JS (POST normal) y `main.ts` lo mejora. La
     CSP admite `https://formspree.io` en `form-action` y `connect-src`.
-11. **Galaxian** va en Proyectos, por detrás y en pequeño, sin ficha y sin presentar a Fritz como
-    programador de videojuegos. **DragonQuestHispano sale** de la web (y del CV en la tanda de
+11. **Galaxian sale** de la web el 2026-12-09 (sigue en el CV y en GitHub). **DragonQuestHispano sale** de la web (y del CV en la tanda de
     coherencia). Unity-3D-Combat-Prototype sigue fuera.
 12. **Clases en pausa**, como en el estudio: Astro ya se dio allí y el cursillo va en el proyecto de
     profesor. Solo lleva clase corta (concepto, «Tócalo tú», tres preguntas) la tanda que estrene un

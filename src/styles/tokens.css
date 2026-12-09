@@ -47,8 +47,12 @@
   --text-step: 4.4rem;
   --text-figure: clamp(4.6rem, 11vw, 10rem);
   --text-poster: clamp(3.6rem, 15vw, 14rem);
-  --text-case: clamp(4rem, 22.4vw, 21rem);
-  --text-hero: clamp(7rem, 27vw, 25rem);
+  /* El ancho tope deja la palabra más larga (MISSPHONE) dentro de la caja. Los dos carteles de dos
+     líneas se miden también por el alto de la ventana: en un portátil, lo de debajo de la regla
+     tiene que verse sin bajar. */
+  --text-two-lines: calc((100svh - 290px) / 1.56);
+  --text-case: clamp(4rem, 21.7vw, 19.3rem);
+  --text-hero: clamp(7rem, min(27vw, var(--text-two-lines)), 25rem);
   --leading-body: 1.6;
   --leading-lede: 1.5;
   --leading-tight: 1.1;

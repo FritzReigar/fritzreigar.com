@@ -4,7 +4,10 @@
   "kicker": "Client · Inherited online store · Ongoing maintenance",
   "title": "Missphone",
   "lede": "A phone shop in Benetússer, a town just south of Valencia: custom phone cases, accessories, repairs and photo gifts, in its physical shop and in its online store. I didn't build the online store: I inherited it up and running, and this is what I've done with it.",
-  "primary": { "text": "See the store ↗", "href": "https://missphone.es/" },
+  "primary": {
+    "text": "See the store ↗",
+    "href": "https://missphone.es/"
+  },
   "secondary": {
     "text": "The case study for business owners, on estudioreigar.com ↗",
     "href": "https://estudioreigar.com/en/case-studies/missphone"
@@ -12,9 +15,14 @@
   "card": {
     "label": "Client · Inherited online store · Ongoing maintenance",
     "summary": "A phone shop in Benetússer, near Valencia, with custom phone cases, accessories, repairs and photo gifts. I inherited its WooCommerce store: I took back control, brought every page up to the standard of its home page, added gifts that customers design right on the site, and relaunched it.",
-    "shots": ["missphone-desktop"]
+    "shots": [
+      "missphone-desktop"
+    ]
   },
-  "showcase": { "desktop": "missphone-desktop", "phone": "missphone-mobile" },
+  "showcase": {
+    "desktop": "missphone-desktop",
+    "phone": "missphone-mobile"
+  },
   "meta": {
     "title": "Missphone · Work · Fritz Reigar",
     "description": "An inherited WooCommerce store: taking back control, gifts customers design on the site, 39 pages brought up to the home page's standard, the handover and the launch."
@@ -34,7 +42,7 @@
         "The catalog repeated the same product page for every phone model.",
         "Admin access was scattered among several people."
       ],
-      "outro": "That's what happens to a website that runs for years with no one looking after it. I won't comment on whoever built it: I don't know what budget they had or what they were asked for."
+      "outro": "That's what happens to a website that runs for years with no one looking after it."
     },
     "beforeAfter": {
       "title": "Before and after",
@@ -64,17 +72,6 @@
           "tall": true
         },
         {
-          "title": "The categories on the home page",
-          "before": {
-            "text": "Each category's name set over its photo, sometimes right on top of the product.",
-            "shot": "missphone-before-categories"
-          },
-          "after": {
-            "text": "Cards with the photo on one side and, on the other, the name and the starting price.",
-            "shot": "missphone-after-categories"
-          }
-        },
-        {
           "title": "One category: phone cases",
           "before": {
             "text": "Four paragraphs in gray over a photo of cases, impossible to read.",
@@ -84,32 +81,49 @@
             "text": "The colored header, with a headline you can read, a button to make one with your photo and the framed photo; the same header on every page.",
             "shot": "missphone-after-cases-page"
           }
+        }
+      ]
+    },
+    "featureRows": {
+      "title": "What it has now",
+      "items": [
+        {
+          "title": "Gifts the customer designs.",
+          "text": "A phone case, mug, T-shirt, cushion, frame or mouse pad, with your own photo or text. You see how it looks before you pay.",
+          "shot": "missphone-design-your-own"
         },
         {
-          "title": "Further down the home page",
-          "before": {
-            "text": "An accessories block with gray text over a dark photo, almost invisible.",
-            "shot": "missphone-before-home-lower"
-          },
-          "after": {
-            "text": "In that spot, the physical shop gets its own block, «La tienda, en Benetússer» (the shop, in Benetússer): the address, a photo of the shop and buttons to call and get directions.",
-            "shot": "missphone-after-home-lower"
-          }
+          "title": "A page for iPhone repairs.",
+          "text": "With its eight common faults, from a broken screen to a wet phone, and a button to ask for a quote.",
+          "shot": "missphone-iphone-repair"
+        },
+        {
+          "title": "The season, from the menu.",
+          "text": "Christmas, Valentine's Day or Mother's Day can be switched on and off without touching any code. This is the Christmas one.",
+          "shot": "missphone-christmas"
         }
       ]
     },
     "figureList": {
       "title": "In numbers",
       "items": [
-        { "num": "39", "text": "pages brought up to the home page's standard: 37 redone and 2 new" },
-        { "num": "8", "text": "products customers design and buy online" },
+        {
+          "num": "39",
+          "text": "pages brought up to the home page's standard: 37 redone and 2 new"
+        },
+        {
+          "num": "8",
+          "text": "products customers design and buy online"
+        },
         {
           "num": "268",
           "unit": "→ 8",
           "text": "duplicate product pages, one per phone model, merged into 8 products with a dropdown (252 models)"
         },
-        { "num": "15", "text": "custom PHP extensions (mu-plugins)" },
-        { "num": "14", "text": "before-and-after pairs, framed identically" }
+        {
+          "num": "15",
+          "text": "custom PHP extensions (mu-plugins)"
+        }
       ]
     },
     "phaseList": {
@@ -117,27 +131,27 @@
       "items": [
         {
           "title": "The rescue",
-          "text": "First, taking back control: admin access and notifications, put in the business's own name; a verified backup before touching anything; payments by card and by Bizum (Spain's mobile payment app) and shipping costs, checked with test orders. And the catalog: 268 product pages that repeated the same product for every phone model, merged into 8 products with a model dropdown, with every old address redirected (301) to its product with the model already selected."
+          "text": "Admin access in the business's own name, a verified backup, and payments and shipping checked with test orders. And the catalog: 268 product pages, repeated for every phone model, became 8, and every old address leads to the new one."
         },
         {
           "title": "Gifts customers design on the site",
-          "text": "Mug, T-shirt, cushion and frame, and later mouse pads and puzzles: 8 products with the designer on the product page itself, and an extension that won't let anyone buy them without a design. The 8 gift pages, with a photo, text and a button that leads to designing or buying."
+          "text": "Mugs, T-shirts, cushions, frames, mouse pads and puzzles are designed on their own product page, and no one can buy them without a design."
         },
         {
           "title": "Every page up to the home page's standard",
-          "text": "37 pages redone (gifts, occasions, accessories and the 14 brands) and 2 new ones, built from the home page's components: a colored header with the framed photo, full-width bands, cards and photos. The shared CSS, written once in named blocks rather than page by page. And a new header for the home page itself."
+          "text": "37 pages redone with the home page's components, and 2 new ones. The CSS was written once, in named blocks, and works for all of them."
         },
         {
           "title": "The loose ends",
-          "text": "A single H1 and alt text on every page, the copy that promised things the shop didn't offer, the store page and product pages restyled, the social sharing image for the home page, and a thorough clean-up before the final backup."
+          "text": "A single H1 and alt text on every page, the copy corrected, and a thorough clean-up before the final backup."
         },
         {
           "title": "The handover",
-          "text": "A full walkthrough of the website, from the home page to the cart, on desktop and on mobile; a final backup verified file by file; and the handover in person, at the shop, with a document of every decision I made on their behalf, for them to review."
+          "text": "A full walkthrough, from the home page to the cart, on desktop and on mobile; a final backup verified file by file, and the handover in person, at the shop."
         },
         {
           "title": "The launch",
-          "text": "The launch post on the blog and the Google Business Profile up to date; an iPhone repair page covering eight types of fault, with structured data; the online store turned into a showcase, with the categories and the products customers design; and seasonal sections (Christmas, Valentine's Day, Mother's Day…) switched on and off from the menu, without touching code."
+          "text": "The launch post on the blog, the Google Business Profile up to date, and the online store turned into a showcase."
         }
       ],
       "today": "Today I still maintain it."
@@ -160,10 +174,6 @@
         {
           "title": "How it was done",
           "text": "Nothing is taken for granted without measuring it on the live site, and every change is preceded by a backup and a screenshot of the «before». It's a store with orders and customer data: there's no room for improvising."
-        },
-        {
-          "title": "What isn't shown",
-          "text": "How much it sells, what it spends on advertising and what that brings in, its customers' data and the store's admin panel. Nor how it's protected. It's theirs, and I don't publish it, not even with permission."
         }
       ]
     }

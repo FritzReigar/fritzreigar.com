@@ -9,27 +9,38 @@ import type { ImageMetadata } from 'astro';
 import type { Lang } from './ui';
 import estudioDesktop from '../assets/shots/estudio-reigar/desktop.webp';
 import estudioMobile from '../assets/shots/estudio-reigar/mobile.webp';
-import galaxianGameplay from '../assets/shots/galaxian/gameplay.webp';
+import artemisaServices from '../assets/shots/limpiezas-artemisa/services.webp';
+import artemisaServicePage from '../assets/shots/limpiezas-artemisa/service-page.webp';
+import artemisaForm from '../assets/shots/limpiezas-artemisa/form.webp';
+import artemisaGallery from '../assets/shots/limpiezas-artemisa/gallery.webp';
+import artemisaBlog from '../assets/shots/limpiezas-artemisa/blog.webp';
+import missphoneDesignYourOwn from '../assets/shots/missphone/design-your-own.webp';
+import missphoneIphoneRepair from '../assets/shots/missphone/iphone-repair.webp';
+import missphoneChristmas from '../assets/shots/missphone/christmas.webp';
+import snugtoneMiniPlayer from '../assets/shots/snugtone/mini-player.webp';
 import artemisaDesktop from '../assets/shots/limpiezas-artemisa/desktop.webp';
 import artemisaMobile from '../assets/shots/limpiezas-artemisa/mobile.webp';
 import missphoneAfterCasesPage from '../assets/shots/missphone/after/cases-page.webp';
 import missphoneAfterCategories from '../assets/shots/missphone/after/categories.webp';
 import missphoneAfterHomeDesktop from '../assets/shots/missphone/after/home-desktop.webp';
-import missphoneAfterHomeLower from '../assets/shots/missphone/after/home-lower.webp';
 import missphoneAfterHomeMobile from '../assets/shots/missphone/after/home-mobile.webp';
 import missphoneBeforeCasesPage from '../assets/shots/missphone/before/cases-page.webp';
-import missphoneBeforeCategories from '../assets/shots/missphone/before/categories.webp';
 import missphoneBeforeHomeDesktop from '../assets/shots/missphone/before/home-desktop.webp';
-import missphoneBeforeHomeLower from '../assets/shots/missphone/before/home-lower.webp';
 import missphoneBeforeHomeMobile from '../assets/shots/missphone/before/home-mobile.webp';
 import missphoneDesktop from '../assets/shots/missphone/desktop.webp';
 import missphoneMobile from '../assets/shots/missphone/mobile.webp';
 import snugportDeadlines from '../assets/shots/snugport/deadlines.webp';
+import snugportDeadlinesEn from '../assets/shots/snugport/en/deadlines.webp';
 import snugportDesktop from '../assets/shots/snugport/desktop.webp';
+import snugportDesktopEn from '../assets/shots/snugport/en/desktop.webp';
 import snugportLight from '../assets/shots/snugport/light.webp';
+import snugportLightEn from '../assets/shots/snugport/en/light.webp';
 import snugportMobile from '../assets/shots/snugport/mobile.webp';
+import snugportMobileEn from '../assets/shots/snugport/en/mobile.webp';
 import snugportTools from '../assets/shots/snugport/tools.webp';
+import snugportToolsEn from '../assets/shots/snugport/en/tools.webp';
 import snugportTracker from '../assets/shots/snugport/tracker.webp';
+import snugportTrackerEn from '../assets/shots/snugport/en/tracker.webp';
 import snugtoneEqualizer from '../assets/shots/snugtone/equalizer.webp';
 import snugtoneLibrary from '../assets/shots/snugtone/library.webp';
 import snugtoneMusicbrainz from '../assets/shots/snugtone/musicbrainz.webp';
@@ -37,6 +48,8 @@ import snugtoneSearch from '../assets/shots/snugtone/search.webp';
 
 export interface ShotData {
   image: ImageMetadata;
+  // La misma captura con la interfaz en inglés, si la hay: es la que sale en /en/.
+  imageEn?: ImageMetadata;
   alt: Record<Lang, string>;
 }
 
@@ -99,13 +112,6 @@ export const shots = define({
       en: 'After, on a phone: the photo of the cases at the top and, below it, the headline, the two buttons and the Google rating, sized for a phone.',
     },
   },
-  'missphone-before-categories': {
-    image: missphoneBeforeCategories,
-    alt: {
-      es: 'Antes: las categorías de la portada, con el nombre de cada una montado sobre su foto y a veces encima del producto.',
-      en: 'Before: the categories on the home page, with each name set over its photo and sometimes on top of the product.',
-    },
-  },
   'missphone-after-categories': {
     image: missphoneAfterCategories,
     alt: {
@@ -127,18 +133,25 @@ export const shots = define({
       en: 'After: the phone cases page opens with a colored header, the headline, two lines of text, the «Hazla con tu foto» (make it with your photo) button and the framed photo.',
     },
   },
-  'missphone-before-home-lower': {
-    image: missphoneBeforeHomeLower,
+  'missphone-design-your-own': {
+    image: missphoneDesignYourOwn,
     alt: {
-      es: 'Antes: más abajo en la portada, un bloque de accesorios con el texto en gris sobre una foto oscura, casi invisible.',
-      en: 'Before: further down the home page, an accessories block with gray text over a dark photo, almost invisible.',
+      es: 'La tienda online de Missphone, con el bloque «Diséñalo tú»: funda, taza, camiseta, cojín, marco y dos alfombrillas, cada una con su precio y su botón.',
+      en: 'The Missphone online store, with the «Diséñalo tú» (design it yourself) block: phone case, mug, T-shirt, cushion, frame and two mouse pads, each with its price and button.',
     },
   },
-  'missphone-after-home-lower': {
-    image: missphoneAfterHomeLower,
+  'missphone-iphone-repair': {
+    image: missphoneIphoneRepair,
     alt: {
-      es: 'Después: en ese sitio, el bloque «La tienda, en Benetússer», con la dirección, la foto del local y los botones para llamar y para llegar.',
-      en: 'After: in that spot, the «La tienda, en Benetússer» (the shop, in Benetússer) block, with the address, a photo of the shop and buttons to call and get directions.',
+      es: 'La página de reparación de iPhone en Benetússer: el titular, el botón de presupuesto, la foto de un taller y, debajo, las ocho averías.',
+      en: 'The page for iPhone repairs in Benetússer: the headline, the quote button, a photo of a workbench and, below, the eight common faults.',
+    },
+  },
+  'missphone-christmas': {
+    image: missphoneChristmas,
+    alt: {
+      es: 'La página de regalos de Navidad: cabecera verde con copos, el titular, dos botones y la foto de unos regalos envueltos.',
+      en: 'The Christmas gifts page: a green header with snowflakes, the headline, two buttons and a photo of wrapped presents.',
     },
   },
   'limpiezas-artemisa-desktop': {
@@ -153,6 +166,41 @@ export const shots = define({
     alt: {
       es: 'La misma portada en el móvil: el titular, los dos botones y la foto debajo.',
       en: 'The same home page on a phone: the headline, the two buttons and the photo below.',
+    },
+  },
+  'limpiezas-artemisa-services': {
+    image: artemisaServices,
+    alt: {
+      es: 'La lista de servicios de limpiezasartemisa.com, numerada: hogares, oficinas y locales, comunidades y cristales, cada uno con su frase y su flecha.',
+      en: 'The numbered list of services on limpiezasartemisa.com: homes, offices, apartment buildings and windows, each with a short line and an arrow.',
+    },
+  },
+  'limpiezas-artemisa-service-page': {
+    image: artemisaServicePage,
+    alt: {
+      es: 'La página de limpieza de comunidades en Valencia: el titular sobre fondo azul noche, dos líneas y los botones de presupuesto y de WhatsApp.',
+      en: 'The page for cleaning apartment buildings in Valencia: the headline on a midnight-blue background, a short text and the quote and WhatsApp buttons.',
+    },
+  },
+  'limpiezas-artemisa-form': {
+    image: artemisaForm,
+    alt: {
+      es: 'El formulario «Pide tu presupuesto», con el teléfono, el correo, la zona y el horario al lado.',
+      en: 'The quote form, with the phone number, email, area and opening hours beside it.',
+    },
+  },
+  'limpiezas-artemisa-gallery': {
+    image: artemisaGallery,
+    alt: {
+      es: 'La galería de la portada: el equipo de Artemisa limpiando un salón, la escalera de una comunidad y un garaje.',
+      en: 'The gallery on the home page: the Artemisa team cleaning a living room, the stairwell of an apartment building and a garage.',
+    },
+  },
+  'limpiezas-artemisa-blog': {
+    image: artemisaBlog,
+    alt: {
+      es: 'El blog, con tres guías de limpieza: la de hogares, la de comunidades y la de oficinas.',
+      en: 'The blog, with three cleaning guides: homes, apartment buildings and offices.',
     },
   },
   'snugtone-library': {
@@ -183,8 +231,16 @@ export const shots = define({
       en: 'The MusicBrainz tag search: several releases of the Goldberg Variations, sorted by how many tracks match.',
     },
   },
+  'snugtone-mini-player': {
+    image: snugtoneMiniPlayer,
+    alt: {
+      es: 'El mini-reproductor de Snugtone: una ventana pequeña con la portada, el título, los controles y el corazón.',
+      en: "Snugtone's mini player: a small window with the cover art, the title, the controls and the heart.",
+    },
+  },
   'snugport-desktop': {
     image: snugportDesktop,
+    imageEn: snugportDesktopEn,
     alt: {
       es: 'Inicio de Snugport en el ordenador, en tema oscuro: un puerto pintado al anochecer con un barco por proyecto y, debajo, el cronómetro en marcha, la siguiente tarea y lo que vence pronto.',
       en: "Snugport's Home on a computer, in the dark theme: a painted harbor at dusk with a boat for each project and, below it, the running timer, the next task and what's due soon.",
@@ -192,6 +248,7 @@ export const shots = define({
   },
   'snugport-mobile': {
     image: snugportMobile,
+    imageEn: snugportMobileEn,
     alt: {
       es: 'El mismo Inicio en el móvil: el puerto arriba y las tarjetas debajo, en una columna.',
       en: 'The same Home on a phone: the harbor at the top and the cards below it, in one column.',
@@ -199,6 +256,7 @@ export const shots = define({
   },
   'snugport-tracker': {
     image: snugportTracker,
+    imageEn: snugportTrackerEn,
     alt: {
       es: 'El cronómetro de Snugport: un ojo de buey que se llena mientras trabajas, lo que llevas este mes sin facturar, facturado y cobrado, y el historial de sesiones.',
       en: "Snugport's timer: a porthole that fills up as you work, this month's unbilled, billed and paid totals, and the session history.",
@@ -206,6 +264,7 @@ export const shots = define({
   },
   'snugport-deadlines': {
     image: snugportDeadlines,
+    imageEn: snugportDeadlinesEn,
     alt: {
       es: 'Los vencimientos de Snugport: el calendario de diciembre con sus avisos y, al lado, la lista de tareas, entregas, dominios y gastos por fecha.',
       en: "Snugport's deadlines: the December calendar with its labels and, beside it, the list of tasks, deliveries, domains and expenses by date.",
@@ -213,6 +272,7 @@ export const shots = define({
   },
   'snugport-tools': {
     image: snugportTools,
+    imageEn: snugportToolsEn,
     alt: {
       es: 'Las herramientas de Snugport en una cuadrícula: la calculadora, la tarifa por hora, las comisiones de pasarela, el conversor de divisas, el comprobador de contraste y otras.',
       en: "Snugport's tools in a grid: the calculator, the hourly rate, payment fees, the currency converter, the contrast checker and more.",
@@ -220,16 +280,10 @@ export const shots = define({
   },
   'snugport-light': {
     image: snugportLight,
+    imageEn: snugportLightEn,
     alt: {
       es: 'El Inicio de Snugport en un tema claro, de color papel: el puerto pintado en tonos rosados y, debajo, el cronómetro, la siguiente tarea y lo que vence.',
       en: "Snugport's Home in a light, paper-colored theme: the harbor painted in pinks and, below it, the timer, the next task and what's due.",
-    },
-  },
-  galaxian: {
-    image: galaxianGameplay,
-    alt: {
-      es: 'CPP-Galaxian-Engine en marcha: la formación de naves enemigas arriba, la nave del jugador abajo y los marcadores sobre fondo negro.',
-      en: "CPP-Galaxian-Engine running: the enemy formation at the top, the player's ship at the bottom and the scores on a black background.",
     },
   },
 });

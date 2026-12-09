@@ -23,6 +23,8 @@ export type RouteKey =
 export interface OgText {
   title: string;
   description: string;
+  // Sube cuando la imagen cambia después de publicarse: WhatsApp y el borde la guardan por su URL.
+  version?: number;
 }
 
 export interface Route {
@@ -50,21 +52,23 @@ export const routes: readonly Route[] = [
     es: {
       path: '/',
       indexable: true,
-      lastmod: '2026-12-08',
+      lastmod: '2026-12-09',
       changefreq: 'monthly',
       priority: '1.0',
     },
-    en: { path: '/en/', live: true, lastmod: '2026-12-08' },
+    en: { path: '/en/', live: true, lastmod: '2026-12-09' },
     og: {
       es: {
         title: 'Fritz Reigar',
         description:
-          'Desarrollador web freelance en Valencia: webs para negocios con Estudio Reigar y apps propias en abierto.',
+          'Desarrollador web freelance en Valencia: webs para negocios con Estudio Reigar y apps propias como Snugport.',
+        version: 2,
       },
       en: {
         title: 'Fritz Reigar',
         description:
-          'Freelance web developer in Valencia, Spain: websites for businesses with Estudio Reigar and my own apps, shared publicly.',
+          'Freelance web developer in Valencia, Spain: websites for businesses with Estudio Reigar and my own apps, like Snugport.',
+        version: 2,
       },
     },
   },
@@ -73,11 +77,11 @@ export const routes: readonly Route[] = [
     es: {
       path: '/trabajo/missphone',
       indexable: true,
-      lastmod: '2026-11-05',
+      lastmod: '2026-12-09',
       changefreq: 'monthly',
       priority: '0.8',
     },
-    en: { path: '/en/work/missphone', live: true, lastmod: '2026-11-07' },
+    en: { path: '/en/work/missphone', live: true, lastmod: '2026-12-09' },
     og: {
       es: {
         title: 'Missphone: una tienda heredada, puesta al día',
@@ -96,11 +100,11 @@ export const routes: readonly Route[] = [
     es: {
       path: '/trabajo/limpiezas-artemisa',
       indexable: true,
-      lastmod: '2026-11-05',
+      lastmod: '2026-12-09',
       changefreq: 'monthly',
       priority: '0.8',
     },
-    en: { path: '/en/work/limpiezas-artemisa', live: true, lastmod: '2026-11-07' },
+    en: { path: '/en/work/limpiezas-artemisa', live: true, lastmod: '2026-12-09' },
     og: {
       es: {
         title: 'Limpiezas Artemisa: web nueva y ficha de Google',
@@ -117,11 +121,11 @@ export const routes: readonly Route[] = [
     es: {
       path: '/proyectos/snugtone',
       indexable: true,
-      lastmod: '2026-12-08',
+      lastmod: '2026-12-09',
       changefreq: 'monthly',
       priority: '0.8',
     },
-    en: { path: '/en/projects/snugtone', live: true, lastmod: '2026-12-08' },
+    en: { path: '/en/projects/snugtone', live: true, lastmod: '2026-12-09' },
     og: {
       es: {
         title: 'Snugtone, un reproductor de música en Rust',
@@ -139,11 +143,11 @@ export const routes: readonly Route[] = [
     es: {
       path: '/proyectos/snugport',
       indexable: true,
-      lastmod: '2026-12-08',
+      lastmod: '2026-12-09',
       changefreq: 'monthly',
       priority: '0.8',
     },
-    en: { path: '/en/projects/snugport', live: true, lastmod: '2026-12-08' },
+    en: { path: '/en/projects/snugport', live: true, lastmod: '2026-12-09' },
     og: {
       es: {
         title: 'Snugport, el panel del freelancer',

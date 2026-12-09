@@ -34,12 +34,12 @@ const sizesOf = (tall?: boolean) => (tall ? '(max-width: 35rem) 45vw, 260px' : '
     <h3>{pair.title}</h3>
     <div class="pair__figures">
       <figure>
-        <Shot shot={pair.before.shot} lang={lang} sizes={sizesOf(pair.tall)} />
+        <Shot shot={pair.before.shot} lang={lang} sizes={sizesOf(pair.tall)} zoom />
         <figcaption><strong>{labels.before}</strong> {pair.before.text}</figcaption>
       </figure>
       {arrows[index] && <Ink shape={arrows[index]} trigger="scroll" class="pair__ink" />}
       <figure class="pair__after">
-        <Shot shot={pair.after.shot} lang={lang} sizes={sizesOf(pair.tall)} />
+        <Shot shot={pair.after.shot} lang={lang} sizes={sizesOf(pair.tall)} zoom />
         <figcaption><strong>{labels.after}</strong> {pair.after.text}</figcaption>
       </figure>
     </div>

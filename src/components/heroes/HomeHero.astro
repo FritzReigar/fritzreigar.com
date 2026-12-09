@@ -6,7 +6,9 @@
 // (1-6), el estado (7-9) y los dos botones apilados (10-12). Por debajo de 60rem la fila bajo la
 // regla se apila (botones en dos columnas; en una a 35rem o menos); el avatar no se mueve.
 import Avatar from '../ui/Avatar.astro';
+import type { Rich as RichText } from '../../data/rich';
 import Button from '../ui/Button.astro';
+import Rich from '../ui/Rich.astro';
 import StatusBadge from '../ui/StatusBadge.astro';
 
 interface Action {
@@ -18,7 +20,7 @@ interface Action {
 interface Props {
   name: string;
   avatarAlt: string;
-  lede: string;
+  lede: RichText;
   status: string;
   // El primero es el principal.
   actions: readonly [Action, Action];
@@ -34,7 +36,7 @@ const [first, ...rest] = name.split(' ');
       <Avatar alt={avatarAlt} class="home-hero__avatar" />
     </div>
     <div class="home-hero__copy">
-      <p class="lede">{lede}</p>
+      <p class="lede"><Rich text={lede} /></p>
       <StatusBadge text={status} class="home-hero__status" />
       <div class="home-hero__actions">
         {actions.map((action, index) => (

@@ -45,12 +45,12 @@ siempre (`linkedin.com/in/fritz-reif-garcia`). Sin selector de tema: decisión 9
 fondo celeste.»
 
 **Quién es:**
-> Desarrollador web freelance en Valencia. Me encanta la tecnología y vivo de ella: hago webs para
-> negocios con Estudio Reigar y, en mis ratos, apps propias que publico en abierto.
+> Soy desarrollador web freelance en Valencia. Hago webs y tiendas online para negocios con [Estudio
+> Reigar](https://estudioreigar.com/), y apps propias como Snugport y Snugtone.
 
 **Estado:** Acepto proyectos
 
-**Acciones:** Estudio Reigar ↗ (`https://estudioreigar.com/`) · Escríbeme (a `#contacto`)
+**Acciones:** Ver mi trabajo (a `#trabajo`) · Escríbeme (a `#contacto`)
 
 ↳ El avatar es `x/contenido/marca/avatar-nariz-85.png`, el que está puesto en X desde el
 2026-11-01: dibujo de línea, camiseta azul `#1f4fa3` y fondo celeste (214, 226, 244) —
@@ -63,10 +63,7 @@ vivo de ella» y «en mis ratos» son palabras de Fritz en su bio de X (`x/conte
 
 **Título:** Estudio Reigar
 
-> Estudio Reigar es mi taller: webs, tiendas online y fichas de Google para negocios pequeños.
-> Detrás no hay un equipo: quien te contesta y quien escribe la web soy yo. Las webs las escribo a
-> mano, sin plantillas y a la medida de cada negocio, y las entrego con su nota de velocidad medida
-> y todo a nombre del cliente. En persona en Valencia y l'Horta; al resto de España, a distancia.
+> Es mi taller: webs, tiendas online y fichas de Google para negocios pequeños. Detrás no hay un equipo: quien te contesta y quien hace la web soy yo. Te la entrego a la medida de tu negocio, con su velocidad medida y todo a tu nombre. En persona en Valencia y l'Horta; al resto de España, a distancia.
 
 **Enlace:** Ver estudioreigar.com ↗
 
@@ -92,7 +89,7 @@ Fritz en `x/contenido/cuentas-a-seguir.md` (`@klebandev`). «Una sola persona al
 **Limpiezas Artemisa**
 - Rótulo: Cliente · Web nueva · Entregada en septiembre de 2026 · En mantenimiento
 - > Web a medida para una empresa de limpieza de Valencia: estática, sin una cookie y con una
-  > página por servicio para la búsqueda local. Lighthouse en el móvil: 95-96 en rendimiento y 100
+  > página por servicio para la búsqueda local. Lighthouse en el móvil: 97-98 en rendimiento y 100
   > en lo demás. Y su ficha de Google, al día cada mes.
 - Enlace: Ver el caso →
 
@@ -116,12 +113,6 @@ de nuevo en la 1.2 (2026-11-04): `plan/capturas.md` § «Lighthouse».
 - > Panel para freelancers: cronómetro con tu tarifa, proyectos, clientes, vencimientos y finanzas en una sola página. Funciona en el navegador, sin cuenta y sin conexión. Hecho en React y TypeScript, con más de 1.800 pruebas unitarias.
 - Enlace: Ver el proyecto →
 
-**CPP-Galaxian-Engine** (pequeño, sin ficha)
-- Rótulo: C++ · 2023
-- > Un arcade en C++ sin motor comercial: game loop propio, entidades en arrays estáticos, una
-  > máquina de estados para la IA enemiga y colisiones AABB escritas a mano.
-- Enlace: Ver el repositorio ↗ (`https://github.com/FritzReigar/CPP-Galaxian-Engine`)
-
 **Pie de la sección:** Todo el código público, en GitHub ↗
 
 ↳ Snugtone: `snugtone/README.es.md` (estado, «Qué hace», «Va rápido»). Snugport: §5. Galaxian:
@@ -132,45 +123,30 @@ ficha y sin presentar a Fritz como programador de videojuegos (decisión 11).
 
 **Título:** Cómo trabajo
 
-1. **A mano y sin plantillas.** HTML, CSS y TypeScript escritos para cada caso, y Astro cuando la
-   web tiene varias páginas. Poco JavaScript y nada que no se use.
-2. **Pruebas y CI que frenan el despliegue.** En la web del estudio, Playwright, axe y Lighthouse
-   pasan antes de publicar; en Snugport, Vitest, Playwright y mutantes; en Snugtone, 712 pruebas y
-   `cargo clippy` sin un aviso.
-3. **Lighthouse medido, no prometido.** Cada entrega sale con su nota en el móvil, medida y
-   enseñada.
-4. **Con IA, y con red.** Desarrollo asistido por IA (Claude Code), con la regla de ver cada prueba
-   nueva en rojo antes de creerse el verde.
+1. **A tu medida.** Cada web nueva la hago para ese negocio, sin plantillas. Y si ya tienes una, la arreglo antes que tirarla: así fue con Missphone.
+2. **Probado antes de publicar.** Mis apps y la web del estudio pasan pruebas automáticas con cada cambio. Si una falla, no se publica hasta arreglarlo.
+3. **Rápido, y medido.** Mido las webs en el móvil con Lighthouse, la herramienta de Google. La de Limpiezas Artemisa saca un 97 sobre 100 en velocidad.
+4. **Con IA, pero reviso yo.** Programo con ayuda de la IA (Claude Code). Lo que sale lo reviso y lo pruebo yo antes de darlo por bueno.
 
-↳ (1) Webs escritas a mano: `estudio/sobre-mi.astro`; Astro: la web del estudio (ficha de hoy en
-`index.html`, «Estudio Reigar»); Artemisa es estática sin framework (`artemisa/CLAUDE.md` § Stack).
-(2) Web del estudio: ficha de hoy en `index.html` y `docs/cv/cv-es.html`. Snugport:
-`snugport-app/panel/package.json` (`vitest`, `@playwright/test`) y `snugport-app/panel/CLAUDE.md`
-(los mutantes de `tests/red/mutants.ts`, `npm run red`). Snugtone: 616 del núcleo + 40 de la
-cáscara = 656, y clippy sin avisos, `snugtone/README.es.md` § «Compilarlo», en la etiqueta v1.0.2
-(recontadas el 2026-11-09). (3)
-`estudio/como-trabajo.astro` («Nota de Google en móvil por encima de 90, medida y enseñada»).
-(4) Claude Code: `docs/cv/cv-es.html`, habilidades; «un test nuevo se ve en rojo antes de creerse
-el verde»: `plan/README.md` § El ciclo, paso 3.
+↳ Reescrito el 2026-12-09 para que lo entienda un cliente: sin nombres de herramientas, salvo
+Lighthouse y Claude Code. La nota de Artemisa, de `plan/capturas.md` § «Lighthouse».
 
 ### 1.6 Trayectoria
 
 **Título:** Trayectoria
 
-| Fechas | Puesto | Dónde |
-|---|---|---|
-| Abr 2026 — hoy | Desarrollador web freelance | Estudio Reigar · Autónomo, Valencia |
-| Ene 2026 — hoy | AI Red-Teaming & Prompt Engineer | DataAnnotation Tech · Autónomo, remoto |
-| Jul 2025 — hoy | AI QA Analyst / Project Tester | Lionbridge Technologies · Autónomo, remoto |
-| Dic 2024 — Oct 2025 | Energy Consultant & Account Manager | Selectra Sur SL · Valencia |
-| 2019 | Asistente técnico informático · Prácticas | Ayuntamiento de Valencia — Policía Local |
+| Fechas | Puesto | Qué hace | Dónde |
+|---|---|---|---|
+| Abr 2026 — hoy | Desarrollador web freelance | Webs y tiendas online para negocios, de principio a fin: diseño, desarrollo, publicación y mantenimiento. | Estudio Reigar · Autónomo, Valencia |
+| Ene 2026 — hoy | Evaluación de modelos de IA | Preparo casos para hacer fallar a los modelos de lenguaje y los criterios con los que se puntúan sus respuestas. | DataAnnotation Tech · Autónomo, remoto |
+| Jul 2025 — hoy | Control de calidad de IA | Reviso lo que responden los modelos, con más de 1.000 respuestas evaluadas, y pruebo videojuegos en varias plataformas. | Lionbridge Technologies · Autónomo, remoto |
 
 **Formación:** Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM) — IES El Grao,
 Valencia · Especialización en Diseño y Desarrollo de Videojuegos — ESAT, Valencia
 
 **Idiomas:** Español (nativo) · Valenciano (C1) · Inglés (C1) · Alemán (A2)
 
-**Enlace:** CV en PDF ↓
+**Enlace:** CV completo, en PDF ↓
 
 ↳ Puestos, organizaciones y fechas: `docs/cv/cv-es.html` § «Experiencia profesional», en su
 orden. Lionbridge y DataAnnotation, «Autónomo, remoto»; las prácticas de 2019, como prácticas;
@@ -201,8 +177,6 @@ contradecir.
 - Mientras envía: «Enviando…»
 - Enviado: «Mensaje enviado. Te contesto pronto.»
 - Error: «No se ha podido enviar. Prueba otra vez o escríbeme a contact@fritzreigar.com.»
-
-**Enlace discreto:** CV en PDF ↓
 
 ↳ Entradilla, etiquetas, marcadores y asunto: `index.html` § contacto; mensajes: `js/form.js`
 (`FORM_MSG.es`). «Te contesto yo»: `estudio/index.astro` (cierre). Precios solo en el estudio:
@@ -240,8 +214,7 @@ estudioreigar.com ↗ (`https://estudioreigar.com/casos/missphone`)
 > - El catálogo repetía la misma ficha por cada modelo de móvil.
 > - La administración estaba repartida entre varias manos.
 >
-> Es lo que le pasa a una web que lleva años abierta sin nadie que la cuide. De quien la montó no
-> hablo: no sé con qué presupuesto trabajó ni qué le pidieron.
+> Es lo que le pasa a una web que lleva años abierta sin nadie que la cuide.
 
 ### Antes y después
 
@@ -258,55 +231,36 @@ texto, y lo que más pesa de la ficha.
 2. **La portada, en el móvil.**
    - Antes: la misma imagen, encogida a 380 px hasta no poder leerse.
    - Después: la foto arriba y, debajo, el titular, los dos botones y la nota, a tamaño de móvil.
-3. **Las categorías de la portada.**
-   - Antes: el nombre de cada categoría montado sobre su foto, a veces encima del propio producto.
-   - Después: tarjetas con la foto a un lado y, al otro, el nombre y el precio desde el que
-     empieza.
-4. **Una categoría, la de fundas.**
+3. **Una categoría, la de fundas.**
    - Antes: cuatro párrafos en gris sobre una foto de fundas, que no se leían.
    - Después: la cabecera de color, con un titular que se lee, un botón para hacerla con tu foto y
      la foto enmarcada; la misma cabecera en todas las páginas.
-5. **Más abajo, en la portada.**
-   - Antes: un bloque de accesorios con el texto en gris sobre una foto oscura, casi invisible.
-   - Después: en ese sitio, la tienda de la calle con su propio bloque, «La tienda, en Benetússer»:
-     la dirección, la foto del local y botones para llamar y para llegar.
+
+### Lo que tiene ahora
+
+- **Regalos que diseña quien compra.** Funda, taza, camiseta, cojín, marco o alfombrilla, con tu foto o tu texto. Se ve cómo queda antes de pagar.
+- **Una página para reparar el iPhone.** Con sus ocho averías, de la pantalla rota al móvil mojado, y un botón para pedir presupuesto.
+- **La temporada, desde el menú.** Navidad, San Valentín o el Día de la Madre se encienden y se apagan sin tocar código. Esta es la de Navidad.
 
 **Las cifras:**
 - **39 páginas** puestas al nivel de la portada: 37 rehechas y 2 nuevas
 - **8 productos** que se diseñan y se compran en la web
 - **268 fichas** repetidas por modelo, fundidas en **8 productos** con desplegable (252 modelos)
 - **15 extensiones** propias en PHP (mu-plugins)
-- **14 parejas** de antes y después, con el mismo lienzo
 
 ### Qué hice, por fases
 
-**1. El rescate.** Primero, recuperar el control: la administración y los avisos, a nombre de la
-casa; una copia de seguridad comprobada antes de tocar nada; los pagos con tarjeta y Bizum y los
-gastos de envío, revisados con pedidos de prueba. Y el catálogo: 268 fichas que repetían el mismo
-producto por cada modelo de móvil, fundidas en 8 productos con un desplegable de modelo, con cada
-dirección vieja redirigida (301) a su producto con el modelo ya elegido.
+**1. El rescate.** La administración, a nombre de la tienda; una copia de seguridad comprobada, y los pagos y los envíos revisados con pedidos de prueba. Y el catálogo: 268 fichas repetidas por modelo de móvil pasaron a ser 8, y cada dirección vieja lleva a la nueva.
 
-**2. Los regalos que se diseñan en la web.** Taza, camiseta, cojín y marco, y después alfombrillas
-y puzles: 8 productos con el diseñador en la propia ficha, y una extensión que impide comprarlos sin
-su diseño. Las 8 páginas de regalo, con foto, texto y un botón que lleva a diseñar o a comprar.
+**2. Los regalos que se diseñan en la web.** Taza, camiseta, cojín, marco, alfombrillas y puzles se diseñan en su propia ficha, y nadie puede comprarlos sin su diseño.
 
-**3. Las páginas, al nivel de la portada.** 37 páginas rehechas —regalo, ocasión, accesorios y las
-14 marcas— y 2 nuevas, con las piezas de la portada: cabecera de color con la foto enmarcada,
-bandas, tarjetas y fotos. El CSS compartido, escrito una vez en bloques con nombre y no página a
-página. Y la portada, con una cabecera propia.
+**3. Las páginas, al nivel de la portada.** 37 páginas rehechas con las piezas de la portada, y 2 nuevas. El CSS se escribió una vez, en bloques con nombre, y vale para todas.
 
-**4. Los flecos.** Un solo H1 y texto alternativo en cada página, los textos que prometían lo que
-la tienda no tenía, la tienda y las fichas maquetadas, la imagen al compartir la portada y una
-limpieza a fondo antes de la copia final.
+**4. Los flecos.** Un solo H1 y texto alternativo en cada página, los textos corregidos y una limpieza a fondo antes de la copia final.
 
-**5. La entrega.** La web recorrida entera, de la portada al carrito, en escritorio y en móvil;
-una copia final verificada archivo a archivo; y la entrega en persona, en la tienda, con un
-documento de todo lo que decidí en su nombre para que lo revisen.
+**5. La entrega.** La web recorrida entera, de la portada al carrito, en el ordenador y en el móvil; una copia final verificada archivo a archivo, y la entrega en persona, en la tienda.
 
-**6. El lanzamiento.** La entrada de estreno en el blog y la ficha de Google al día; una página de
-reparación de iPhone con sus ocho averías y sus datos estructurados; la tienda convertida en
-escaparate, con las categorías y los productos que se diseñan; y la temporada (Navidad, San
-Valentín, el Día de la Madre…) que se enciende y se apaga desde el menú, sin tocar código.
+**6. El lanzamiento.** La entrada de estreno en el blog, la ficha de Google al día y la tienda online convertida en escaparate.
 
 **Hoy** sigue en mantenimiento.
 
@@ -319,11 +273,6 @@ FAQPage, Service) · API REST de WordPress · Python y Node para medir y captura
 
 > Nada se da por hecho sin medirlo en la web servida, y antes de cada cambio va su copia y su «antes»
 > capturado. Es una tienda con pedidos y datos de clientes: no se improvisa.
-
-### Lo que no se enseña
-
-> Cuánto vende, lo que invierte en anuncios y lo que rinden, los datos de sus clientes y el panel
-> de la tienda. Tampoco cómo está protegida. Son suyos, y no se publican ni con permiso.
 
 ↳ **Qué es el negocio:** el H1 de su portada, «Fundas personalizadas y accesorios para móvil en
 Benetússer» (`missphone/plan/fase-1b.md`, tanda 1B.7, «Qué es hoy»); reparaciones: la página de
@@ -363,12 +312,12 @@ de la fase 4 no se cuentan (regla 13). **Mantenimiento:** `missphone/plan/fase-3
 252 modelos (`catalogo-y-productos.md`); 15 mu-plugins = los que nombra `missphone/CLAUDE.md` §
 «NO TOCAR» más el de la ficha, contados allí (aquí no se listan: algunos nombres hablan de cómo
 está protegida la tienda, regla 13), sin contar el de un solo uso que se borró
-(`missphone/bitacora/2026-09-29-3.md`, U10); 14 parejas (`missphone/docs/portfolio/README.md`).
+(`missphone/bitacora/2026-09-29-3.md`, U10).
 **Recontadas el 2026-11-07** (tanda 2.11) en la carpeta del cliente: los mismos 15 mu-plugins (15
 nombres distintos en su `CLAUDE.md`; el de un solo uso solo sale en la bitácora), las ocho fichas
 de la lista de design-required, 268 → 8 y 252 modelos, y «14 de 14» en el README de las parejas. El
 39 es de la fase 1B, ya cerrada: no cambia.
-**Antes y después:** cinco de las 14 parejas de `missphone/docs/portfolio/` (la tanda 1.2 rehace
+**Antes y después:** tres de las 14 parejas de `missphone/docs/portfolio/` (la tanda 1.2 rehace
 sus «después»), con los pies escritos el 2026-11-04 mirando las capturas: 1, la `home-1440-01-hero`
 (pareja 1 del README); 2, la `home-390-01-hero-ilegible` de `antes/recortes-movil/` (pareja 12);
 3, la `home-1440-03-categorias-ilegibles` (pareja 3); 4, la `fundas-1440-testimonios-y-texto-sobre-foto`
@@ -411,29 +360,31 @@ en estudioreigar.com ↗ (`https://estudioreigar.com/casos/limpiezas-artemisa`)
 
 ### Qué se hizo
 
-- **Una web estática, sin framework ni dependencias**, en Cloudflare Pages y desplegada desde
-  GitHub en cada push: portada, una página por servicio (seis), blog y las páginas legales, más una
-  página de error propia.
-- **SEO local:** una página por servicio para que Google enseñe la que toca a quien busca
-  «limpieza de comunidades» y no la portada; datos estructurados (LocalBusiness, Service,
-  BreadcrumbList, BlogPosting); sitemap y alta en Search Console.
-- **El formulario, sin terceros en el navegador:** una Pages Function que envía con Resend y que
-  solo confirma el envío si responde el servidor, con validación y filtros contra el spam en el
-  servidor y sin captcha. Al lado, WhatsApp y una barra fija de llamar y escribir en el móvil.
-- **CSP estricta y ni una cookie:** cabeceras de seguridad (CSP, HSTS, `X-Frame-Options`) y
-  analítica sin cookies, así que tampoco banner: pedir permiso para algo que no ocurre sería
-  incorrecto además de molesto.
-- **Los dominios, ordenados:** uno principal y el resto llevando a él con su certificado, sin mover
-  el dominio ni el correo de su proveedor.
-- **Google Business Profile:** auditoría inicial, descripción reescrita, catálogo de servicios
-  completo, zonas de servicio ampliadas y publicaciones que enlazan a la web.
-- **Después:** mantenimiento mensual de la ficha, un artículo al mes en el blog, actualizaciones y
-  copias.
+- **Una web estática, a medida** Portada, una página para cada uno de los seis servicios, blog, páginas legales y una de error propia. Está hecha en Astro, se sirve desde Cloudflare Pages y cada cambio se despliega solo desde GitHub.
+- **SEO local** Una página por servicio para que Google enseñe la que toca a quien busca «limpieza de comunidades» y no la portada; datos estructurados (LocalBusiness, Service, BreadcrumbList, BlogPosting); sitemap y alta en Search Console.
+- **El formulario, sin terceros en el navegador** Una Pages Function que envía con Resend y que solo confirma el envío si responde el servidor, con validación y filtros contra el spam en el servidor y sin captcha. Al lado, WhatsApp y una barra fija de llamar y escribir en el móvil.
+- **Con sus propias fotos** Todas son de su equipo trabajando, en casas, comunidades y garajes de verdad. En la web no queda ninguna foto de archivo.
+- **Y después, al día** Mantenimiento mensual: un artículo al mes en el blog, la ficha de Google, actualizaciones y copias.
+- **Google Business Profile** Auditoría inicial, descripción reescrita, catálogo de servicios completo, zonas de servicio ampliadas y publicaciones que enlazan a la web.
+- **Los dominios, ordenados** Uno principal al que llevan las variantes, sin mover el dominio ni el correo de su proveedor.
 
 ### Medido
 
-> Lighthouse en el móvil, en la portada y en dos páginas de servicio: **rendimiento 95-96, y 100 en
-> accesibilidad, buenas prácticas y SEO**.
+> El 9 de diciembre de 2026. Las notas son de Lighthouse en el móvil, en la portada y en dos páginas de servicio.
+
+- **97-98** en rendimiento
+- **100** en accesibilidad, buenas prácticas y SEO
+- **127 KB** descarga el móvil al abrir la portada
+- **6** páginas de servicio, una para cada cosa que la gente busca
+- **0** cookies, así que tampoco hay banner
+
+### Cómo está hecha
+
+> Las páginas se sirven ya hechas y solo el formulario pasa por un servidor. Las cabeceras de seguridad son estrictas y la analítica va sin cookies, así que no hay banner: pedir permiso para algo que no ocurre sería incorrecto además de molesto.
+
+- **Páginas:** HTML estático que genera Astro, en Cloudflare Pages
+- **Seguridad:** CSP estricta y HSTS: el navegador solo carga lo de la propia web y la analítica
+- **Formulario:** Una Pages Function que valida los datos, filtra el spam y envía el correo con Resend
 
 ### De quién es cada cosa
 
@@ -442,13 +393,8 @@ en estudioreigar.com ↗ (`https://estudioreigar.com/casos/limpiezas-artemisa`)
 
 ### Con qué
 
-HTML · CSS · JavaScript · Cloudflare Pages · Pages Functions · Resend · JSON-LD · Cloudflare Web
+Astro · HTML/CSS/JS · Cloudflare Pages · Pages Functions · Resend · JSON-LD · Cloudflare Web
 Analytics · Search Console · Google Business Profile
-
-### Lo que no se enseña
-
-> Lo que costó, y los números de su ficha de Google: vistas, llamadas y búsquedas son datos de su
-> negocio. Lo que se mide aquí es la web.
 
 ↳ **Servicios:** las seis páginas de servicio del repo (`git ls-files` en `artemisa/`:
 comunidades, cristales, fin de obra, garajes, hogares, oficinas). **Reseñas y punto de partida:**
@@ -496,11 +442,12 @@ Código en GitHub ↗ (`https://github.com/FritzReigar/snugtone`)
   discos al mismo volumen: mide la sonoridad él mismo (EBU R128, por disco, a 0,04 LU de ffmpeg).
   Ecualizador de diez bandas que, apagado, no toca ni un bit. Y si los auriculares se apagan a
   media canción, pasa a otra salida y sigue desde el mismo milisegundo.
-- **Va rápido con una biblioteca grande.** Rescaneo en 0,48 s, la lista en menos de un segundo,
+- **Va rápido con una biblioteca grande.** Rescaneo en 0,48 s, la lista en torno a un segundo,
   carpetas vigiladas y un buscador que acota (`formato:flac`, `duracion:>3:30`, `año:2016`…).
 - **Arregla sin tocar tus archivos.** Comprueba FLAC y ALAC muestra a muestra con su MD5, corrige
   etiquetas en la biblioteca y no en el archivo, y trae etiquetas de MusicBrainz enseñando la
   comparación campo a campo antes de cambiar nada.
+- **Se queda encima.** Con Ctrl+M pasa a un mini-reproductor que no se tapa con otras ventanas: la portada, los controles y el corazón. Una búsqueda se guarda como lista inteligente, que se pone al día sola, y el aleatorio puede ir por discos enteros.
 - **Se configura.** Tema, densidad, columnas, salida de audio y todos los atajos desde dentro, con
   efecto al momento; debajo, tres archivos TOML legibles. En español y en inglés.
 
@@ -526,8 +473,8 @@ Código en GitHub ↗ (`https://github.com/FritzReigar/snugtone`)
 ### Descargar
 
 > El instalador para Windows está en GitHub. No está firmado: Windows avisará con «Windows protegió
-> su PC»; se pulsa «Más información» y «Ejecutar de todas formas». El código está pensado también
-> para Linux, que va después; macOS y móvil, más adelante. Licencia MIT.
+> su PC»; se pulsa «Más información» y «Ejecutar de todas formas». Después van macOS y Linux.
+> Licencia MIT.
 
 **Nota de las capturas:**
 > Todo lo que sale en las capturas es libre: la música, CC0 y de dominio público; las portadas, CC0
@@ -622,7 +569,7 @@ línea en inglés: el inglés tendrá su 404 en `/en/` (decisión 2).
 |---|---|---|---|---|
 | Portada | Fritz Reigar · Desarrollador web freelance en Valencia | Soy Fritz Reigar, desarrollador web freelance en Valencia. Hago webs para negocios con Estudio Reigar y, en mis ratos, apps propias como Snugtone. | Fritz Reigar | Desarrollador web freelance en Valencia: webs para negocios con Estudio Reigar y apps propias en abierto. |
 | Missphone | Missphone · Trabajo · Fritz Reigar | Una tienda WooCommerce heredada: recuperar el control, regalos que se diseñan en la web, 39 páginas al nivel de la portada, la entrega y el lanzamiento. | Missphone: una tienda heredada, puesta al día | Del rescate al lanzamiento de una tienda online de Benetússer, por fases y con su antes y después. |
-| Limpiezas Artemisa | Limpiezas Artemisa · Trabajo · Fritz Reigar | Web estática a medida para una empresa de limpieza de Valencia: SEO local, sin cookies, CSP estricta y Lighthouse móvil de 95-96 en rendimiento y 100 en lo demás. | Limpiezas Artemisa: web nueva y ficha de Google | Una página por servicio, sin una cookie y con la nota de Lighthouse medida. |
+| Limpiezas Artemisa | Limpiezas Artemisa · Trabajo · Fritz Reigar | Web estática a medida para una empresa de limpieza de Valencia: SEO local, sin cookies, CSP estricta y Lighthouse móvil de 97-98 en rendimiento y 100 en lo demás. | Limpiezas Artemisa: web nueva y ficha de Google | Una página por servicio, sin una cookie y con la nota de Lighthouse medida. |
 | Snugtone | Snugtone · Proyecto · Fritz Reigar | Reproductor de música de escritorio en Rust y Tauri, gratis y de código abierto: sin cortes, mismo volumen en todos los discos y rescaneo en 0,48 s. | Snugtone, un reproductor de música en Rust | Para tu propia biblioteca: rápido, sin tocar tus archivos y con licencia MIT. |
 | Snugport | Snugport · Proyecto · Fritz Reigar | Centro de operaciones para freelancers: PWA en JavaScript vanilla en producción y panel en migración a React y TypeScript, con más de 1.200 pruebas. | Snugport, el centro de operaciones del freelancer | Horas, proyectos, clientes y finanzas en un panel: gratis, con plan de pago. |
 | 404 | Página no encontrada · Fritz Reigar | — (con `noindex`) | — | — |

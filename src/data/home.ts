@@ -1,7 +1,6 @@
 // El texto de la portada (plan/contenido.md § 1 y § 6), en datos (decisión F1 de plan/fase-2.md):
 // la página lo pinta y no escribe nada. Las tarjetas de Missphone, Artemisa, Snugtone y Snugport
-// no están aquí: salen de la colección `cases` (src/content.config.ts). Galaxian sí, porque no
-// tiene ficha. Las capturas se nombran por su clave de src/data/shots.ts. El inglés es el de
+// no están aquí: salen de la colección `cases` (src/content.config.ts). Las capturas se nombran por su clave de src/data/shots.ts. El inglés es el de
 // plan/contenido-en.md, tal cual.
 import { EMAIL, type Lang, profiles } from './ui';
 import type { Rich } from './rich';
@@ -21,10 +20,11 @@ export interface HomeText {
   hero: {
     name: string;
     avatarAlt: string;
-    lede: string;
+    lede: Rich;
     status: string;
-    studio: Link;
-    // El enlace a Contacto, en esta misma página (ui.ts, sectionIds.contact).
+    // El botón principal, a Trabajo, y el enlace a Contacto: los dos en esta misma página
+    // (ui.ts, sectionIds).
+    work: string;
     contact: string;
   };
   studio: {
@@ -44,8 +44,6 @@ export interface HomeText {
   projects: {
     title: string;
     cardLink: string;
-    // Galaxian (ProjectMini): pequeño, sin ficha y con el enlace a su repositorio.
-    mini: { title: string; label: string; text: string; link: Link; shot: ShotKey };
     more: Link;
   };
   how: {
@@ -55,7 +53,7 @@ export interface HomeText {
   career: {
     title: string;
     headers: { dates: string; role: string; place: string };
-    rows: readonly { dates: string; role: string; place: string }[];
+    rows: readonly { dates: string; role: string; text: string; place: string }[];
     education: { title: string; items: readonly string[] };
     languages: { title: string; text: string };
     cv: string;
@@ -65,7 +63,6 @@ export interface HomeText {
     lede: Rich;
     // Delante del correo enlazado.
     direct: string;
-    cv: string;
   };
 }
 
@@ -73,7 +70,7 @@ const es: HomeText = {
   meta: {
     title: 'Fritz Reigar · Desarrollador web freelance en Valencia',
     description:
-      'Soy Fritz Reigar, desarrollador web freelance en Valencia. Hago webs para negocios con Estudio Reigar y, en mis ratos, apps propias como Snugport.',
+      'Soy Fritz Reigar, desarrollador web freelance en Valencia. Hago webs para negocios con Estudio Reigar y apps propias como Snugport.',
   },
   // plan/contenido.md § 6.3. Los @id cruzados son los del estudio.
   jsonLd: {
@@ -150,14 +147,18 @@ const es: HomeText = {
     name: 'Fritz Reigar',
     avatarAlt:
       'Dibujo de Fritz Reigar: retrato de línea, con barba y camiseta azul, sobre fondo celeste.',
-    lede: 'Desarrollador web freelance en Valencia. Me encanta la tecnología y vivo de ella: hago webs para negocios con Estudio Reigar y, en mis ratos, apps propias como Snugport.',
+    lede: [
+      'Soy desarrollador web freelance en Valencia. Hago webs y tiendas online para negocios con ',
+      { link: 'Estudio Reigar', href: 'https://estudioreigar.com/' },
+      ', y apps propias como Snugport y Snugtone.',
+    ],
     status: 'Acepto proyectos',
-    studio: { text: 'Estudio Reigar ↗', href: 'https://estudioreigar.com/' },
+    work: 'Ver mi trabajo',
     contact: 'Escríbeme',
   },
   studio: {
     title: 'Estudio Reigar',
-    text: "Estudio Reigar es mi taller: webs, tiendas online y fichas de Google para negocios pequeños. Detrás no hay un equipo: quien te contesta y quien escribe la web soy yo. Las webs las escribo a mano, sin plantillas y a la medida de cada negocio, y las entrego con su nota de velocidad medida y todo a nombre del cliente. En persona en Valencia y l'Horta; al resto de España, a distancia.",
+    text: "Es mi taller: webs, tiendas online y fichas de Google para negocios pequeños. Detrás no hay un equipo: quien te contesta y quien hace la web soy yo. Te la entrego a la medida de tu negocio, con su velocidad medida y todo a tu nombre. En persona en Valencia y l'Horta; al resto de España, a distancia.",
     link: { text: 'Ver estudioreigar.com ↗', href: 'https://estudioreigar.com/' },
     shots: { desktop: 'estudio-reigar-desktop', mobile: 'estudio-reigar-mobile' },
   },
@@ -165,94 +166,74 @@ const es: HomeText = {
     title: 'Trabajo',
     cardLink: 'Ver el caso →',
   },
+  // Ninguna repite lo que ya enseñan las tarjetas de la portada.
   bands: [
     [
       'missphone-after-categories',
-      'snugport-desktop',
-      'limpiezas-artemisa-desktop',
+      'snugport-deadlines',
+      'limpiezas-artemisa-gallery',
       'snugtone-musicbrainz',
-      'missphone-after-cases-page',
-      'estudio-reigar-desktop',
+      'missphone-design-your-own',
+      'limpiezas-artemisa-services',
     ],
     [
-      'snugtone-library',
-      'missphone-after-home-lower',
-      'galaxian',
-      'snugtone-equalizer',
-      'missphone-after-home-desktop',
       'snugtone-search',
+      'missphone-after-cases-page',
+      'snugport-tools',
+      'limpiezas-artemisa-blog',
+      'snugtone-equalizer',
+      'missphone-iphone-repair',
     ],
   ],
   projects: {
     title: 'Proyectos',
     cardLink: 'Ver el proyecto →',
-    mini: {
-      title: 'CPP-Galaxian-Engine',
-      label: 'C++ · 2023',
-      text: 'Un arcade en C++ sin motor comercial: game loop propio, entidades en arrays estáticos, una máquina de estados para la IA enemiga y colisiones AABB escritas a mano.',
-      link: {
-        text: 'Ver el repositorio ↗',
-        href: 'https://github.com/FritzReigar/CPP-Galaxian-Engine',
-      },
-      shot: 'galaxian',
-    },
     more: { text: 'Todo el código público, en GitHub ↗', href: profiles.github },
   },
   how: {
     title: 'Cómo trabajo',
     items: [
       {
-        title: 'A mano y sin plantillas.',
-        text: 'HTML, CSS y TypeScript escritos para cada caso, y Astro cuando la web tiene varias páginas. Poco JavaScript y nada que no se use.',
+        title: 'A tu medida.',
+        text: 'Cada web nueva la hago para ese negocio, sin plantillas. Y si ya tienes una, la arreglo antes que tirarla: así fue con Missphone.',
       },
       {
-        title: 'Pruebas y CI que frenan el despliegue.',
-        text: [
-          'En la web del estudio, Playwright, axe y Lighthouse pasan antes de publicar; en Snugport, Vitest, Playwright y mutantes; en Snugtone, 712 pruebas y ',
-          { code: 'cargo clippy' },
-          ' sin un aviso.',
-        ],
+        title: 'Probado antes de publicar.',
+        text: 'Mis apps y la web del estudio pasan pruebas automáticas con cada cambio. Si una falla, no se publica hasta arreglarlo.',
       },
       {
-        title: 'Lighthouse medido, no prometido.',
-        text: 'Cada entrega sale con su nota en el móvil, medida y enseñada.',
+        title: 'Rápido, y medido.',
+        text: 'Mido las webs en el móvil con Lighthouse, la herramienta de Google. La de Limpiezas Artemisa saca un 97 sobre 100 en velocidad.',
       },
       {
-        title: 'Con IA, y con red.',
-        text: 'Desarrollo asistido por IA (Claude Code), con la regla de ver cada prueba nueva en rojo antes de creerse el verde.',
+        title: 'Con IA, pero reviso yo.',
+        text: 'Programo con ayuda de la IA (Claude Code). Lo que sale lo reviso y lo pruebo yo antes de darlo por bueno.',
       },
     ],
   },
   career: {
     title: 'Trayectoria',
     headers: { dates: 'Fechas', role: 'Puesto', place: 'Dónde' },
-    // docs/cv/cv-es.html § «Experiencia profesional», en su orden: web y CV no se contradicen. Sin
-    // las clases particulares, que el CV sí lleva (Fritz, 2026-11-06).
+    // Los puestos de desarrollo y de IA que siguen vivos, con las fechas y las organizaciones de
+    // docs/cv/cv-es.html; los anteriores quedan en el CV.
     rows: [
       {
         dates: 'Abr 2026 — hoy',
         role: 'Desarrollador web freelance',
+        text: 'Webs y tiendas online para negocios, de principio a fin: diseño, desarrollo, publicación y mantenimiento.',
         place: 'Estudio Reigar · Autónomo, Valencia',
       },
       {
         dates: 'Ene 2026 — hoy',
-        role: 'AI Red-Teaming & Prompt Engineer',
+        role: 'Evaluación de modelos de IA',
+        text: 'Preparo casos para hacer fallar a los modelos de lenguaje y los criterios con los que se puntúan sus respuestas.',
         place: 'DataAnnotation Tech · Autónomo, remoto',
       },
       {
         dates: 'Jul 2025 — hoy',
-        role: 'AI QA Analyst / Project Tester',
+        role: 'Control de calidad de IA',
+        text: 'Reviso lo que responden los modelos, con más de 1.000 respuestas evaluadas, y pruebo videojuegos en varias plataformas.',
         place: 'Lionbridge Technologies · Autónomo, remoto',
-      },
-      {
-        dates: 'Dic 2024 — Oct 2025',
-        role: 'Energy Consultant & Account Manager',
-        place: 'Selectra Sur SL · Valencia',
-      },
-      {
-        dates: '2019',
-        role: 'Asistente técnico informático · Prácticas',
-        place: 'Ayuntamiento de Valencia — Policía Local',
       },
     ],
     education: {
@@ -266,7 +247,7 @@ const es: HomeText = {
       title: 'Idiomas',
       text: 'Español (nativo) · Valenciano (C1) · Inglés (C1) · Alemán (A2)',
     },
-    cv: 'CV en PDF ↓',
+    cv: 'CV completo, en PDF ↓',
   },
   contact: {
     title: 'Contacto',
@@ -276,7 +257,6 @@ const es: HomeText = {
       ' tienes cómo trabajo y qué cuesta.',
     ],
     direct: 'O directamente a ',
-    cv: 'CV en PDF ↓',
   },
 };
 
@@ -285,7 +265,7 @@ const en: HomeText = {
   meta: {
     title: 'Fritz Reigar · Freelance web developer in Valencia, Spain',
     description:
-      "I'm Fritz Reigar, a freelance web developer in Valencia, Spain. I build websites for businesses with Estudio Reigar and, in my spare time, my own apps, like Snugport.",
+      "I'm Fritz Reigar, a freelance web developer in Valencia, Spain. I build websites for businesses with Estudio Reigar, and my own apps, like Snugport.",
   },
   // plan/contenido-en.md § 6.3: cambian la página y los textos; los @id de la persona y del
   // estudio son los mismos en los dos idiomas.
@@ -363,14 +343,18 @@ const en: HomeText = {
     name: 'Fritz Reigar',
     avatarAlt:
       'Line drawing of Fritz Reigar, with a beard and a blue T-shirt, on a light blue background.',
-    lede: 'Freelance web developer in Valencia, Spain. I love technology and make a living from it: I build websites for businesses with Estudio Reigar and, in my spare time, my own apps, like Snugport.',
+    lede: [
+      "I'm a freelance web developer in Valencia, Spain. I build websites and online stores for businesses with ",
+      { link: 'Estudio Reigar', href: 'https://estudioreigar.com/en/' },
+      ', and my own apps, like Snugport and Snugtone.',
+    ],
     status: 'Taking on projects',
-    studio: { text: 'Estudio Reigar ↗', href: 'https://estudioreigar.com/en/' },
+    work: 'See my work',
     contact: 'Get in touch',
   },
   studio: {
     title: 'Estudio Reigar',
-    text: "Estudio Reigar is my workshop: websites, online stores and Google Business Profiles for small businesses. There's no team behind it: I answer the messages and I write the websites, by hand, with no templates and tailored to each business. I deliver them with their speed score measured and everything in the client's name. In person in Valencia and the towns around it (l'Horta); anywhere else in Spain, remotely.",
+    text: "It's my workshop: websites, online stores and Google Business Profiles for small businesses. There's no team behind it: I answer your messages and I build your website. You get it tailored to your business, with its speed measured and everything in your name. In person in Valencia and the towns around it (l'Horta); anywhere else in Spain, remotely.",
     link: { text: 'Visit estudioreigar.com ↗', href: 'https://estudioreigar.com/en/' },
     shots: es.studio.shots,
   },
@@ -382,72 +366,51 @@ const en: HomeText = {
   projects: {
     title: 'Projects',
     cardLink: 'See the project →',
-    mini: {
-      title: 'CPP-Galaxian-Engine',
-      label: 'C++ · 2023',
-      text: 'An arcade game in C++ with no commercial engine: its own game loop, entities in static arrays, a state machine for the enemy AI and hand-written AABB collisions.',
-      link: {
-        text: 'See the repository ↗',
-        href: 'https://github.com/FritzReigar/CPP-Galaxian-Engine',
-      },
-      shot: 'galaxian',
-    },
     more: { text: 'All my public code, on GitHub ↗', href: profiles.github },
   },
   how: {
     title: 'How I work',
     items: [
       {
-        title: 'By hand, with no templates.',
-        text: 'HTML, CSS and TypeScript written for each project, and Astro when the website has several pages. Minimal JavaScript, and nothing that goes unused.',
+        title: 'Made to measure.',
+        text: 'I build every new website for that one business, with no templates. And if you already have one, I fix it rather than throw it away: that was the case with Missphone.',
       },
       {
-        title: 'Tests and CI that gate every deploy.',
-        text: [
-          'On the Estudio Reigar website, Playwright, axe and Lighthouse have to pass before anything goes live; in Snugport, Vitest, Playwright and mutation testing; in Snugtone, 712 tests and ',
-          { code: 'cargo clippy' },
-          ' without a single warning.',
-        ],
+        title: 'Tested before it goes live.',
+        text: 'My apps and the Estudio Reigar website go through automated tests with every change. If one fails, nothing ships until it is fixed.',
       },
       {
-        title: 'Lighthouse measured, not promised.',
-        text: 'Every project I deliver comes with its mobile score, measured and shared.',
+        title: 'Fast, and measured.',
+        text: "I measure websites on mobile with Lighthouse, Google's own tool. Limpiezas Artemisa's scores 97 out of 100 for speed.",
       },
       {
-        title: 'With AI, and with a safety net.',
-        text: 'AI-assisted development (Claude Code), with one rule: watch every new test fail before trusting a pass.',
+        title: 'With AI, but I check it.',
+        text: 'I code with help from AI (Claude Code). I review and test whatever comes out before calling it done.',
       },
     ],
   },
   career: {
     title: 'Career',
     headers: { dates: 'Dates', role: 'Role', place: 'Where' },
-    // Puestos, fechas y organizaciones de docs/cv/cv-en.html, como en español.
+    // Como en español, con los puestos de docs/cv/cv-en.html.
     rows: [
       {
         dates: 'Apr 2026 — Present',
         role: 'Freelance web developer',
+        text: 'Websites and online stores for businesses, start to finish: design, development, launch and maintenance.',
         place: 'Estudio Reigar · Self-employed, Valencia',
       },
       {
         dates: 'Jan 2026 — Present',
         role: 'AI Red-Teaming & Prompt Engineer',
+        text: 'I write test cases that try to make language models fail, and the criteria used to score their answers.',
         place: 'DataAnnotation Tech · Self-employed, remote',
       },
       {
         dates: 'Jul 2025 — Present',
         role: 'AI QA Analyst / Project Tester',
+        text: 'I check what the models answer, with over 1,000 answers evaluated, and test video games on several platforms.',
         place: 'Lionbridge Technologies · Self-employed, remote',
-      },
-      {
-        dates: 'Dec 2024 — Oct 2025',
-        role: 'Energy Consultant & Account Manager',
-        place: 'Selectra Sur SL · Valencia',
-      },
-      {
-        dates: '2019',
-        role: 'IT Support Technician · Internship',
-        place: 'Valencia City Council — Local Police',
       },
     ],
     education: {
@@ -461,7 +424,7 @@ const en: HomeText = {
       title: 'Languages',
       text: 'Spanish (native) · Valencian (C1) · English (C1) · German (A2)',
     },
-    cv: 'CV (PDF) ↓',
+    cv: 'Full CV (PDF) ↓',
   },
   contact: {
     title: 'Contact',
@@ -471,7 +434,6 @@ const en: HomeText = {
       ' explains how I work and what it costs.',
     ],
     direct: 'Or email me directly at ',
-    cv: 'CV (PDF) ↓',
   },
 };
 

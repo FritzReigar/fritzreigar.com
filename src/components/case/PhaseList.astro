@@ -1,7 +1,7 @@
 ---
 // Las fases de una ficha (plan/spec-visual.md § 2.2, «Fichas»): un <ol> en 3 columnas, cada fase
 // con el filete fuerte de 2 px arriba, su número cobalto a --text-step (el contador del <ol>), el
-// título y el texto en gris. 2 columnas por debajo de 60rem y 1 a 35rem o menos; «Hoy sigue en
+// título y el texto. 2 columnas por debajo de 60rem y 1 a 35rem o menos; «Hoy sigue en
 // mantenimiento.» debajo, en negrita.
 interface Props {
   items: readonly { title: string; text: string }[];
@@ -55,8 +55,7 @@ const { items, today } = Astro.props;
   }
 
   li p {
-    color: var(--color-text-muted);
-    font-size: var(--text-s);
+    margin: 0;
   }
 
   .phase-list__today {

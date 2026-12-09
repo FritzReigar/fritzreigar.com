@@ -57,7 +57,8 @@ for (const sitePage of sitePages) {
     }
     const og = routes.find((route) => route.key === sitePage.key)?.og?.[sitePage.lang];
     const path = `/og/${sitePage.lang}/${sitePage.key}.png`;
-    await expect(image).toHaveAttribute('content', `https://fritzreigar.com${path}`);
+    const version = og?.version ? `?v=${og.version}` : '';
+    await expect(image).toHaveAttribute('content', `https://fritzreigar.com${path}${version}`);
     await expect(page.locator('meta[property="og:image:width"]')).toHaveAttribute(
       'content',
       String(OG_IMAGE.width),

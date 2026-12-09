@@ -34,6 +34,8 @@ export interface UiText {
   caseSection: Record<'work' | 'projects', string>;
   // El pie de cada captura de una pareja (BeforeAfter).
   beforeAfter: { before: string; after: string };
+  // Las capturas que se amplían (Shot con `zoom`, Lightbox).
+  zoom: { open: string; dialog: string; close: string };
   // El 404 (NotFoundPage): el title, el título, la entradilla y los tres botones.
   notFound: {
     pageTitle: string;
@@ -83,6 +85,7 @@ export const ui: Record<Lang, UiText> = {
     cvHref: '/assets/cv/fritz-reigar-cv.pdf',
     caseSection: { work: 'Trabajo', projects: 'Proyecto' },
     beforeAfter: { before: 'Antes', after: 'Después' },
+    zoom: { open: 'Ampliar', dialog: 'Captura ampliada', close: 'Cerrar' },
     notFound: {
       pageTitle: 'Página no encontrada · Fritz Reigar',
       title: 'Esta página no existe',
@@ -119,6 +122,7 @@ export const ui: Record<Lang, UiText> = {
     cvHref: '/assets/cv/fritz-reigar-cv-en.pdf',
     caseSection: { work: 'Work', projects: 'Project' },
     beforeAfter: { before: 'Before', after: 'After' },
+    zoom: { open: 'Enlarge', dialog: 'Enlarged screenshot', close: 'Close' },
     notFound: {
       pageTitle: 'Page not found · Fritz Reigar',
       title: "This page doesn't exist",

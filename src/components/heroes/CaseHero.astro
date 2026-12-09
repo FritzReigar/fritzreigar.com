@@ -29,7 +29,7 @@ const { section, sectionHref, kicker, title, lede, primary, secondary } = Astro.
 <header class="case-hero">
   <div class="wrap">
     <Label class="case-hero__kicker"><a href={sectionHref}>{section}</a> · {kicker}</Label>
-    <h1><span class="first">{title}</span></h1>
+    <h1 class:list={{ 'case-hero__title--long': title.includes(' ') }}><span class="first">{title}</span></h1>
     <div class="case-hero__copy">
       <p class="lede">{lede}</p>
       <div class="case-hero__links">
@@ -71,8 +71,11 @@ const { section, sectionHref, kicker, title, lede, primary, secondary } = Astro.
     text-transform: uppercase;
   }
 
-  /* Una palabra más ancha que la caja (MISSPHONE a 1440) sangra hacia el margen derecho, sin
-     partirse ni salir de la ventana: es el cartel del lienzo. */
+  /* Dos palabras, dos líneas (Limpiezas Artemisa): también cuenta el alto de la ventana. */
+  .case-hero__title--long {
+    font-size: max(4rem, min(var(--text-case), var(--text-two-lines)));
+  }
+
   h1 span {
     display: inline-block;
   }
