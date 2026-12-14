@@ -9,7 +9,7 @@ Cómo se lee: lo que va a la web está en los bloques de texto; cada línea **�
 `~/Projects/propios/estudio-reigar/web/src/pages/`, `missphone/` = `~/Projects/clientes/missphone/`,
 `artemisa/` = `~/Projects/clientes/limpiezas-artemisa/`, `snugtone/` = `~/Projects/propios/snugtone/`,
 `snugport-app/` = `~/Projects/propios/snugport/snugport-app/`, `x/` =
-`~/Projects/propios/freelancer-profile/`.
+`~/Projects/propios/fritz-reigar/`.
 
 Reglas que se han aplicado (además de las del `CLAUDE.md` y la regla 13 de `plan/README.md`): de
 Missphone, nada de que la hizo Fritz desde cero ni de que se facturó como Estudio Reigar, ni ventas,

@@ -18,7 +18,7 @@ Comprobación (la de la tanda, desde la raíz):
 
 | Archivo | Tamaño | Origen | Fecha | `alt` |
 |---|---|---|---|---|
-| `avatar/avatar-nariz-85.png` | 400×400 | copia de `freelancer-profile/contenido/marca/avatar-nariz-85.png`, el de X | 2026-11-01 | Dibujo de Fritz Reigar: retrato de línea, con barba y camiseta azul, sobre fondo celeste. |
+| `avatar/avatar-nariz-85.png` | 400×400 | copia de `fritz-reigar/contenido/marca/avatar-nariz-85.png`, el de X | 2026-11-01 | Dibujo de Fritz Reigar: retrato de línea, con barba y camiseta azul, sobre fondo celeste. |
 
 **Tope: 400 px** (hasta 200 px CSS a densidad 2). `generar-avatares-propuesta.py` no puede sacarlo
 más grande: no dibuja, recolorea y retoca `avatar-400.png` con coordenadas medidas sobre esos 400

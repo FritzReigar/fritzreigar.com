@@ -28,7 +28,7 @@ cada afirmación con su fuente, y el `CLAUDE.md` describe el posicionamiento nue
 - Cómo se vende el estudio: `~/Projects/propios/estudio-reigar/web/src/pages/sobre-mi.astro`,
   `como-trabajo.astro` e `index.astro` («una sola persona al otro lado: yo», «las webs las escribo a
   mano»).
-- Lo que dice X y no se puede contradecir: `~/Projects/propios/freelancer-profile/contenido/perfil.md`
+- Lo que dice X y no se puede contradecir: `~/Projects/propios/fritz-reigar/contenido/perfil.md`
   («Giro del 2026-11-01» y «Comprobado en el perfil»), `docs/posicionamiento.md` y
   `contenido/cuentas-a-seguir.md` (el porqué de Snugtone en palabras de Fritz y «sin plantillas,
   cada cliente su web a medida»).
@@ -148,7 +148,7 @@ llegue); su titular, si tiene uno; y tiempo para dar el OK a las fichas de los d
   conexión a su servidor (VPN, pausas, parar si una petición vuelve vacía).
 - `~/Projects/propios/estudio-reigar/CLAUDE.md`, el punto «Casos» (los tamaños de las capturas) y
   «Capturas a 390».
-- `~/Projects/propios/freelancer-profile/contenido/perfil.md`, § «La nariz».
+- `~/Projects/propios/fritz-reigar/contenido/perfil.md`, § «La nariz».
 
 **Archivos**: crea `docs/capturas/` (gitignored, no se sube) y `plan/capturas.md` (sí se sube: solo
 nombres, tamaños, URL públicas, fechas y `alt`).
@@ -164,7 +164,7 @@ nombres, tamaños, URL públicas, fechas y `alt`).
 | Snugtone | `snugtone/assets/captura*.png` (4, de 1280×860) | se copian; nada que hacer |
 | Snugport | snugport.app | escritorio 1440×900 y móvil 390×844 a densidad 2 de la portada de hoy (la de `assets/img/proyectos/snugport.webp` es de agosto) |
 | Galaxian | `assets/img/proyectos/cpp-galaxian-engine.webp` | se copia |
-| Avatar | `freelancer-profile/contenido/marca/avatar-nariz-85.png` (400×400) | se copia; y se mira si `generar-avatares-propuesta.py` lo saca a 800 px o más. Si no puede, se apunta el tope (400 px: hasta 200 px CSS a densidad 2) |
+| Avatar | `fritz-reigar/contenido/marca/avatar-nariz-85.png` (400×400) | se copia; y se mira si `generar-avatares-propuesta.py` lo saca a 800 px o más. Si no puede, se apunta el tope (400 px: hasta 200 px CSS a densidad 2) |
 
 **Reutilizar**: los tres scripts de captura citados; `missphone/herramientas/verificar-portfolio.py`
 como modelo de la comprobación de lienzos.
