@@ -45,7 +45,7 @@ siempre (`linkedin.com/in/fritz-reif-garcia`). Sin selector de tema: decisión 9
 fondo celeste.»
 
 **Quién es:**
-> Soy desarrollador web freelance en Valencia. Hago webs y tiendas online para negocios con [Estudio
+> Soy desarrollador freelance en Valencia. Hago webs y tiendas online para negocios con [Estudio
 > Reigar](https://estudioreigar.com/), y apps propias como Snugport y Snugtone.
 
 **Estado:** Acepto proyectos
@@ -137,7 +137,7 @@ Lighthouse y Claude Code. La nota de Artemisa, de `plan/capturas.md` § «Lighth
 
 | Fechas | Puesto | Qué hace | Dónde |
 |---|---|---|---|
-| Abr 2026 — hoy | Desarrollador web freelance | Webs y tiendas online para negocios, de principio a fin: diseño, desarrollo, publicación y mantenimiento. | Estudio Reigar · Autónomo, Valencia |
+| Abr 2026 — hoy | Desarrollador freelance | Webs y tiendas online para negocios, de principio a fin: diseño, desarrollo, publicación y mantenimiento. | Estudio Reigar · Autónomo, Valencia |
 | Ene 2026 — hoy | Evaluación de modelos de IA | Preparo casos para hacer fallar a los modelos de lenguaje y los criterios con los que se puntúan sus respuestas. | DataAnnotation Tech · Autónomo, remoto |
 | Jul 2025 — hoy | Control de calidad de IA | Reviso lo que responden los modelos, con más de 1.000 respuestas evaluadas, y pruebo videojuegos en varias plataformas. | Lionbridge Technologies · Autónomo, remoto |
 
@@ -567,7 +567,7 @@ línea en inglés: el inglés tendrá su 404 en `/en/` (decisión 2).
 
 | Página | `title` | `description` | OG: título | OG: línea |
 |---|---|---|---|---|
-| Portada | Fritz Reigar · Desarrollador web freelance en Valencia | Soy Fritz Reigar, desarrollador web freelance en Valencia. Hago webs para negocios con Estudio Reigar y, en mis ratos, apps propias como Snugtone. | Fritz Reigar | Desarrollador web freelance en Valencia: webs para negocios con Estudio Reigar y apps propias en abierto. |
+| Portada | Fritz Reigar · Desarrollador freelance en Valencia: webs y apps | Soy Fritz Reigar, desarrollador freelance en Valencia. Hago webs para negocios con Estudio Reigar y, en mis ratos, apps propias como Snugtone. | Fritz Reigar | Desarrollador freelance en Valencia: webs para negocios con Estudio Reigar y apps propias en abierto. |
 | Missphone | Missphone · Trabajo · Fritz Reigar | Una tienda WooCommerce heredada: recuperar el control, regalos que se diseñan en la web, 39 páginas al nivel de la portada, la entrega y el lanzamiento. | Missphone: una tienda heredada, puesta al día | Del rescate al lanzamiento de una tienda online de Benetússer, por fases y con su antes y después. |
 | Limpiezas Artemisa | Limpiezas Artemisa · Trabajo · Fritz Reigar | Web estática a medida para una empresa de limpieza de Valencia: SEO local, sin cookies, CSP estricta y Lighthouse móvil de 97-98 en rendimiento y 100 en lo demás. | Limpiezas Artemisa: web nueva y ficha de Google | Una página por servicio, sin una cookie y con la nota de Lighthouse medida. |
 | Snugtone | Snugtone · Proyecto · Fritz Reigar | Reproductor de música de escritorio en Rust y Tauri, gratis y de código abierto: sin cortes, mismo volumen en todos los discos y rescaneo en 0,48 s. | Snugtone, un reproductor de música en Rust | Para tu propia biblioteca: rápido, sin tocar tus archivos y con licencia MIT. |
@@ -587,7 +587,7 @@ línea en inglés: el inglés tendrá su 404 en `/en/` (decisión 2).
       "@type": "ProfilePage",
       "@id": "https://fritzreigar.com/#page",
       "url": "https://fritzreigar.com/",
-      "name": "Fritz Reigar · Desarrollador web freelance en Valencia",
+      "name": "Fritz Reigar · Desarrollador freelance en Valencia: webs y apps",
       "inLanguage": "es-ES",
       "mainEntity": { "@id": "https://fritzreigar.com/#fritz" }
     },
@@ -597,8 +597,8 @@ línea en inglés: el inglés tendrá su 404 en `/en/` (decisión 2).
       "name": "Fritz Reigar",
       "url": "https://fritzreigar.com/",
       "image": "https://fritzreigar.com/assets/img/fritz-reigar-avatar.png",
-      "jobTitle": "Desarrollador web",
-      "description": "Desarrollador web freelance en Valencia. Hace webs para negocios con Estudio Reigar y apps propias como Snugtone.",
+      "jobTitle": "Desarrollador freelance",
+      "description": "Desarrollador freelance en Valencia. Hace webs para negocios con Estudio Reigar y apps propias como Snugtone.",
       "email": "mailto:contact@fritzreigar.com",
       "address": { "@type": "PostalAddress", "addressLocality": "Valencia", "addressCountry": "ES" },
       "worksFor": { "@id": "https://estudioreigar.com/#estudio" },
@@ -636,7 +636,7 @@ línea en inglés: el inglés tendrá su 404 en `/en/` (decisión 2).
 ```
 
 ↳ Los `@id` cruzados son los del estudio: su `ProfessionalService` es `#estudio` con `founder`
-`https://fritzreigar.com/#fritz`, y su `Person` lleva `jobTitle` «Desarrollador web» y `worksFor`
+`https://fritzreigar.com/#fritz`, y su `Person` lleva `jobTitle` «Desarrollador freelance» y `worksFor`
 `#estudio` (`estudio/index.astro` y `estudio/sobre-mi.astro`). Aquí solo se declara el nodo del
 estudio por referencia, con lo mínimo para que se resuelva. `worksFor` deja de nombrar a Lionbridge
 y DataAnnotation: la persona va por el estudio (decisión 6); los dos siguen en Trayectoria. La ruta
@@ -698,7 +698,7 @@ Resuelto con Fritz en el chat del 2026-11-04:
    después, y que se note el estado en que la heredó, dicho con palabras profesionales. Por eso
    está «Cómo me la encontré» y el antes/después va con todo el ancho, ahora con cinco parejas.
 2. **Lo mejor de Missphone**: las ideas son suyas, redactadas en §2.
-3. **Titular**: se queda «Desarrollador web freelance en Valencia».
+3. **Titular**: se queda «Desarrollador web freelance en Valencia». Desde el 2026-12-17, «Desarrollador freelance en Valencia» (Fritz).
 4. **«Abr 2026» en la Trayectoria**: se queda.
 5. **El porqué de Snugtone**: vale «que leyera lo que usa todo el mundo».
 6. **Temas de Snugport**: sin cifra (ver §5).

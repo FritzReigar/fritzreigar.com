@@ -48,7 +48,7 @@ etiquetas medidas en spec § 5 (668 px, holgura a 56rem): no se vuelve a medir. 
 background.»
 
 **Quién es:**
-> I'm a freelance web developer in Valencia, Spain. I build websites and online stores for businesses
+> I'm a freelance developer in Valencia, Spain. I build websites and online stores for businesses
 > with [Estudio Reigar](https://estudioreigar.com/en/), and my own apps, like Snugport and Snugtone.
 
 **Estado:** Taking on projects
@@ -130,7 +130,7 @@ el nombre de `docs/cv/cv-en.html`; «panel», el de la landing inglesa de Snugpo
 
 | Dates | Role | What it is | Where |
 |---|---|---|---|
-| Apr 2026 — Present | Freelance web developer | Websites and online stores for businesses, start to finish: design, development, launch and maintenance. | Estudio Reigar · Self-employed, Valencia |
+| Apr 2026 — Present | Freelance developer | Websites and online stores for businesses, start to finish: design, development, launch and maintenance. | Estudio Reigar · Self-employed, Valencia |
 | Jan 2026 — Present | AI Red-Teaming & Prompt Engineer | I write test cases that try to make language models fail, and the criteria used to score their answers. | DataAnnotation Tech · Self-employed, remote |
 | Jul 2025 — Present | AI QA Analyst / Project Tester | I check what the models answer, with over 1,000 answers evaluated, and test video games on several platforms. | Lionbridge Technologies · Self-employed, remote |
 
@@ -490,7 +490,7 @@ texto de reserva de hoy en `src/pages/en/404.astro`.
 
 | Página | `title` | `description` | OG: título | OG: línea |
 |---|---|---|---|---|
-| Portada | Fritz Reigar · Freelance web developer in Valencia, Spain | I'm Fritz Reigar, a freelance web developer in Valencia, Spain. I build websites for businesses with Estudio Reigar and, in my spare time, my own apps, like Snugtone. | Fritz Reigar | Freelance web developer in Valencia, Spain: websites for businesses with Estudio Reigar and my own apps, shared publicly. |
+| Portada | Fritz Reigar · Freelance developer in Valencia, Spain: web & apps | I'm Fritz Reigar, a freelance developer in Valencia, Spain. I build websites for businesses with Estudio Reigar and, in my spare time, my own apps, like Snugtone. | Fritz Reigar | Freelance developer in Valencia, Spain: websites for businesses with Estudio Reigar and my own apps, shared publicly. |
 | Missphone | Missphone · Work · Fritz Reigar | An inherited WooCommerce store: taking back control, gifts customers design on the site, 39 pages brought up to the home page's standard, the handover and the launch. | Missphone: an inherited store, brought up to date | Rescuing and relaunching an online store near Valencia, phase by phase, with its before and after. |
 | Limpiezas Artemisa | Limpiezas Artemisa · Work · Fritz Reigar | A custom static website for a cleaning company in Valencia: local SEO, no cookies, strict CSP and a mobile Lighthouse score of 97–98 for performance and 100 for the rest. | Limpiezas Artemisa: a new website and its Google profile | One page per service, not a single cookie, and a measured Lighthouse score. |
 | Snugtone | Snugtone · Project · Fritz Reigar | A desktop music player in Rust and Tauri, free and open source: gapless, every album at the same volume and a rescan in 0.48 s. | Snugtone, a music player in Rust | For your own library: fast, MIT-licensed, and it never touches your files. |
@@ -512,7 +512,7 @@ de Artemisa dice «Google profile» y no «Google Business Profile» para que qu
       "@type": "ProfilePage",
       "@id": "https://fritzreigar.com/en/#page",
       "url": "https://fritzreigar.com/en/",
-      "name": "Fritz Reigar · Freelance web developer in Valencia, Spain",
+      "name": "Fritz Reigar · Freelance developer in Valencia, Spain: web & apps",
       "inLanguage": "en",
       "mainEntity": { "@id": "https://fritzreigar.com/#fritz" }
     },
@@ -522,8 +522,8 @@ de Artemisa dice «Google profile» y no «Google Business Profile» para que qu
       "name": "Fritz Reigar",
       "url": "https://fritzreigar.com/",
       "image": "https://fritzreigar.com/assets/img/fritz-reigar-avatar.png",
-      "jobTitle": "Web developer",
-      "description": "Freelance web developer in Valencia, Spain. He builds websites for businesses with Estudio Reigar and his own apps, like Snugtone.",
+      "jobTitle": "Freelance developer",
+      "description": "Freelance developer in Valencia, Spain. He builds websites for businesses with Estudio Reigar and his own apps, like Snugtone.",
       "email": "mailto:contact@fritzreigar.com",
       "address": { "@type": "PostalAddress", "addressLocality": "Valencia", "addressCountry": "ES" },
       "worksFor": { "@id": "https://estudioreigar.com/#estudio" },

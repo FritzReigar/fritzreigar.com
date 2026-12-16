@@ -52,23 +52,23 @@ export const routes: readonly Route[] = [
     es: {
       path: '/',
       indexable: true,
-      lastmod: '2026-12-09',
+      lastmod: '2026-12-17',
       changefreq: 'monthly',
       priority: '1.0',
     },
-    en: { path: '/en/', live: true, lastmod: '2026-12-09' },
+    en: { path: '/en/', live: true, lastmod: '2026-12-17' },
     og: {
       es: {
         title: 'Fritz Reigar',
         description:
-          'Desarrollador web freelance en Valencia: webs para negocios con Estudio Reigar y apps propias como Snugport.',
-        version: 2,
+          'Desarrollador freelance en Valencia: webs para negocios con Estudio Reigar y apps propias como Snugport.',
+        version: 3,
       },
       en: {
         title: 'Fritz Reigar',
         description:
-          'Freelance web developer in Valencia, Spain: websites for businesses with Estudio Reigar and my own apps, like Snugport.',
-        version: 2,
+          'Freelance developer in Valencia, Spain: websites for businesses with Estudio Reigar and my own apps, like Snugport.',
+        version: 3,
       },
     },
   },

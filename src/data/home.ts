@@ -68,9 +68,9 @@ export interface HomeText {
 
 const es: HomeText = {
   meta: {
-    title: 'Fritz Reigar · Desarrollador web freelance en Valencia',
+    title: 'Fritz Reigar · Desarrollador freelance en Valencia: webs y apps',
     description:
-      'Soy Fritz Reigar, desarrollador web freelance en Valencia. Hago webs para negocios con Estudio Reigar y apps propias como Snugport.',
+      'Soy Fritz Reigar, desarrollador freelance en Valencia. Hago webs para negocios con Estudio Reigar y apps propias como Snugport.',
   },
   // plan/contenido.md § 6.3. Los @id cruzados son los del estudio.
   jsonLd: {
@@ -80,7 +80,7 @@ const es: HomeText = {
         '@type': 'ProfilePage',
         '@id': 'https://fritzreigar.com/#page',
         url: 'https://fritzreigar.com/',
-        name: 'Fritz Reigar · Desarrollador web freelance en Valencia',
+        name: 'Fritz Reigar · Desarrollador freelance en Valencia: webs y apps',
         inLanguage: 'es-ES',
         mainEntity: { '@id': 'https://fritzreigar.com/#fritz' },
       },
@@ -90,9 +90,9 @@ const es: HomeText = {
         name: 'Fritz Reigar',
         url: 'https://fritzreigar.com/',
         image: 'https://fritzreigar.com/assets/img/fritz-reigar-avatar.png',
-        jobTitle: 'Desarrollador web',
+        jobTitle: 'Desarrollador freelance',
         description:
-          'Desarrollador web freelance en Valencia. Hace webs para negocios con Estudio Reigar y apps propias como Snugport y Snugtone.',
+          'Desarrollador freelance en Valencia. Hace webs para negocios con Estudio Reigar y apps propias como Snugport y Snugtone.',
         email: `mailto:${EMAIL}`,
         address: { '@type': 'PostalAddress', addressLocality: 'Valencia', addressCountry: 'ES' },
         worksFor: { '@id': 'https://estudioreigar.com/#estudio' },
@@ -148,7 +148,7 @@ const es: HomeText = {
     avatarAlt:
       'Dibujo de Fritz Reigar: retrato de línea, con barba y camiseta azul, sobre fondo celeste.',
     lede: [
-      'Soy desarrollador web freelance en Valencia. Hago webs y tiendas online para negocios con ',
+      'Soy desarrollador freelance en Valencia. Hago webs y tiendas online para negocios con ',
       { link: 'Estudio Reigar', href: 'https://estudioreigar.com/' },
       ', y apps propias como Snugport y Snugtone.',
     ],
@@ -219,7 +219,7 @@ const es: HomeText = {
     rows: [
       {
         dates: 'Abr 2026 — hoy',
-        role: 'Desarrollador web freelance',
+        role: 'Desarrollador freelance',
         text: 'Webs y tiendas online para negocios, de principio a fin: diseño, desarrollo, publicación y mantenimiento.',
         place: 'Estudio Reigar · Autónomo, Valencia',
       },
@@ -263,9 +263,9 @@ const es: HomeText = {
 // plan/contenido-en.md § 1 y § 6. Los enlaces al estudio van a su inglés.
 const en: HomeText = {
   meta: {
-    title: 'Fritz Reigar · Freelance web developer in Valencia, Spain',
+    title: 'Fritz Reigar · Freelance developer in Valencia, Spain: web & apps',
     description:
-      "I'm Fritz Reigar, a freelance web developer in Valencia, Spain. I build websites for businesses with Estudio Reigar, and my own apps, like Snugport.",
+      "I'm Fritz Reigar, a freelance developer in Valencia, Spain. I build websites for businesses with Estudio Reigar, and my own apps, like Snugport.",
   },
   // plan/contenido-en.md § 6.3: cambian la página y los textos; los @id de la persona y del
   // estudio son los mismos en los dos idiomas.
@@ -276,7 +276,7 @@ const en: HomeText = {
         '@type': 'ProfilePage',
         '@id': 'https://fritzreigar.com/en/#page',
         url: 'https://fritzreigar.com/en/',
-        name: 'Fritz Reigar · Freelance web developer in Valencia, Spain',
+        name: 'Fritz Reigar · Freelance developer in Valencia, Spain: web & apps',
         inLanguage: 'en',
         mainEntity: { '@id': 'https://fritzreigar.com/#fritz' },
       },
@@ -286,9 +286,9 @@ const en: HomeText = {
         name: 'Fritz Reigar',
         url: 'https://fritzreigar.com/',
         image: 'https://fritzreigar.com/assets/img/fritz-reigar-avatar.png',
-        jobTitle: 'Web developer',
+        jobTitle: 'Freelance developer',
         description:
-          'Freelance web developer in Valencia, Spain. He builds websites for businesses with Estudio Reigar and his own apps, like Snugport and Snugtone.',
+          'Freelance developer in Valencia, Spain. He builds websites for businesses with Estudio Reigar and his own apps, like Snugport and Snugtone.',
         email: `mailto:${EMAIL}`,
         address: { '@type': 'PostalAddress', addressLocality: 'Valencia', addressCountry: 'ES' },
         worksFor: { '@id': 'https://estudioreigar.com/#estudio' },
@@ -344,7 +344,7 @@ const en: HomeText = {
     avatarAlt:
       'Line drawing of Fritz Reigar, with a beard and a blue T-shirt, on a light blue background.',
     lede: [
-      "I'm a freelance web developer in Valencia, Spain. I build websites and online stores for businesses with ",
+      "I'm a freelance developer in Valencia, Spain. I build websites and online stores for businesses with ",
       { link: 'Estudio Reigar', href: 'https://estudioreigar.com/en/' },
       ', and my own apps, like Snugport and Snugtone.',
     ],
@@ -396,7 +396,7 @@ const en: HomeText = {
     rows: [
       {
         dates: 'Apr 2026 — Present',
-        role: 'Freelance web developer',
+        role: 'Freelance developer',
         text: 'Websites and online stores for businesses, start to finish: design, development, launch and maintenance.',
         place: 'Estudio Reigar · Self-employed, Valencia',
       },

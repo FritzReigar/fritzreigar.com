@@ -47,7 +47,7 @@ Estética: **retícula suiza con el cobalto del estudio** (`#1f4fa3`) y el celes
 
 ## Posicionamiento del contenido
 
-La web es **la persona detrás de Estudio Reigar**: un **desarrollador web freelance en Valencia** que hace webs para negocios con el estudio y, apps propias. No es una web para reclutadores: el estado es «Acepto proyectos» (nunca «Abierto a ofertas»), el CV va discreto (pie y Trayectoria) y la experiencia es una trayectoria corta, una línea por puesto.
+La web es **la persona detrás de Estudio Reigar**: un **desarrollador freelance en Valencia** que hace webs para negocios con el estudio y apps propias. Es «desarrollador» y no «desarrollador web», igual en la web, el CV y LinkedIn (Fritz, 2026-12-17: hace de todo); el `title` de la portada sí dice «webs y apps», por las búsquedas. No es una web para reclutadores: el estado es «Acepto proyectos» (nunca «Abierto a ofertas»), el CV va discreto (pie y Trayectoria) y la experiencia es una trayectoria corta, una línea por puesto.
 
 - **Qué pesa, en este orden:** el estudio (en el hero, enlazando a estudioreigar.com), el **Trabajo** para clientes (Missphone primero y más grande, luego Limpiezas Artemisa) y los **Proyectos** propios (Snugport primero y más grande, luego Snugtone). Trabajo y Proyectos van separados.
 - **Coherencia con X y con el estudio:** la web no puede contradecir la bio de X («vivo de ella como freelancer», estudioreigar.com, proyectos que comparte) ni la web del estudio (una sola persona, webs escritas a mano y sin plantillas, todo a nombre del cliente, programa desde los 18 años). En lo que hable del estudio, sin fechas que delaten lo reciente y sin precios ni lista de servicios.
@@ -88,7 +88,7 @@ La formación va **sin fechas ni estado** en los dos sitios, por decisión suya 
 
 ## LinkedIn
 
-El perfil (`linkedin.com/in/fritz-reif-garcia`) entra en la misma regla de coherencia: si cambian web o CV, se revisa LinkedIn. Decisiones fijas de Fritz: los textos del perfil van **en inglés** (con el idioma del perfil declarado en español), el nombre visible se queda como **Fritz Reif García** (el real; la marca «Fritz Reigar» va solo en el banner), y el puesto destacado de la presentación es Freelance Web Developer en Estudio Reigar.
+El perfil (`linkedin.com/in/fritz-reif-garcia`) entra en la misma regla de coherencia: si cambian web o CV, se revisa LinkedIn. Decisiones fijas de Fritz: los textos del perfil van **en inglés** (con el idioma del perfil declarado en español), el nombre visible se queda como **Fritz Reif García** (el real), y el puesto destacado de la presentación es Freelance Developer en Estudio Reigar. El titular, «Acerca de» y el banner hablan a comerciales, agencias y empresas de IA, no al comercio, y cuentan todo lo que hace (webs, tiendas, apps, automatización, Google e IA).
 
 El banner de portada (1584×396) sale de `docs/banner-linkedin.html` (gitignored), con la composición cargada a la derecha porque la foto de perfil tapa la esquina inferior izquierda. Se renderiza con Chrome headless: `chrome --headless=new --window-size=1584,396 --screenshot=banner-linkedin.png` (con `--user-data-dir` temporal si Chrome está abierto).
 
