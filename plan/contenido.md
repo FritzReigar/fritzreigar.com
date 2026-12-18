@@ -567,7 +567,7 @@ línea en inglés: el inglés tendrá su 404 en `/en/` (decisión 2).
 
 | Página | `title` | `description` | OG: título | OG: línea |
 |---|---|---|---|---|
-| Portada | Fritz Reigar · Desarrollador freelance en Valencia: webs y apps | Soy Fritz Reigar, desarrollador freelance en Valencia. Hago webs para negocios con Estudio Reigar y, en mis ratos, apps propias como Snugtone. | Fritz Reigar | Desarrollador freelance en Valencia: webs para negocios con Estudio Reigar y apps propias en abierto. |
+| Portada | Fritz Reigar · Desarrollador en Valencia: webs y apps | Soy Fritz Reigar, desarrollador freelance en Valencia. Hago webs para negocios con Estudio Reigar y, en mis ratos, apps propias como Snugtone. | Fritz Reigar | Desarrollador freelance en Valencia: webs para negocios con Estudio Reigar y apps propias en abierto. |
 | Missphone | Missphone · Trabajo · Fritz Reigar | Una tienda WooCommerce heredada: recuperar el control, regalos que se diseñan en la web, 39 páginas al nivel de la portada, la entrega y el lanzamiento. | Missphone: una tienda heredada, puesta al día | Del rescate al lanzamiento de una tienda online de Benetússer, por fases y con su antes y después. |
 | Limpiezas Artemisa | Limpiezas Artemisa · Trabajo · Fritz Reigar | Web estática a medida para una empresa de limpieza de Valencia: SEO local, sin cookies, CSP estricta y Lighthouse móvil de 97-98 en rendimiento y 100 en lo demás. | Limpiezas Artemisa: web nueva y ficha de Google | Una página por servicio, sin una cookie y con la nota de Lighthouse medida. |
 | Snugtone | Snugtone · Proyecto · Fritz Reigar | Reproductor de música de escritorio en Rust y Tauri, gratis y de código abierto: sin cortes, mismo volumen en todos los discos y rescaneo en 0,48 s. | Snugtone, un reproductor de música en Rust | Para tu propia biblioteca: rápido, sin tocar tus archivos y con licencia MIT. |
@@ -587,7 +587,7 @@ línea en inglés: el inglés tendrá su 404 en `/en/` (decisión 2).
       "@type": "ProfilePage",
       "@id": "https://fritzreigar.com/#page",
       "url": "https://fritzreigar.com/",
-      "name": "Fritz Reigar · Desarrollador freelance en Valencia: webs y apps",
+      "name": "Fritz Reigar · Desarrollador en Valencia: webs y apps",
       "inLanguage": "es-ES",
       "mainEntity": { "@id": "https://fritzreigar.com/#fritz" }
     },
@@ -595,6 +595,7 @@ línea en inglés: el inglés tendrá su 404 en `/en/` (decisión 2).
       "@type": "Person",
       "@id": "https://fritzreigar.com/#fritz",
       "name": "Fritz Reigar",
+      "alternateName": "Fritz Reif García",
       "url": "https://fritzreigar.com/",
       "image": "https://fritzreigar.com/assets/img/fritz-reigar-avatar.png",
       "jobTitle": "Desarrollador freelance",
@@ -641,6 +642,22 @@ línea en inglés: el inglés tendrá su 404 en `/en/` (decisión 2).
 estudio por referencia, con lo mínimo para que se resuelva. `worksFor` deja de nombrar a Lionbridge
 y DataAnnotation: la persona va por el estudio (decisión 6); los dos siguen en Trayectoria. La ruta
 de `image` es propuesta: la fija la 1.5 cuando monte `public/`. Formación e idiomas: `docs/cv/cv-es.html`.
+
+↳ **Auditoría del 2026-12-18.** El `title` y el `name` de la página pasan de 63 caracteres a 53:
+en el móvil, Google cortaba «…webs y apps», que es justo lo que se busca; sale «freelance», que ya
+dicen la `description`, el `jobTitle` y la web. El `alternateName` con el nombre real lo decidió
+Fritz ese día: es la misma persona que firma lo legal de estudioreigar.com, con el mismo `@id`, y
+así los dos sitios dicen lo mismo de ella. Solo va en el marcado, nunca en el texto visible.
+
+### 6.4 JSON-LD de las fichas
+
+Desde la auditoría del 2026-12-18, cada ficha lleva un `CreativeWork` y sus migas, montados en
+`src/components/pages/CasePage.astro` con lo que ya dicen su JSON y `routes.ts`, sin texto ni
+cifras nuevas: `name` es el título, `description` la de la página, `creator` la persona
+(`#fritz`) y `@id` la ficha con `#obra`. La obra es **el trabajo que cuenta la ficha**, no la tienda
+ni la app (Missphone es heredada): lo trabajado va en `about`, un `Thing` con el enlace principal
+de la cabecera. Las migas son las del rótulo: la portada, la sección («Trabajo» o «Proyecto») y la
+ficha. Lo vigila `e2e/rutas.spec.ts`.
 
 ---
 

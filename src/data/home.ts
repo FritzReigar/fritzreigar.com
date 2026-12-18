@@ -68,7 +68,7 @@ export interface HomeText {
 
 const es: HomeText = {
   meta: {
-    title: 'Fritz Reigar · Desarrollador freelance en Valencia: webs y apps',
+    title: 'Fritz Reigar · Desarrollador en Valencia: webs y apps',
     description:
       'Soy Fritz Reigar, desarrollador freelance en Valencia. Hago webs para negocios con Estudio Reigar y apps propias como Snugport.',
   },
@@ -80,7 +80,7 @@ const es: HomeText = {
         '@type': 'ProfilePage',
         '@id': 'https://fritzreigar.com/#page',
         url: 'https://fritzreigar.com/',
-        name: 'Fritz Reigar · Desarrollador freelance en Valencia: webs y apps',
+        name: 'Fritz Reigar · Desarrollador en Valencia: webs y apps',
         inLanguage: 'es-ES',
         mainEntity: { '@id': 'https://fritzreigar.com/#fritz' },
       },
@@ -88,6 +88,9 @@ const es: HomeText = {
         '@type': 'Person',
         '@id': 'https://fritzreigar.com/#fritz',
         name: 'Fritz Reigar',
+        // El nombre real, el que firma lo legal de estudioreigar.com: es la misma persona, con el
+        // mismo @id en los dos sitios (auditoría del 2026-12-18, punto 3; Fritz, ese día).
+        alternateName: 'Fritz Reif García',
         url: 'https://fritzreigar.com/',
         image: 'https://fritzreigar.com/assets/img/fritz-reigar-avatar.png',
         jobTitle: 'Desarrollador freelance',
@@ -263,7 +266,7 @@ const es: HomeText = {
 // plan/contenido-en.md § 1 y § 6. Los enlaces al estudio van a su inglés.
 const en: HomeText = {
   meta: {
-    title: 'Fritz Reigar · Freelance developer in Valencia, Spain: web & apps',
+    title: 'Fritz Reigar · Developer in Valencia, Spain: web & apps',
     description:
       "I'm Fritz Reigar, a freelance developer in Valencia, Spain. I build websites for businesses with Estudio Reigar, and my own apps, like Snugport.",
   },
@@ -276,7 +279,7 @@ const en: HomeText = {
         '@type': 'ProfilePage',
         '@id': 'https://fritzreigar.com/en/#page',
         url: 'https://fritzreigar.com/en/',
-        name: 'Fritz Reigar · Freelance developer in Valencia, Spain: web & apps',
+        name: 'Fritz Reigar · Developer in Valencia, Spain: web & apps',
         inLanguage: 'en',
         mainEntity: { '@id': 'https://fritzreigar.com/#fritz' },
       },
@@ -284,6 +287,8 @@ const en: HomeText = {
         '@type': 'Person',
         '@id': 'https://fritzreigar.com/#fritz',
         name: 'Fritz Reigar',
+        // El nombre real, como en la portada española.
+        alternateName: 'Fritz Reif García',
         url: 'https://fritzreigar.com/',
         image: 'https://fritzreigar.com/assets/img/fritz-reigar-avatar.png',
         jobTitle: 'Freelance developer',

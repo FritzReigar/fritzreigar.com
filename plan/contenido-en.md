@@ -490,7 +490,7 @@ texto de reserva de hoy en `src/pages/en/404.astro`.
 
 | Página | `title` | `description` | OG: título | OG: línea |
 |---|---|---|---|---|
-| Portada | Fritz Reigar · Freelance developer in Valencia, Spain: web & apps | I'm Fritz Reigar, a freelance developer in Valencia, Spain. I build websites for businesses with Estudio Reigar and, in my spare time, my own apps, like Snugtone. | Fritz Reigar | Freelance developer in Valencia, Spain: websites for businesses with Estudio Reigar and my own apps, shared publicly. |
+| Portada | Fritz Reigar · Developer in Valencia, Spain: web & apps | I'm Fritz Reigar, a freelance developer in Valencia, Spain. I build websites for businesses with Estudio Reigar and, in my spare time, my own apps, like Snugtone. | Fritz Reigar | Freelance developer in Valencia, Spain: websites for businesses with Estudio Reigar and my own apps, shared publicly. |
 | Missphone | Missphone · Work · Fritz Reigar | An inherited WooCommerce store: taking back control, gifts customers design on the site, 39 pages brought up to the home page's standard, the handover and the launch. | Missphone: an inherited store, brought up to date | Rescuing and relaunching an online store near Valencia, phase by phase, with its before and after. |
 | Limpiezas Artemisa | Limpiezas Artemisa · Work · Fritz Reigar | A custom static website for a cleaning company in Valencia: local SEO, no cookies, strict CSP and a mobile Lighthouse score of 97–98 for performance and 100 for the rest. | Limpiezas Artemisa: a new website and its Google profile | One page per service, not a single cookie, and a measured Lighthouse score. |
 | Snugtone | Snugtone · Project · Fritz Reigar | A desktop music player in Rust and Tauri, free and open source: gapless, every album at the same volume and a rescan in 0.48 s. | Snugtone, a music player in Rust | For your own library: fast, MIT-licensed, and it never touches your files. |
@@ -512,7 +512,7 @@ de Artemisa dice «Google profile» y no «Google Business Profile» para que qu
       "@type": "ProfilePage",
       "@id": "https://fritzreigar.com/en/#page",
       "url": "https://fritzreigar.com/en/",
-      "name": "Fritz Reigar · Freelance developer in Valencia, Spain: web & apps",
+      "name": "Fritz Reigar · Developer in Valencia, Spain: web & apps",
       "inLanguage": "en",
       "mainEntity": { "@id": "https://fritzreigar.com/#fritz" }
     },
@@ -520,6 +520,7 @@ de Artemisa dice «Google profile» y no «Google Business Profile» para que qu
       "@type": "Person",
       "@id": "https://fritzreigar.com/#fritz",
       "name": "Fritz Reigar",
+      "alternateName": "Fritz Reif García",
       "url": "https://fritzreigar.com/",
       "image": "https://fritzreigar.com/assets/img/fritz-reigar-avatar.png",
       "jobTitle": "Freelance developer",
@@ -562,7 +563,9 @@ de Artemisa dice «Google profile» y no «Google Business Profile» para que qu
 
 ↳ Gemelo de § 6.3. Cambian la página (su `@id`, su `url`, su `name` e `inLanguage: "en"`) y los
 textos de la persona; los `@id` de la persona y del estudio son los mismos en los dos idiomas,
-porque son la misma persona y el mismo estudio. El nombre de ESAT es propio y no se traduce.
+porque son la misma persona y el mismo estudio. El nombre de ESAT es propio y no se traduce. El
+`title` corto y el `alternateName`, por lo mismo que en § 6.3 (auditoría del 2026-12-18); las
+fichas inglesas llevan su marcado como en § 6.4.
 
 ---
 

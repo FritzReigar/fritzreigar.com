@@ -6,9 +6,9 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 La web personal de Fritz (fritzreigar.com): **la persona detrás de Estudio Reigar**. Enseña su trabajo para clientes, sus proyectos y quién es; los servicios y los precios viven solo en estudioreigar.com. Web estática en Astro, con un solo script, servida por Cloudflare Pages: portada y cuatro fichas, en español y en inglés (doce páginas con los dos 404).
 
-**Nombre profesional: Fritz Reigar** — es el que va en todo el contenido público del sitio (el nombre real, Fritz Reif Garcia, solo aparece en la URL de LinkedIn).
+**Nombre profesional: Fritz Reigar** — es el que va en todo el contenido público del sitio (el nombre real, Fritz Reif García, solo aparece en la URL de LinkedIn y, sin verse, en el `alternateName` del `Person` del JSON-LD, que comparte `@id` con el de estudioreigar.com).
 
-El método y las decisiones están en [`plan/README.md`](plan/README.md), que se lee al arrancar cualquier sesión del plan. Las fases 1 y 2 están cerradas y no hay tanda en curso. Mandan [`plan/spec-visual.md`](plan/spec-visual.md) en el aspecto, [`plan/contenido.md`](plan/contenido.md) y [`plan/contenido-en.md`](plan/contenido-en.md) en el texto, y [`plan/capturas.md`](plan/capturas.md) en las imágenes (los archivos de origen, en `docs/capturas/`, sin subir). Lo cerrado está en [`historia.md`](historia.md).
+El método y las decisiones están en [`plan/README.md`](plan/README.md), que se lee al arrancar cualquier sesión del plan. Las fases 1 y 2 están cerradas. Tanda suelta en curso: los arreglos de la auditoría del 2026-12-18, en [`plan/auditoria.md`](plan/auditoria.md); queda la tanda B, las capturas de Missphone sin Navidad, desde el 7 de enero de 2027. Mandan [`plan/spec-visual.md`](plan/spec-visual.md) en el aspecto, [`plan/contenido.md`](plan/contenido.md) y [`plan/contenido-en.md`](plan/contenido-en.md) en el texto, y [`plan/capturas.md`](plan/capturas.md) en las imágenes (los archivos de origen, en `docs/capturas/`, sin subir). Lo cerrado está en [`historia.md`](historia.md).
 
 El repo es público: en `plan/`, en `src/` y en este archivo no entra nada confidencial de clientes (decisión 13 de `plan/README.md`).
 
@@ -97,5 +97,5 @@ Dos trampas del editor de LinkedIn: al añadir un puesto nuevo **sobrescribe el 
 ## Imágenes y archivos aportados a mano
 
 - **Capturas:** las maestras en WebP viven en `src/assets/shots/` (tope en git: 3 MB) y salen de `docs/capturas/` con `scripts/capturas.py`; `astro:assets` saca AVIF y WebP. Con su origen y su `alt`, en `plan/capturas.md`.
-- **Temporada:** la vitrina de Missphone y los «después» 1 y 2 llevan la Navidad. Si la web sigue así pasado el 6 de enero de 2027, se rehacen (`plan/capturas.md`).
+- **Temporada:** la vitrina de Missphone y sus «después» llevan la Navidad. Se rehacen en cuanto la tienda la apague, el 7 de enero de 2027: tanda B de `plan/auditoria.md`.
 - **Foto de Contacto:** `ContactSection` tiene su rama con `photo` (compila, no la pinta ninguna página) y la foto todavía no existe. Quien la ponga mira las vistas a 390 y a 1440.

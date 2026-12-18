@@ -75,6 +75,10 @@ Recomendadas en la planificación (valen mientras Fritz no diga otra cosa):
 | 1 | **Contenido, capturas, lienzo y andamio**: el texto entero verificado, las capturas que faltan, tres conceptos de diseño y la spec, y Astro montado con su red de pruebas en la rama `astro` | [`fase-1.md`](fase-1.md) |
 | 2 | **Implementación y corte**: marco y tokens, las capturas y las fichas como datos, la portada, las fichas de Trabajo y de Proyectos, la pieza diferenciadora, el inglés entero, imágenes OG con Satori, QA, la coherencia (los dos CV y la lista de LinkedIn) y el corte (v1.0.0). Trece tandas, planificadas el 2026-11-05. **Cerrada el 2026-11-09** | [`fase-2.md`](fase-2.md) |
 
+Tandas sueltas, fuera de las fases: los arreglos de la auditoría del 2026-12-18, en
+[`auditoria.md`](auditoria.md) (la tanda A, hecha; la B, las capturas sin Navidad, desde el
+2027-01-07).
+
 Fuera del plan: el caso Missphone de estudioreigar.com, que también lo cuenta a la baja, es trabajo
 del proyecto del estudio. Y X: aquí no se publica nada.
 

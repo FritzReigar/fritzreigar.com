@@ -5,7 +5,7 @@
 // src/pages/proyectos/ y src/pages/en/, que solo dicen la ficha y el idioma.
 import { getCase } from '../../data/cases';
 import type { RouteKey } from '../../data/routes';
-import { sectionHref } from '../../data/routes';
+import { pathFor, sectionHref } from '../../data/routes';
 import { type Lang, ui } from '../../data/ui';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import CaseBody from '../case/CaseBody.astro';
@@ -20,10 +20,51 @@ interface Props {
 
 const { page, lang } = Astro.props;
 const { data } = await getCase(page, lang);
+
+// El marcado de la ficha (auditoría del 2026-12-18), todo de su JSON y de routes.ts, sin una cifra
+// que no diga ya la página. La obra es el trabajo que cuenta la ficha, no la tienda ni la app
+// (Missphone es heredada, no hecha por Fritz): lo que se ha trabajado va en `about`, con el enlace
+// principal de la cabecera. Las migas son las de la cabecera: la portada, la sección y la ficha.
+const absolute = (path: string): string => new URL(path, Astro.site).href;
+const pageUrl = absolute(pathFor(page, lang));
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'CreativeWork',
+      '@id': `${pageUrl}#obra`,
+      url: pageUrl,
+      name: data.title,
+      description: data.meta.description,
+      inLanguage: lang === 'es' ? 'es-ES' : 'en',
+      creator: { '@id': 'https://fritzreigar.com/#fritz' },
+      about: { '@type': 'Thing', name: data.title, url: data.primary.href },
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: ui[lang].homeLabel,
+          item: absolute(pathFor('home', lang)),
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: ui[lang].caseSection[data.section],
+          item: absolute(sectionHref(data.section, lang)),
+        },
+        { '@type': 'ListItem', position: 3, name: data.title },
+      ],
+    },
+  ],
+};
 ---
 <BaseLayout
   title={data.meta.title}
   description={data.meta.description}
+  jsonLd={jsonLd}
   current={data.section}
 >
   <article>

@@ -1,7 +1,7 @@
 import { readdirSync, readFileSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { expect, test } from '@playwright/test';
+import { expect, type Page, test } from '@playwright/test';
 import { OG_IMAGE, pathFor, routes } from '../src/data/routes';
 import { ui } from '../src/data/ui';
 import { collectErrors, sitePages } from './support/pages';
@@ -39,6 +39,71 @@ for (const sitePage of sitePages) {
       await expect(robots).toHaveAttribute('content', 'noindex');
       await expect(canonical).toHaveCount(0);
     }
+  });
+}
+
+// El título cabe entero en el resultado de Google en el móvil, que corta hacia los 60 caracteres:
+// en la portada, lo último es «webs y apps», justo lo que se busca (auditoría del 2026-12-18).
+for (const sitePage of sitePages.filter((candidate) => candidate.indexable)) {
+  test(`${sitePage.path}: el título tiene 60 caracteres como mucho`, async ({ page }) => {
+    await page.goto(sitePage.path);
+    expect((await page.title()).length).toBeLessThanOrEqual(60);
+  });
+}
+
+// El marcado: la persona de la portada lleva su nombre real como alternativo (es la misma de
+// estudioreigar.com, con el mismo @id), y cada ficha, su obra y sus migas.
+const jsonLdOf = async (page: Page): Promise<Record<string, unknown>[]> => {
+  const blocks = await page.locator('script[type="application/ld+json"]').allTextContents();
+  return blocks.flatMap((block) => JSON.parse(block)['@graph'] ?? []);
+};
+
+for (const lang of ['es', 'en'] as const) {
+  test(`${pathFor('home', lang)}: la persona, con su nombre real como alternativo`, async ({
+    page,
+  }) => {
+    await page.goto(pathFor('home', lang));
+    const person = (await jsonLdOf(page)).find((node) => node['@type'] === 'Person');
+    expect(person?.['@id']).toBe('https://fritzreigar.com/#fritz');
+    expect(person?.name).toBe('Fritz Reigar');
+    expect(person?.alternateName).toBe('Fritz Reif García');
+    expect(person?.jobTitle).toBe(
+      lang === 'es' ? 'Desarrollador freelance' : 'Freelance developer',
+    );
+  });
+}
+
+for (const sitePage of sitePages.filter(
+  (candidate) => candidate.indexable && candidate.key !== 'home',
+)) {
+  test(`${sitePage.path}: su obra y sus migas en JSON-LD`, async ({ page }) => {
+    await page.goto(sitePage.path);
+    const graph = await jsonLdOf(page);
+    const work = graph.find((node) => node['@type'] === 'CreativeWork');
+    const url = `https://fritzreigar.com${sitePage.path}`;
+    expect(work?.['@id']).toBe(`${url}#obra`);
+    expect(work?.name).toBe(await page.locator('h1').textContent());
+    expect(work?.description).toBe(
+      await page.locator('meta[name="description"]').getAttribute('content'),
+    );
+    expect(work?.creator).toEqual({ '@id': 'https://fritzreigar.com/#fritz' });
+    // La obra es el trabajo de la ficha, no la tienda ni la app (Missphone es heredada): la tienda
+    // o la app van en `about`, con el enlace principal de la cabecera.
+    expect(work?.url).toBe(url);
+    expect(work?.about).toEqual({
+      '@type': 'Thing',
+      name: work?.name,
+      url: await page.locator('.case-hero__links a').first().getAttribute('href'),
+    });
+    const crumbs = graph.find((node) => node['@type'] === 'BreadcrumbList');
+    const items = crumbs?.itemListElement as Record<string, unknown>[];
+    expect(items.map((item) => item.position)).toEqual([1, 2, 3]);
+    expect(items[0].item).toBe(`https://fritzreigar.com${pathFor('home', sitePage.lang)}`);
+    const section = page.locator('.case-hero__kicker a');
+    expect(items[1].name).toBe(await section.textContent());
+    expect(items[1].item).toBe(`https://fritzreigar.com${await section.getAttribute('href')}`);
+    expect(items[2].name).toBe(work?.name);
+    expect(items[2].item).toBeUndefined();
   });
 }
 
@@ -141,6 +206,8 @@ for (const [path, type] of [
   ['/assets/cv/fritz-reigar-cv.pdf', 'application/pdf'],
   ['/assets/cv/fritz-reigar-cv-en.pdf', 'application/pdf'],
   ['/assets/img/favicon.ico', 'image/'],
+  // La raíz, que piden a ciegas los lectores de feeds y algunos robots (auditoría del 2026-12-18).
+  ['/favicon.ico', 'image/'],
   ['/assets/img/apple-touch-icon.png', 'image/png'],
   ['/assets/img/site.webmanifest', ''],
   ['/assets/img/og-preview.png', 'image/png'],
